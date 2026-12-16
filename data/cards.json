@@ -43304,193 +43304,6 @@
   "merged_forms": []
  },
  {
-  "id": "lycanroc",
-  "ladder_rank": 168,
-  "form_share": 100.0,
-  "num": 745,
-  "name_fr": "Lougaroc",
-  "name_en": "Lycanroc",
-  "types": [
-   {
-    "id": "rock",
-    "name_fr": "Roche"
-   }
-  ],
-  "mega": false,
-  "mega_of": null,
-  "stats": {
-   "hp": 75,
-   "atk": 115,
-   "def": 65,
-   "spa": 55,
-   "spd": 65,
-   "spe": 112
-  },
-  "stat_deltas": {},
-  "speed": {
-   "zero": 132,
-   "max": 164,
-   "max_plus": 180
-  },
-  "abilities": [
-   {
-    "id": "keeneye",
-    "name_fr": "Regard Vif",
-    "name_en": "Keen Eye",
-    "desc_fr": "Sa précision ne peut pas être baissée.",
-    "hidden": false,
-    "usage": null
-   },
-   {
-    "id": "sandrush",
-    "name_fr": "Baigne Sable",
-    "name_en": "Sand Rush",
-    "desc_fr": "Vitesse ×2 dans la tempête de sable.",
-    "hidden": false,
-    "usage": null
-   },
-   {
-    "id": "steadfast",
-    "name_fr": "Impassible",
-    "name_en": "Steadfast",
-    "desc_fr": "Apeuré : Vitesse +1.",
-    "hidden": true,
-    "usage": null
-   }
-  ],
-  "moves": {
-   "support": [
-    {
-     "id": "taunt",
-     "name_fr": "Provoc",
-     "name_en": "Taunt",
-     "type": "dark",
-     "usage": 3.9
-    }
-   ],
-   "speed": [],
-   "popular": [
-    {
-     "id": "accelerock",
-     "name_fr": "Vif Roc",
-     "name_en": "Accelerock",
-     "type": "rock",
-     "usage": 97.0
-    },
-    {
-     "id": "closecombat",
-     "name_fr": "Close Combat",
-     "name_en": "Close Combat",
-     "type": "fighting",
-     "usage": 89.4
-    },
-    {
-     "id": "protect",
-     "name_fr": "Abri",
-     "name_en": "Protect",
-     "type": "normal",
-     "usage": 84.85
-    },
-    {
-     "id": "rockslide",
-     "name_fr": "Éboulement",
-     "name_en": "Rock Slide",
-     "type": "rock",
-     "usage": 83.6
-    },
-    {
-     "id": "drillrun",
-     "name_fr": "Tunnelier",
-     "name_en": "Drill Run",
-     "type": "ground",
-     "usage": 9.45
-    },
-    {
-     "id": "psychicfangs",
-     "name_fr": "Psycho-Croc",
-     "name_en": "Psychic Fangs",
-     "type": "psychic",
-     "usage": 5.95
-    },
-    {
-     "id": "ironhead",
-     "name_fr": "Tête de Fer",
-     "name_en": "Iron Head",
-     "type": "steel",
-     "usage": 4.7
-    },
-    {
-     "id": "firefang",
-     "name_fr": "Crocs Feu",
-     "name_en": "Fire Fang",
-     "type": "fire",
-     "usage": 4.2
-    },
-    {
-     "id": "suckerpunch",
-     "name_fr": "Coup Bas",
-     "name_en": "Sucker Punch",
-     "type": "dark",
-     "usage": 4.05
-    },
-    {
-     "id": "stompingtantrum",
-     "name_fr": "Trépignement",
-     "name_en": "Stomping Tantrum",
-     "type": "ground",
-     "usage": 2.9
-    },
-    {
-     "id": "endeavor",
-     "name_fr": "Effort",
-     "name_en": "Endeavor",
-     "type": "normal",
-     "usage": 2.9
-    }
-   ]
-  },
-  "items": [
-   {
-    "id": "focussash",
-    "name_fr": "Ceinture Force",
-    "name_en": "Focus Sash",
-    "usage": 85.85
-   },
-   {
-    "id": "lifeorb",
-    "name_fr": "Orbe Vie",
-    "name_en": "Life Orb",
-    "usage": 9.1
-   },
-   {
-    "id": "hardstone",
-    "name_fr": "Pierre Dure",
-    "name_en": "Hard Stone",
-    "usage": 3.7
-   },
-   {
-    "id": "choiceband",
-    "name_fr": "Bandeau Choix",
-    "name_en": "Choice Band",
-    "usage": 3.1
-   },
-   {
-    "id": "assaultvest",
-    "name_fr": "Veste de Combat",
-    "name_en": "Assault Vest",
-    "usage": 1.7999999999999998
-   },
-   {
-    "id": "whiteherb",
-    "name_fr": "Herbe Blanche",
-    "name_en": "White Herb",
-    "usage": 1.3
-   }
-  ],
-  "has_usage": true,
-  "merged_forms": []
- },
- {
   "id": "lycanrocdusk",
   "ladder_rank": 168,
   "form_share": 100.0,
@@ -71342,6 +71155,163 @@
    }
   ],
   "has_usage": true,
+  "merged_forms": []
+ },
+ {
+  "id": "lycanroc",
+  "ladder_rank": null,
+  "form_share": 100.0,
+  "num": 745,
+  "name_fr": "Lougaroc",
+  "name_en": "Lycanroc",
+  "types": [
+   {
+    "id": "rock",
+    "name_fr": "Roche"
+   }
+  ],
+  "mega": false,
+  "mega_of": null,
+  "stats": {
+   "hp": 75,
+   "atk": 115,
+   "def": 65,
+   "spa": 55,
+   "spd": 65,
+   "spe": 112
+  },
+  "stat_deltas": {},
+  "speed": {
+   "zero": 132,
+   "max": 164,
+   "max_plus": 180
+  },
+  "abilities": [
+   {
+    "id": "keeneye",
+    "name_fr": "Regard Vif",
+    "name_en": "Keen Eye",
+    "desc_fr": "Sa précision ne peut pas être baissée.",
+    "hidden": false,
+    "usage": null
+   },
+   {
+    "id": "sandrush",
+    "name_fr": "Baigne Sable",
+    "name_en": "Sand Rush",
+    "desc_fr": "Vitesse ×2 dans la tempête de sable.",
+    "hidden": false,
+    "usage": null
+   },
+   {
+    "id": "steadfast",
+    "name_fr": "Impassible",
+    "name_en": "Steadfast",
+    "desc_fr": "Apeuré : Vitesse +1.",
+    "hidden": true,
+    "usage": null
+   }
+  ],
+  "moves": {
+   "support": [
+    {
+     "id": "taunt",
+     "name_fr": "Provoc",
+     "name_en": "Taunt",
+     "type": "dark",
+     "usage": null
+    },
+    {
+     "id": "helpinghand",
+     "name_fr": "Coup d’Main",
+     "name_en": "Helping Hand",
+     "type": "normal",
+     "usage": null
+    },
+    {
+     "id": "charm",
+     "name_fr": "Charme",
+     "name_en": "Charm",
+     "type": "fairy",
+     "usage": null
+    },
+    {
+     "id": "sunnyday",
+     "name_fr": "Zénith",
+     "name_en": "Sunny Day",
+     "type": "fire",
+     "usage": null
+    },
+    {
+     "id": "sandstorm",
+     "name_fr": "Tempête de Sable",
+     "name_en": "Sandstorm",
+     "type": "rock",
+     "usage": null
+    },
+    {
+     "id": "stealthrock",
+     "name_fr": "Piège de Roc",
+     "name_en": "Stealth Rock",
+     "type": "rock",
+     "usage": null
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": null
+    },
+    {
+     "id": "roar",
+     "name_fr": "Hurlement",
+     "name_en": "Roar",
+     "type": "normal",
+     "usage": null
+    }
+   ],
+   "speed": [
+    {
+     "id": "rocktomb",
+     "name_fr": "Tomberoche",
+     "name_en": "Rock Tomb",
+     "type": "rock",
+     "usage": null
+    },
+    {
+     "id": "bulldoze",
+     "name_fr": "Piétisol",
+     "name_en": "Bulldoze",
+     "type": "ground",
+     "usage": null
+    },
+    {
+     "id": "scaryface",
+     "name_fr": "Grimace",
+     "name_en": "Scary Face",
+     "type": "normal",
+     "usage": null
+    },
+    {
+     "id": "agility",
+     "name_fr": "Hâte",
+     "name_en": "Agility",
+     "type": "psychic",
+     "usage": null
+    },
+    {
+     "id": "trailblaze",
+     "name_fr": "Désherbaffe",
+     "name_en": "Trailblaze",
+     "type": "grass",
+     "usage": null
+    }
+   ],
+   "popular": []
+  },
+  "items": [],
+  "has_usage": false,
   "merged_forms": []
  }
 ]

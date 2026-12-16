@@ -196,9 +196,17 @@ def build_card(key: str) -> dict:
     dex = sd.pokedex()
     s = dex[key]
     parent = parent_key(s)
-    usage_page = dex[parent]["name"] if parent else s["name"]
-    usage = (pikalytics(usage_page) or pikalytics(OVERRIDES["usage_page"].get(parent or key, ""))
-             or pikalytics(s.get("baseSpecies", usage_page)))
+    # First Pikalytics page with data among: own page (a Mega's is its base form's), manual override, base species.
+    # A page whose abilities share none with this form is another form's (Pikalytics "Lycanroc" is Dusk): skip it,
+    # unless the override names it.
+    own_abilities = {sd.to_id(a) for a in s["abilities"].values()}
+    override = OVERRIDES["usage_page"].get(parent or key, "")
+    usage, usage_page = {}, None
+    for page in (dex[parent]["name"] if parent else s["name"], override, s.get("baseSpecies", "")):
+        data = pikalytics(page) if page else {}
+        if data and (parent or page == override or not data["abilities"] or own_abilities & set(data["abilities"])):
+            usage, usage_page = data, page
+            break
     move_usage = usage.get("moves", {})
     if parent and s["baseSpecies"] in MULTI_MEGA:
         # Base usage mixes this Mega with the other ones: take the tournament sets holding this Mega's stone.
@@ -248,8 +256,7 @@ def build_card(key: str) -> dict:
     # Print order: species ladder rank, then within a species the share of its form
     # (Mega: share of its stone in held items; base form: what is left).
     base_page = dex[parent]["name"] if parent else s["name"]
-    rank = ladder_rank(s["name"]) or ladder_rank(base_page) or ladder_rank(
-        OVERRIDES["usage_page"].get(parent or key, "")) or ladder_rank(s.get("baseSpecies", ""))
+    rank = ladder_rank(usage_page) if usage_page else None
     base_items = (pikalytics(base_page) or {}).get("items", {})
     if parent:
         form_share = base_items.get(sd.to_id(s["requiredItem"]), 0.0)
