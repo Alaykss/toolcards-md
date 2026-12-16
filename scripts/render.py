@@ -126,7 +126,7 @@ h2 { margin: 0 0 0.6mm; font-size: 5pt; font-weight: 800; letter-spacing: .08em;
 .abilities { display: flex; flex-direction: column; gap: 0.6mm; }
 .ability { background: #fff; border: 0.2mm solid #d3ccdc; border-radius: 1.4mm; padding: 0.5mm 1.4mm;
            font-size: 5pt; line-height: 1.3; color: #3d3158;
-           display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+           white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ability b { font-size: 5.6pt; color: #1d1530; }
 .moves { display: flex; flex-direction: column; gap: 0.9mm; }
 .mlabel { font-size: 5pt; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #5a4f6e; margin-bottom: 0.4mm; }
@@ -134,7 +134,6 @@ h2 { margin: 0 0 0.6mm; font-size: 5pt; font-weight: 800; letter-spacing: .08em;
 .chip.item { background: #fff; color: #1d1530; border: 0.2mm solid #b8a9cc; padding: 0.15mm 1.1mm; }
 .chip { font-size: 5.4pt; font-weight: 600; padding: 0.35mm 1.1mm; border-radius: 0.9mm; white-space: nowrap; }
 
-.compact .ability { -webkit-line-clamp: 1; }
 .card.overflow { outline: 0.8mm solid red; }
 .none { font-size: 5pt; color: #6a5f7e; font-style: italic; }
 """
@@ -154,8 +153,7 @@ def main() -> None:
 {body}
 <pre id="overflow" style="display:none"></pre>
 <script>
-// Fit each card: drop the least used popular moves (keep 6), then shorten ability texts to one line,
-// then drop Soutien / speed control moves missing from the usage data (from the end of each list),
+// Fit each card: drop the least used popular moves (keep 6), then drop Soutien / speed control moves missing from the usage data (from the end of each list),
 // then the least used items (keep 4), then popular moves down to 3, then items down to 3. Cards that still overflow are outlined in red.
 document.fonts.ready.then(() => {{
   const over = e => e.scrollHeight > e.clientHeight + 1;
@@ -165,7 +163,6 @@ document.fonts.ready.then(() => {{
   }};
   for (const inner of document.querySelectorAll('.inner')) {{
     trim(inner, 6);
-    if (over(inner)) inner.classList.add('compact');
     for (const row of ['support', 'speed']) {{
       const unused = [...inner.querySelectorAll(`.mrow.${{row}} .chip.unused`)];
       for (let i = unused.length - 1; i >= 0 && over(inner); i--) unused[i].remove();
@@ -178,7 +175,9 @@ document.fonts.ready.then(() => {{
   }}
   const bad = [...document.querySelectorAll('.inner')].filter(over);
   bad.forEach(e => e.parentElement.classList.add('overflow'));
-  const msg = 'OVERFLOW:' + bad.map(e => e.parentElement.dataset.id).join(',') + ':END';
+  const cut = [...new Set([...document.querySelectorAll('.ability')]
+    .filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.querySelector('b').textContent))];
+  const msg = 'OVERFLOW:' + bad.map(e => e.parentElement.dataset.id).join(',') + ':END ABILITY:' + cut.join('|') + ':END';
   document.getElementById('overflow').textContent = msg;
   console.log(msg);
 }});

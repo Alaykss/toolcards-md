@@ -45,7 +45,10 @@ def main() -> int:
         return 2
     bad = [x for x in m.group(1).split(",") if x]
     print(f"{len(bad)} card(s) overflow" + (f": {', '.join(bad)}" if bad else ""))
-    return 1 if bad else 0
+    cut = re.search(r"ABILITY:([^\"]*?):END", out)
+    cut = [x for x in cut.group(1).split("|") if x] if cut else []
+    print(f"{len(cut)} ability text(s) cut" + (f": {', '.join(cut)}" if cut else ""))
+    return 1 if bad or cut else 0
 
 
 if __name__ == "__main__":

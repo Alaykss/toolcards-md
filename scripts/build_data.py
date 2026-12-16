@@ -56,6 +56,7 @@ def ability_desc_fr() -> dict:
 
 
 ABILITY_DESC_FR = ability_desc_fr()
+ABILITY_SHORT_FR = json.loads((DATA / "ability_short_fr.json").read_text(encoding="utf-8"))
 
 
 def species_fr() -> dict:
@@ -211,7 +212,7 @@ def build_card(key: str) -> dict:
     for slot, ab in s["abilities"].items():
         aid = sd.to_id(ab)
         abilities.append({"id": aid, "name_fr": OVERRIDES["ability_name_fr"].get(aid) or ABILITY_FR.get(aid, ab), "name_en": ab,
-                          "desc_fr": OVERRIDES["ability_desc_fr"].get(aid) or ABILITY_DESC_FR.get(aid, ""),
+                          "desc_fr": ABILITY_SHORT_FR.get(aid) or ABILITY_DESC_FR.get(aid, ""),
                           "hidden": slot == "H", "usage": ability_usage.get(aid)})
     abilities.sort(key=lambda a: -(a["usage"] or 0))
 
@@ -265,6 +266,9 @@ def main() -> None:
     out.write_text(json.dumps(cards, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(cards)} cards -> {out.relative_to(ROOT)} "
           f"({sum(c['mega'] for c in cards)} Mega, {len(keys) - len(cards)} cosmetic forms merged)")
+    no_short = sorted({a["name_en"] for c in cards for a in c["abilities"] if a["id"] not in ABILITY_SHORT_FR})
+    if no_short:
+        print(f"  no short text in ability_short_fr.json for: {', '.join(no_short)}")
     no_fr = sorted({i["name_en"] for c in cards for i in c["items"] if i["id"] not in ITEM_FR})
     if no_fr:
         print(f"  no French name for items: {', '.join(no_fr)}")

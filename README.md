@@ -41,9 +41,10 @@ Python 3.10+, no dependencies.
 python scripts/fetch_data.py      # download sources into .cache/ (add --refresh to update)
 python scripts/build_data.py      # -> data/cards.json
 python scripts/render.py          # -> dist/cards.html (add card ids to render only those)
-python scripts/check_overflow.py  # optional: lists cards whose content does not fit (needs Edge or Chrome)
+python scripts/check_overflow.py  # optional: lists cards and ability texts that do not fit (needs Edge or Chrome)
 ```
 
 Open `dist/cards.html` in a browser and print on A4 at 100 % scale, no margins, with background graphics on.
-When a card is too full, the page drops its least used popular moves and shortens ability texts;
+Ability texts are one-line summaries from [`data/ability_short_fr.json`](data/ability_short_fr.json).
+When a card is too full, the page drops its least used popular moves, then Soutien / speed control moves missing from the usage data, then items;
 a card that still does not fit is outlined in red.
