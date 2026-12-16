@@ -29,7 +29,7 @@ Card text is in French.
 Megas use the usage data of their base form (Pikalytics does not split it by Mega).
 When a species has several Mega stones (Charizard X/Y, Garchomp / Garchomp Z...), each Mega card takes its
 popular moves from the [Pikalytics builds](https://www.pikalytics.com/builds/charizard) tournament sets holding
-its stone instead, and shows no popular moves under 10 such teams.
+its stone instead,, however few they are.
 Forms that only differ cosmetically share one card. Manual fixes go in
 [`data/overrides.json`](data/overrides.json).
 

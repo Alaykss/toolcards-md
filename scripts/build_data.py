@@ -148,7 +148,6 @@ def mega_builds(base: str) -> dict:
 
 
 MULTI_MEGA = set(sd.multi_mega_species())
-MIN_MEGA_TEAMS = 10
 
 
 # ---------------------------------------------------------------- cards
@@ -185,7 +184,7 @@ def build_card(key: str) -> dict:
     if parent and s["baseSpecies"] in MULTI_MEGA:
         # Base usage mixes this Mega with the other ones: take the tournament sets holding this Mega's stone.
         sets = mega_builds(s["baseSpecies"]).get(sd.to_id(s["requiredItem"]), {})
-        move_usage = sets.get("moves", {}) if sets.get("teams", 0) >= MIN_MEGA_TEAMS else {}
+        move_usage = sets.get("moves", {})
     learnset = sd.learnset_of(key)
 
     shown = set()

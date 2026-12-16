@@ -39,7 +39,8 @@ def esc(s: str) -> str:
 
 def chip(move: dict) -> str:
     bg = TYPE_COLORS.get(move["type"], "#a8a77a")
-    return f'<span class="chip" style="background:{bg};color:{text_on(bg)}">{esc(move["name_fr"])}</span>'
+    unused = "" if move.get("usage") else " unused"
+    return f'<span class="chip{unused}" style="background:{bg};color:{text_on(bg)}">{esc(move["name_fr"])}</span>'
 
 
 def card(c: dict) -> str:
@@ -153,8 +154,9 @@ def main() -> None:
 {body}
 <pre id="overflow" style="display:none"></pre>
 <script>
-// Fit each card: drop the least used popular moves (keep 6), then shorten ability texts
-// to one line, then drop the least used items (keep 4), then drop popular moves down to 3, then items down to 3. Cards that still overflow are outlined in red.
+// Fit each card: drop the least used popular moves (keep 6), then shorten ability texts to one line,
+// then drop Soutien / speed control moves missing from the usage data (from the end of each list),
+// then the least used items (keep 4), then popular moves down to 3, then items down to 3. Cards that still overflow are outlined in red.
 document.fonts.ready.then(() => {{
   const over = e => e.scrollHeight > e.clientHeight + 1;
   const trim = (inner, keep, row = 'popular') => {{
@@ -164,6 +166,12 @@ document.fonts.ready.then(() => {{
   for (const inner of document.querySelectorAll('.inner')) {{
     trim(inner, 6);
     if (over(inner)) inner.classList.add('compact');
+    for (const row of ['support', 'speed']) {{
+      const unused = [...inner.querySelectorAll(`.mrow.${{row}} .chip.unused`)];
+      for (let i = unused.length - 1; i >= 0 && over(inner); i--) unused[i].remove();
+      const r = inner.querySelector(`.mrow.${{row}}`);
+      if (r && !r.querySelector('.chip')) r.remove();
+    }}
     trim(inner, 4, 'items');
     trim(inner, 3);
     trim(inner, 3, 'items');

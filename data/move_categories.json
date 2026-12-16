@@ -2,11 +2,15 @@
   "_comment": "Moves always shown on a card when the Pokémon learns them, in this order. Ids are Showdown move ids.",
   "support": {
     "label": "Soutien",
-    "moves": ["fakeout", "taunt", "helpinghand", "wideguard", "followme", "ragepowder"]
+    "moves": ["fakeout", "taunt", "encore", "helpinghand", "wideguard", "followme", "ragepowder",
+              "charm", "featherdance", "coaching", "sunnyday", "raindance", "sandstorm", "snowscape", "hail"]
   },
   "speed": {
     "label": "Contrôle de vitesse",
-    "moves": ["tailwind", "trickroom", "thunderwave", "icywind", "electroweb", "rocktomb", "bulldoze"]
+    "moves": ["tailwind", "trickroom", "thunderwave", "icywind", "electroweb", "rocktomb", "bulldoze",
+              "drumbeating", "mudshot", "lowsweep", "scaryface", "cottonspore", "afteryou", "quash",
+              "dragondance", "quiverdance", "shiftgear", "agility", "rockpolish", "flamecharge", "trailblaze",
+              "aquastep", "esperwing"]
   },
   "popular": {
     "label": "Attaques populaires",
