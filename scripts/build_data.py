@@ -209,12 +209,12 @@ def build_card(key: str) -> dict:
 
     shown = set()
     groups = {}
-    # Pinned moves: only those Pikalytics lists for this Pokémon (its lists stop around 1 %);
-    # all learned ones when there is no usage data at all.
+    # Pinned moves: only those used at min_usage % or more; all learned ones when there is no usage data at all.
     listed = usage.get("listed_moves")
     for group in ("support", "speed"):
         groups[group] = [move_entry(m, move_usage.get(m)) for m in CATEGORIES[group]["moves"]
-                         if m in learnset and (not listed or m in listed)]
+                         if m in learnset and (not listed or (move_usage.get(m) or 0) >= CATEGORIES[group]["min_usage"])]
+        groups[group].sort(key=lambda e: -(e["usage"] or 0))  # most used first, list order breaks ties
         shown |= {m["id"] for m in groups[group]}
     pop = CATEGORIES["popular"]
     popular = sorted(((m, u) for m, u in move_usage.items()

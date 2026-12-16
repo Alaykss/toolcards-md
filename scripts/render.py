@@ -154,7 +154,7 @@ def main() -> None:
 <pre id="overflow" style="display:none"></pre>
 <script>
 // Fit each card: drop the least used popular moves (keep 6), then drop Soutien / speed control moves missing from the usage data (from the end of each list),
-// then the least used items (keep 4), then popular moves down to 3, then items down to 3. Cards that still overflow are outlined in red.
+// then the least used items (keep 4), then popular moves down to 3, then items down to 3, then the least used Soutien (keep 4) and speed control (keep 2) moves. Cards that still overflow are outlined in red.
 document.fonts.ready.then(() => {{
   const over = e => e.scrollHeight > e.clientHeight + 1;
   const trim = (inner, keep, row = 'popular') => {{
@@ -172,6 +172,8 @@ document.fonts.ready.then(() => {{
     trim(inner, 4, 'items');
     trim(inner, 3);
     trim(inner, 3, 'items');
+    trim(inner, 4, 'support');
+    trim(inner, 2, 'speed');
   }}
   const bad = [...document.querySelectorAll('.inner')].filter(over);
   bad.forEach(e => e.parentElement.classList.add('overflow'));

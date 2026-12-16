@@ -16,8 +16,8 @@ so printing can stop after the first pages.
 - Abilities, sorted by usage
 - Held items with at least 1 % usage, Mega stones included (no items on Mega cards, which always hold their stone)
 - Moves, in three groups:
-  - **Soutien** and **Contrôle de vitesse**: shown when the Pokémon learns them and Pikalytics lists them
-    for it (its lists stop around 1 %; all learned ones when there is no usage data)
+  - **Soutien** and **Contrôle de vitesse**: shown when the Pokémon learns them and uses them at 1 % or more,
+    most used first (all learned ones when there is no usage data)
     (lists in [`data/move_categories.json`](data/move_categories.json))
   - **Attaques populaires**: the most used moves (Protect and similar moves show up here)
 
@@ -49,5 +49,5 @@ python scripts/check_overflow.py  # optional: lists cards and ability texts that
 
 Open `dist/cards.html` in a browser and print on A4 at 100 % scale, no margins, with background graphics on.
 Ability texts are one-line summaries from [`data/ability_short_fr.json`](data/ability_short_fr.json).
-When a card is too full, the page drops its least used popular moves, then Soutien / speed control moves missing from the usage data, then items;
-a card that still does not fit is outlined in red.
+When a card is too full, the page drops its least used popular moves, then Soutien / speed control moves missing from the usage data, then items,
+then the least used Soutien and speed control moves; a card that still does not fit is outlined in red.
