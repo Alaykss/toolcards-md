@@ -39,8 +39,8 @@ def esc(s: str) -> str:
 
 def chip(move: dict) -> str:
     bg = TYPE_COLORS.get(move["type"], "#a8a77a")
-    unused = "" if move.get("usage") else " unused"
-    return f'<span class="chip{unused}" style="background:{bg};color:{text_on(bg)}">{esc(move["name_fr"])}</span>'
+    return (f'<span class="chip" data-u="{move.get("usage") or 0}" style="background:{bg};color:{text_on(bg)}">'
+            f'{esc(move["name_fr"])}</span>')
 
 
 def card(c: dict) -> str:
@@ -72,7 +72,8 @@ def card(c: dict) -> str:
             move_rows.append(f'<div class="mrow {group}"><div class="mlabel">{esc(CATEGORIES[group]["label"])}</div>'
                              f'<div class="chips">{"".join(chip(m) for m in moves)}</div></div>')
     if c["items"]:
-        items = "".join(f'<span class="chip item">{esc(i["name_fr"])}</span>' for i in c["items"])
+        items = "".join(f'<span class="chip item" data-u="{i.get("usage") or 0}">{esc(i["name_fr"])}</span>'
+                        for i in c["items"])
         move_rows.insert(0, f'<div class="mrow items"><div class="mlabel">{esc(CATEGORIES["items"]["label"])}</div>'
                             f'<div class="chips">{items}</div></div>')
     if not c["moves"]["popular"] and not c["has_usage"]:
@@ -153,27 +154,32 @@ def main() -> None:
 {body}
 <pre id="overflow" style="display:none"></pre>
 <script>
-// Fit each card: drop the least used popular moves (keep 6), then drop Soutien / speed control moves missing from the usage data (from the end of each list),
-// then the least used items (keep 4), then popular moves down to 3, then items down to 3, then the least used Soutien (keep 4) and speed control (keep 2) moves. Cards that still overflow are outlined in red.
+// Fit each card. Moves compete on usage whatever their category: the least used move chip of the card goes first
+// (Soutien, speed control and popular alike), then items, alternately, until the card fits. A row left empty
+// disappears with its title. Then every hidden chip is tried again, most used first, and kept if the card still
+// fits: this fills the end of the lines. Cards that still overflow are outlined in red.
 document.fonts.ready.then(() => {{
   const over = e => e.scrollHeight > e.clientHeight + 1;
-  const trim = (inner, keep, row = 'popular') => {{
-    const chips = inner.querySelectorAll(`.mrow.${{row}} .chip`);
-    for (let i = chips.length - 1; i >= keep && over(inner); i--) chips[i].remove();
-  }};
+  const shown = c => c.style.display !== 'none';
+  const sync = inner => inner.querySelectorAll('.mrow').forEach(r => {{
+    const chips = r.querySelectorAll('.chip');
+    if (chips.length) r.style.display = [...chips].some(shown) ? '' : 'none';
+  }});
+  const byUsage = list => list.map((c, i) => [c, +c.dataset.u, i]).sort((a, b) => b[1] - a[1] || a[2] - b[2]).map(x => x[0]);
   for (const inner of document.querySelectorAll('.inner')) {{
-    trim(inner, 6);
-    for (const row of ['support', 'speed']) {{
-      const unused = [...inner.querySelectorAll(`.mrow.${{row}} .chip.unused`)];
-      for (let i = unused.length - 1; i >= 0 && over(inner); i--) unused[i].remove();
-      const r = inner.querySelector(`.mrow.${{row}}`);
-      if (r && !r.querySelector('.chip')) r.remove();
+    const moves = byUsage([...inner.querySelectorAll('.mrow.support .chip, .mrow.speed .chip, .mrow.popular .chip')]);
+    const items = byUsage([...inner.querySelectorAll('.mrow.items .chip')]);
+    const drop = (list, keep) => {{
+      for (let i = list.filter(shown).length - 1; i >= keep && over(inner); i--) {{
+        const c = list.filter(shown)[i]; c.style.display = 'none'; sync(inner);
+      }}
+    }};
+    drop(moves, 8); drop(items, 4); drop(moves, 5); drop(items, 3); drop(moves, 1);
+    for (const c of [...moves, ...items]) {{
+      if (shown(c)) continue;
+      c.style.display = ''; sync(inner);
+      if (over(inner)) {{ c.style.display = 'none'; sync(inner); }}
     }}
-    trim(inner, 4, 'items');
-    trim(inner, 3);
-    trim(inner, 3, 'items');
-    trim(inner, 4, 'support');
-    trim(inner, 2, 'speed');
   }}
   const bad = [...document.querySelectorAll('.inner')].filter(over);
   bad.forEach(e => e.parentElement.classList.add('overflow'));

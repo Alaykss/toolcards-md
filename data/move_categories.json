@@ -111,8 +111,8 @@
   },
   "popular": {
     "label": "Attaques populaires",
-    "max": 12,
-    "min_usage": 2.0
+    "max": 40,
+    "min_usage": 1.0
   },
   "items": {
     "label": "Objets tenus",
