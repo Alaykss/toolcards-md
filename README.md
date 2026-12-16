@@ -14,19 +14,19 @@ so printing can stop after the first pages.
 - Base stats (with the change from the base form for Megas)
 - Final Speed: 0 points, 32 points, 32 points with a + nature
 - Abilities, sorted by usage
-- Held items with at least 1 % usage (not on Mega cards, which always hold their stone)
+- Held items with at least 1 % usage, Mega stones included (no items on Mega cards, which always hold their stone)
 - Moves, in three groups:
   - **Soutien** and **Contrôle de vitesse**: shown when the Pokémon learns them and Pikalytics lists them
     for it (its lists stop around 1 %; all learned ones when there is no usage data)
     (lists in [`data/move_categories.json`](data/move_categories.json))
-  - **Attaques populaires**: the most used moves on the Champions ranked ladder (Protect and similar moves show up here)
+  - **Attaques populaires**: the most used moves (Protect and similar moves show up here)
 
 ## Data sources
 
 | What | Source |
 | --- | --- |
 | Legal Pokémon, stats, abilities, learnsets | [Pokémon Showdown](https://github.com/smogon/pokemon-showdown), Champions mod, format `[Gen 9 Champions] VGC 2026 Reg M-D` |
-| Move, item and ability usage | [Pikalytics](https://www.pikalytics.com/pokedex/gen9championsvgc2026regmd), in-game ranked share only (Pokémon Champions Ranked Battle Data, top 10 per list); tournament share only for a list with no in-game data |
+| Move, item and ability usage | [Pikalytics](https://www.pikalytics.com/pokedex/gen9championsvgc2026regmd), moves and items: average of the in-game ranked share (Pokémon Champions Ranked Battle Data, top 10 per list) and the tournament share, or the one there is; abilities: in-game ranked share |
 | French names and ability texts | [PokéAPI](https://github.com/PokeAPI/pokeapi) CSV data |
 
 Megas use the usage data of their base form (Pikalytics does not split it by Mega).

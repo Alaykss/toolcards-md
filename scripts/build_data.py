@@ -101,14 +101,14 @@ def pikalytics(page_name: str) -> dict:
 
     listed = set()  # every move in the list, ladder or tournament column
 
-    def section(title: str) -> dict:
+    def section(title: str, merge: bool) -> dict:
+        """merge: average of the in-game ranked and tournament shares (the one there is when a row has
+        only one). Otherwise in-game ranked only when the list has it, tournament shares if not."""
         m = re.search(rf"<h2[^>]*>{title} for .*?(?=<h2)", page, re.S)
         if not m:
             return {}
         out = {}
-        # In-game ranked ladder (Champions Ranked Battle Data, top 10 per list) only, when the list has it;
-        # tournament shares otherwise.
-        ladder = "pokedex-source-share-ingame" in m.group(0)
+        ladder = "pokedex-source-share-ingame" in m.group(0) and not merge
         for entry in re.split(r'<div class="pokedex-move-entry-new', m.group(0))[1:]:
             name = re.search(r'class="pokedex-ref-link">([^<]+)<', entry) or \
                 re.search(r'pokedex-inline-text-offset">\s*(?:<[^>]+>)*\s*([^<]+?)\s*<', entry)
@@ -121,14 +121,18 @@ def pikalytics(page_name: str) -> dict:
             ingame = [float(v) for ingame, v in shares if ingame]
             if ladder and not ingame:
                 continue
-            out[sd.to_id(htmllib.unescape(name.group(1)))] = (ingame or tournament)[0]
+            if merge:
+                vals = ingame[:1] + tournament[:1]
+                out[sd.to_id(htmllib.unescape(name.group(1)))] = sum(vals) / len(vals)
+            else:
+                out[sd.to_id(htmllib.unescape(name.group(1)))] = (ingame or tournament)[0]
         return out
 
-    moves = section("Best Moves")
+    moves = section("Best Moves", merge=True)
     if not moves:
         return {}
-    return {"moves": moves, "listed_moves": listed, "abilities": section("Best Abilities"),
-            "items": section("Best Items")}
+    return {"moves": moves, "listed_moves": listed, "abilities": section("Best Abilities", merge=False),
+            "items": section("Best Items", merge=True)}
 
 
 def ladder_rank(page_name: str) -> int | None:
@@ -217,12 +221,12 @@ def build_card(key: str) -> dict:
                       if m in learnset and m not in shown and u >= pop["min_usage"]), key=lambda x: -x[1])
     groups["popular"] = [move_entry(m, u) for m, u in popular[: pop["max"]]]
 
-    # Held items; a Mega always holds its stone, and Mega stones are left off base forms too.
+    # Held items; a Mega always holds its stone (no row), the base form lists its Mega stones too.
     items = []
     if not parent:
         it = CATEGORIES["items"]
         ranked = sorted(((i, u) for i, u in usage.get("items", {}).items()
-                         if u >= it["min_usage"] and i not in MEGA_STONES), key=lambda x: -x[1])
+                         if u >= it["min_usage"]), key=lambda x: -x[1])
         items = [{"id": i, "name_fr": ITEM_FR.get(i) or ITEM_EN.get(i, i), "name_en": ITEM_EN.get(i, i), "usage": u}
                  for i, u in ranked[: it["max"]]]
 
