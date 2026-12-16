@@ -140,7 +140,7 @@ def build_card(key: str) -> dict:
     s = dex[key]
     parent = parent_key(s)
     usage_page = dex[parent]["name"] if parent else s["name"]
-    usage = pikalytics(usage_page)
+    usage = pikalytics(usage_page) or pikalytics(s.get("baseSpecies", usage_page))
     move_usage = usage.get("moves", {})
     learnset = sd.learnset_of(key)
 

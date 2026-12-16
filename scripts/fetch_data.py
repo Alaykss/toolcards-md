@@ -5,6 +5,7 @@ Files already in .cache/ are reused unless --refresh is given.
 """
 import sys
 import time
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -83,7 +84,7 @@ def main() -> None:
                     and not dex[k].get("battleOnly")})
     print(f"  {len(names)} pages")
     for name in names:
-        fetch(f"pikalytics/pokemon/{name}.html", f"{PIKALYTICS}/{name}", delay=1.5)
+        fetch(f"pikalytics/pokemon/{name}.html", f"{PIKALYTICS}/{urllib.parse.quote(name)}", delay=1.5)
 
 
 if __name__ == "__main__":
