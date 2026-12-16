@@ -1,0 +1,36 @@
+{
+  "_comment": "Manual fixes. pokeapi_form: Showdown id -> PokeAPI form identifier when names differ. name_fr: forced French card name. ability_desc_fr: short French ability text (by Showdown ability id), replaces the PokeAPI flavor text.",
+  "pokeapi_form": {
+    "taurospaldeacombat": "tauros-paldea-combat-breed",
+    "taurospaldeablaze": "tauros-paldea-blaze-breed",
+    "taurospaldeaaqua": "tauros-paldea-aqua-breed",
+    "basculegionf": "basculegion-female",
+    "greninjabond": "greninja-battle-bond",
+    "indeedeef": "indeedee-female",
+    "squawkabillyblue": "squawkabilly-blue-plumage",
+    "squawkabillyyellow": "squawkabilly-yellow-plumage",
+    "squawkabillywhite": "squawkabilly-white-plumage"
+  },
+  "name_fr": {
+    "basculegion": "Paragruel ♂",
+    "basculegionf": "Paragruel ♀",
+    "meowstic": "Mistigrix ♂",
+    "meowsticmmega": "Méga-Mistigrix ♂",
+    "meowsticfmega": "Méga-Mistigrix ♀",
+    "indeedee": "Wimessir ♂",
+    "indeedeef": "Wimessir ♀"
+  },
+  "ability_name_fr": {
+    "_todo": "Abilities new in Champions: official French names unknown, the English name is shown until filled in here."
+  },
+  "ability_desc_fr": {
+    "spicyspray": "Brûle l’attaquant quand le Pokémon est touché par une attaque.",
+    "eelevate": "Immunisé contre le type Sol. Sa meilleure stat monte d’un cran quand il met K.O. un Pokémon.",
+    "dragonize": "Les capacités de type Normal deviennent de type Dragon et gagnent 20 % de puissance.",
+    "megasol": "Les capacités du Pokémon agissent comme sous un soleil intense.",
+    "auraguard": "Le Pokémon subit moitié moins de dégâts des capacités de contact.",
+    "firemane": "Stat offensive ×1,5 quand le Pokémon utilise une capacité de type Feu.",
+    "specialorder": "Augmente l’Attaque Spéciale d’un cran à l’entrée en combat.",
+    "piercingdrill": "Les capacités de contact traversent les protections et infligent 1/4 des dégâts habituels."
+  }
+}
