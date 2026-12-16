@@ -119,9 +119,9 @@ h2 { margin: 0 0 0.6mm; font-size: 5pt; font-weight: 800; letter-spacing: .08em;
 .delta.neg { color: #b02a2a; }
 .speedline { display: flex; gap: 1mm; }
 .spd { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 0.6mm; background: #fff;
-       border: 0.2mm solid #d3ccdc; border-radius: 1.2mm; padding: 0.2mm 1.1mm; white-space: nowrap; }
-.spd b { font-size: 8pt; line-height: 1; }
-.spd small { font-size: 4.6pt; line-height: 1; color: #4a3f63; }
+       border: 0.2mm solid #d3ccdc; border-radius: 1.2mm; padding: 0.9mm 1.1mm; white-space: nowrap; }
+.spd b { font-size: 8pt; line-height: 1; text-box: trim-both cap alphabetic; }
+.spd small { font-size: 4.6pt; line-height: 1; text-box: trim-both cap alphabetic; color: #4a3f63; }
 .spd.best { border: 0.4mm solid #b8860b; background: #fff4cf; }
 .abilities { display: flex; flex-direction: column; gap: 0.6mm; }
 .ability { background: #fff; border: 0.2mm solid #d3ccdc; border-radius: 1.4mm; padding: 0.5mm 1.4mm;
