@@ -25,7 +25,8 @@ def moves() -> dict:
 def _ts_entries(name: str) -> dict:
     """Top-level `\tkey: {...\n\t},` blocks of a Champions mod .ts file."""
     text = (SD / f"champions-{name}.ts").read_text(encoding="utf-8")
-    return dict(re.findall(r"\n\t(\w+): \{(.*?)\n\t\}", text, re.S))
+    # Empty entries ("key: {},") must not swallow the next one.
+    return {k: body for k, body in re.findall(r"\n\t(\w+): \{(\}|.*?\n\t\})", text, re.S)}
 
 
 @lru_cache

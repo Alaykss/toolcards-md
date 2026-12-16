@@ -675,6 +675,13 @@
      "usage": 9.7
     },
     {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": 4.9
+    },
+    {
      "id": "sunnyday",
      "name_fr": "Zénith",
      "name_en": "Sunny Day",
@@ -712,13 +719,6 @@
      "name_en": "Beat Up",
      "type": "dark",
      "usage": 10.6
-    },
-    {
-     "id": "faketears",
-     "name_fr": "Croco Larme",
-     "name_en": "Fake Tears",
-     "type": "dark",
-     "usage": 4.9
     }
    ]
   },
@@ -803,7 +803,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 31.3
+    }
+   ],
    "speed": [],
    "popular": [
     {
@@ -835,13 +843,6 @@
      "usage": 42.4
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 31.3
-    },
-    {
      "id": "dazzlinggleam",
      "name_fr": "Éclat Magique",
      "name_en": "Dazzling Gleam",
@@ -861,6 +862,13 @@
      "name_en": "Energy Ball",
      "type": "grass",
      "usage": 4.8
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 4.6
     }
    ]
   },
@@ -1602,6 +1610,13 @@
      "name_en": "Charm",
      "type": "fairy",
      "usage": 0.1520912547528517
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": 0.07604562737642585
     }
    ],
    "speed": [
@@ -2295,6 +2310,13 @@
      "usage": 1.9
     },
     {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 3.0
+    },
+    {
      "id": "raindance",
      "name_fr": "Danse Pluie",
      "name_en": "Rain Dance",
@@ -2331,13 +2353,6 @@
      "name_en": "Aurora Veil",
      "type": "ice",
      "usage": 91.3
-    },
-    {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 3.0
     }
    ]
   },
@@ -2406,6 +2421,13 @@
      "usage": 1.9
     },
     {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 3.0
+    },
+    {
      "id": "raindance",
      "name_fr": "Danse Pluie",
      "name_en": "Rain Dance",
@@ -2442,13 +2464,6 @@
      "name_en": "Aurora Veil",
      "type": "ice",
      "usage": 91.3
-    },
-    {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 3.0
     }
    ]
   },
@@ -2516,9 +2531,96 @@
    }
   ],
   "moves": {
-   "support": [],
-   "speed": [],
-   "popular": []
+   "support": [
+    {
+     "id": "helpinghand",
+     "name_fr": "Coup d’Main",
+     "name_en": "Helping Hand",
+     "type": "normal",
+     "usage": 68.8
+    },
+    {
+     "id": "sunnyday",
+     "name_fr": "Zénith",
+     "name_en": "Sunny Day",
+     "type": "fire",
+     "usage": null
+    },
+    {
+     "id": "raindance",
+     "name_fr": "Danse Pluie",
+     "name_en": "Rain Dance",
+     "type": "water",
+     "usage": null
+    }
+   ],
+   "speed": [
+    {
+     "id": "trickroom",
+     "name_fr": "Distorsion",
+     "name_en": "Trick Room",
+     "type": "psychic",
+     "usage": 94.7
+    }
+   ],
+   "popular": [
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 62.9
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 58.5
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 20.5
+    },
+    {
+     "id": "hypervoice",
+     "name_fr": "Mégaphone",
+     "name_en": "Hyper Voice",
+     "type": "normal",
+     "usage": 14.2
+    },
+    {
+     "id": "twinbeam",
+     "name_fr": "Double Laser",
+     "name_en": "Twin Beam",
+     "type": "psychic",
+     "usage": 12.3
+    },
+    {
+     "id": "imprison",
+     "name_fr": "Possessif",
+     "name_en": "Imprison",
+     "type": "psychic",
+     "usage": 11.5
+    },
+    {
+     "id": "expandingforce",
+     "name_fr": "Vaste Pouvoir",
+     "name_en": "Expanding Force",
+     "type": "psychic",
+     "usage": 11.0
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 7.8
+    }
+   ]
   },
   "items": [
    {
@@ -4122,7 +4224,64 @@
   "moves": {
    "support": [],
    "speed": [],
-   "popular": []
+   "popular": [
+    {
+     "id": "electroshot",
+     "name_fr": "Fulgurayon",
+     "name_en": "Electro Shot",
+     "type": "electric",
+     "usage": 93.5
+    },
+    {
+     "id": "flashcannon",
+     "name_fr": "Luminocanon",
+     "name_en": "Flash Cannon",
+     "type": "steel",
+     "usage": 74.0
+    },
+    {
+     "id": "dragonpulse",
+     "name_fr": "Draco-Choc",
+     "name_en": "Dragon Pulse",
+     "type": "dragon",
+     "usage": 72.7
+    },
+    {
+     "id": "snarl",
+     "name_fr": "Aboiement",
+     "name_en": "Snarl",
+     "type": "dark",
+     "usage": 49.3
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 45.9
+    },
+    {
+     "id": "aurasphere",
+     "name_fr": "Aurasphère",
+     "name_en": "Aura Sphere",
+     "type": "fighting",
+     "usage": 29.4
+    },
+    {
+     "id": "dracometeor",
+     "name_fr": "Draco-Météore",
+     "name_en": "Draco Meteor",
+     "type": "dragon",
+     "usage": 22.2
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 4.4
+    }
+   ]
   },
   "items": [
    {
@@ -6936,7 +7095,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 34.4
+    }
+   ],
    "speed": [
     {
      "id": "icywind",
@@ -6969,13 +7136,6 @@
      "usage": 58.7
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 34.4
-    },
-    {
      "id": "muddywater",
      "name_fr": "Ocroupi",
      "name_en": "Muddy Water",
@@ -7002,6 +7162,13 @@
      "name_en": "Hypnosis",
      "type": "psychic",
      "usage": 19.7
+    },
+    {
+     "id": "lifedew",
+     "name_fr": "Fontaine de Vie",
+     "name_en": "Life Dew",
+     "type": "water",
+     "usage": 12.2
     }
    ]
   },
@@ -7666,6 +7833,13 @@
      "name_en": "Taunt",
      "type": "dark",
      "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": null
     }
    ],
    "speed": [
@@ -7790,6 +7964,13 @@
      "name_fr": "Provoc",
      "name_en": "Taunt",
      "type": "dark",
+     "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
      "usage": null
     }
    ],
@@ -7946,6 +8127,13 @@
      "name_en": "Taunt",
      "type": "dark",
      "usage": 3.7
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": 5.5
     }
    ],
    "speed": [
@@ -7992,13 +8180,6 @@
      "name_en": "Sucker Punch",
      "type": "dark",
      "usage": 7.9
-    },
-    {
-     "id": "faketears",
-     "name_fr": "Croco Larme",
-     "name_en": "Fake Tears",
-     "type": "dark",
-     "usage": 5.5
     },
     {
      "id": "foulplay",
@@ -9713,7 +9894,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 12.4
+    }
+   ],
    "speed": [
     {
      "id": "tailwind",
@@ -9788,11 +9977,11 @@
      "usage": 17.6
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 12.4
+     "id": "hurricane",
+     "name_fr": "Vent Violent",
+     "name_en": "Hurricane",
+     "type": "flying",
+     "usage": 12.3
     }
    ]
   },
@@ -9887,7 +10076,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 12.4
+    }
+   ],
    "speed": [
     {
      "id": "tailwind",
@@ -9962,11 +10159,11 @@
      "usage": 17.6
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 12.4
+     "id": "hurricane",
+     "name_fr": "Vent Violent",
+     "name_en": "Hurricane",
+     "type": "flying",
+     "usage": 12.3
     }
    ]
   },
@@ -11929,6 +12126,13 @@
      "name_en": "Helping Hand",
      "type": "normal",
      "usage": 10.2
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 14.0
     }
    ],
    "speed": [
@@ -11982,13 +12186,6 @@
      "name_en": "Hypnosis",
      "type": "psychic",
      "usage": 15.4
-    },
-    {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 14.0
     }
    ]
   },
@@ -15705,7 +15902,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 4.1
+    }
+   ],
    "speed": [],
    "popular": [
     {
@@ -16656,6 +16861,13 @@
      "name_en": "Helping Hand",
      "type": "normal",
      "usage": null
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
     }
    ],
    "speed": [
@@ -16975,9 +17187,82 @@
    }
   ],
   "moves": {
-   "support": [],
-   "speed": [],
-   "popular": []
+   "support": [
+    {
+     "id": "helpinghand",
+     "name_fr": "Coup d’Main",
+     "name_en": "Helping Hand",
+     "type": "normal",
+     "usage": null
+    }
+   ],
+   "speed": [
+    {
+     "id": "trickroom",
+     "name_fr": "Distorsion",
+     "name_en": "Trick Room",
+     "type": "psychic",
+     "usage": 86.9
+    }
+   ],
+   "popular": [
+    {
+     "id": "dazzlinggleam",
+     "name_fr": "Éclat Magique",
+     "name_en": "Dazzling Gleam",
+     "type": "fairy",
+     "usage": 92.2
+    },
+    {
+     "id": "expandingforce",
+     "name_fr": "Vaste Pouvoir",
+     "name_en": "Expanding Force",
+     "type": "psychic",
+     "usage": 72.9
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 65.9
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 19.0
+    },
+    {
+     "id": "mysticalfire",
+     "name_fr": "Feu Ensorcelé",
+     "name_en": "Mystical Fire",
+     "type": "fire",
+     "usage": 14.8
+    },
+    {
+     "id": "magicpowder",
+     "name_fr": "Poudre Magique",
+     "name_en": "Magic Powder",
+     "type": "psychic",
+     "usage": 13.0
+    },
+    {
+     "id": "drainingkiss",
+     "name_fr": "Vampibaiser",
+     "name_en": "Draining Kiss",
+     "type": "fairy",
+     "usage": 3.8
+    },
+    {
+     "id": "gigadrain",
+     "name_fr": "Giga-Sangsue",
+     "name_en": "Giga Drain",
+     "type": "grass",
+     "usage": 3.2
+    }
+   ]
   },
   "items": [
    {
@@ -19493,6 +19778,13 @@
   "moves": {
    "support": [
     {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
+    },
+    {
      "id": "sunnyday",
      "name_fr": "Zénith",
      "name_en": "Sunny Day",
@@ -19633,6 +19925,13 @@
   ],
   "moves": {
    "support": [
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
+    },
     {
      "id": "sunnyday",
      "name_fr": "Zénith",
@@ -20838,6 +21137,13 @@
      "name_en": "Wide Guard",
      "type": "rock",
      "usage": 62.2
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 17.5
     }
    ],
    "speed": [],
@@ -20869,13 +21175,6 @@
      "name_en": "Recover",
      "type": "normal",
      "usage": 30.8
-    },
-    {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 17.5
     },
     {
      "id": "stockpile",
@@ -20995,6 +21294,13 @@
      "name_en": "Taunt",
      "type": "dark",
      "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 6.5
     }
    ],
    "speed": [
@@ -21163,6 +21469,13 @@
      "name_en": "Taunt",
      "type": "dark",
      "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 6.5
     }
    ],
    "speed": [
@@ -22418,7 +22731,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 14.0
+    }
+   ],
    "speed": [
     {
      "id": "icywind",
@@ -23417,8 +23738,30 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "helpinghand",
+     "name_fr": "Coup d’Main",
+     "name_en": "Helping Hand",
+     "type": "normal",
+     "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": null
+    }
+   ],
    "speed": [
+    {
+     "id": "icywind",
+     "name_fr": "Vent Glace",
+     "name_en": "Icy Wind",
+     "type": "ice",
+     "usage": 11.5
+    },
     {
      "id": "rocktomb",
      "name_fr": "Tomberoche",
@@ -23429,11 +23772,60 @@
    ],
    "popular": [
     {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 67.5
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 59.1
+    },
+    {
      "id": "protect",
      "name_fr": "Abri",
      "name_en": "Protect",
      "type": "normal",
      "usage": 45.8
+    },
+    {
+     "id": "watershuriken",
+     "name_fr": "Sheauriken",
+     "name_en": "Water Shuriken",
+     "type": "water",
+     "usage": 39.2
+    },
+    {
+     "id": "hydropump",
+     "name_fr": "Hydrocanon",
+     "name_en": "Hydro Pump",
+     "type": "water",
+     "usage": 23.7
+    },
+    {
+     "id": "extrasensory",
+     "name_fr": "Extrasenseur",
+     "name_en": "Extrasensory",
+     "type": "psychic",
+     "usage": 16.4
+    },
+    {
+     "id": "sludgewave",
+     "name_fr": "Cradovague",
+     "name_en": "Sludge Wave",
+     "type": "poison",
+     "usage": 15.2
+    },
+    {
+     "id": "flipturn",
+     "name_fr": "Eau Revoir",
+     "name_en": "Flip Turn",
+     "type": "water",
+     "usage": 11.8
     }
    ]
   },
@@ -23544,6 +23936,13 @@
      "name_fr": "Coup d’Main",
      "name_en": "Helping Hand",
      "type": "normal",
+     "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
      "usage": null
     }
    ],
@@ -23719,6 +24118,13 @@
      "name_fr": "Coup d’Main",
      "name_en": "Helping Hand",
      "type": "normal",
+     "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
      "usage": null
     }
    ],
@@ -24817,6 +25223,13 @@
      "name_en": "Helping Hand",
      "type": "normal",
      "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 9.4
     }
    ],
    "speed": [
@@ -24879,18 +25292,18 @@
      "usage": 21.2
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 9.4
-    },
-    {
      "id": "grassknot",
      "name_fr": "Nœud Herbe",
      "name_en": "Grass Knot",
      "type": "grass",
      "usage": 9.4
+    },
+    {
+     "id": "hydrocannon",
+     "name_fr": "Hydroblast",
+     "name_en": "Hydro Cannon",
+     "type": "water",
+     "usage": 7.9
     }
    ]
   },
@@ -26561,7 +26974,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 35.3
+    }
+   ],
    "speed": [
     {
      "id": "tailwind",
@@ -26592,13 +27013,6 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 68.0
-    },
-    {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 35.3
     },
     {
      "id": "roost",
@@ -26634,6 +27048,13 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 17.9
+    },
+    {
+     "id": "perishsong",
+     "name_fr": "Requiem",
+     "name_en": "Perish Song",
+     "type": "normal",
+     "usage": 9.7
     }
    ]
   },
@@ -26693,7 +27114,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 35.3
+    }
+   ],
    "speed": [
     {
      "id": "tailwind",
@@ -26724,13 +27153,6 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 68.0
-    },
-    {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 35.3
     },
     {
      "id": "roost",
@@ -26766,6 +27188,13 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 17.9
+    },
+    {
+     "id": "perishsong",
+     "name_fr": "Requiem",
+     "name_en": "Perish Song",
+     "type": "normal",
+     "usage": 9.7
     }
    ]
   },
@@ -26852,6 +27281,13 @@
      "name_fr": "Provoc",
      "name_en": "Taunt",
      "type": "dark",
+     "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
      "usage": null
     },
     {
@@ -27343,7 +27779,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 19.2
+    }
+   ],
    "speed": [],
    "popular": [
     {
@@ -27396,11 +27840,11 @@
      "usage": 19.2
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 19.2
+     "id": "throatchop",
+     "name_fr": "Exécu-Son",
+     "name_en": "Throat Chop",
+     "type": "dark",
+     "usage": 4.7
     }
    ]
   },
@@ -29014,6 +29458,13 @@
      "usage": 16.2
     },
     {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": 18.7
+    },
+    {
      "id": "sunnyday",
      "name_fr": "Zénith",
      "name_en": "Sunny Day",
@@ -29072,13 +29523,6 @@
      "name_en": "Skill Swap",
      "type": "psychic",
      "usage": 20.5
-    },
-    {
-     "id": "faketears",
-     "name_fr": "Croco Larme",
-     "name_en": "Fake Tears",
-     "type": "dark",
-     "usage": 18.7
     },
     {
      "id": "reflect",
@@ -29197,6 +29641,13 @@
      "usage": 16.2
     },
     {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": 18.7
+    },
+    {
      "id": "sunnyday",
      "name_fr": "Zénith",
      "name_en": "Sunny Day",
@@ -29255,13 +29706,6 @@
      "name_en": "Skill Swap",
      "type": "psychic",
      "usage": 20.5
-    },
-    {
-     "id": "faketears",
-     "name_fr": "Croco Larme",
-     "name_en": "Fake Tears",
-     "type": "dark",
-     "usage": 18.7
     },
     {
      "id": "reflect",
@@ -30164,6 +30608,13 @@
      "name_en": "Charm",
      "type": "fairy",
      "usage": null
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
     }
    ],
    "speed": [
@@ -30802,7 +31253,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 15.3
+    }
+   ],
    "speed": [
     {
      "id": "icywind",
@@ -30863,18 +31322,18 @@
      "usage": 20.7
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 15.3
-    },
-    {
      "id": "yawn",
      "name_fr": "Bâillement",
      "name_en": "Yawn",
      "type": "normal",
      "usage": 12.7
+    },
+    {
+     "id": "mirrorcoat",
+     "name_fr": "Voile Miroir",
+     "name_en": "Mirror Coat",
+     "type": "psychic",
+     "usage": 7.2
     }
    ]
   },
@@ -32194,9 +32653,74 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "sunnyday",
+     "name_fr": "Zénith",
+     "name_en": "Sunny Day",
+     "type": "fire",
+     "usage": 9.2
+    }
+   ],
    "speed": [],
-   "popular": []
+   "popular": [
+    {
+     "id": "heatwave",
+     "name_fr": "Canicule",
+     "name_en": "Heat Wave",
+     "type": "fire",
+     "usage": 94.2
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 93.8
+    },
+    {
+     "id": "overheat",
+     "name_fr": "Surchauffe",
+     "name_en": "Overheat",
+     "type": "fire",
+     "usage": 54.6
+    },
+    {
+     "id": "scorchingsands",
+     "name_fr": "Sable Ardent",
+     "name_en": "Scorching Sands",
+     "type": "ground",
+     "usage": 47.8
+    },
+    {
+     "id": "hypervoice",
+     "name_fr": "Mégaphone",
+     "name_en": "Hyper Voice",
+     "type": "normal",
+     "usage": 35.2
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 16.1
+    },
+    {
+     "id": "solarbeam",
+     "name_fr": "Lance-Soleil",
+     "name_en": "Solar Beam",
+     "type": "grass",
+     "usage": 14.5
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 8.0
+    }
+   ]
   },
   "items": [],
   "has_usage": true,
@@ -32262,9 +32786,74 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "sunnyday",
+     "name_fr": "Zénith",
+     "name_en": "Sunny Day",
+     "type": "fire",
+     "usage": 9.2
+    }
+   ],
    "speed": [],
-   "popular": []
+   "popular": [
+    {
+     "id": "heatwave",
+     "name_fr": "Canicule",
+     "name_en": "Heat Wave",
+     "type": "fire",
+     "usage": 94.2
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 93.8
+    },
+    {
+     "id": "overheat",
+     "name_fr": "Surchauffe",
+     "name_en": "Overheat",
+     "type": "fire",
+     "usage": 54.6
+    },
+    {
+     "id": "scorchingsands",
+     "name_fr": "Sable Ardent",
+     "name_en": "Scorching Sands",
+     "type": "ground",
+     "usage": 47.8
+    },
+    {
+     "id": "hypervoice",
+     "name_fr": "Mégaphone",
+     "name_en": "Hyper Voice",
+     "type": "normal",
+     "usage": 35.2
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 16.1
+    },
+    {
+     "id": "solarbeam",
+     "name_fr": "Lance-Soleil",
+     "name_en": "Solar Beam",
+     "type": "grass",
+     "usage": 14.5
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 8.0
+    }
+   ]
   },
   "items": [],
   "has_usage": true,
@@ -32852,6 +33441,13 @@
      "name_fr": "Charme",
      "name_en": "Charm",
      "type": "fairy",
+     "usage": null
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
      "usage": null
     }
    ],
@@ -35606,6 +36202,13 @@
      "usage": 24.6
     },
     {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": 30.3
+    },
+    {
      "id": "sunnyday",
      "name_fr": "Zénith",
      "name_en": "Sunny Day",
@@ -35636,13 +36239,6 @@
      "name_en": "Screech",
      "type": "normal",
      "usage": 40.9
-    },
-    {
-     "id": "faketears",
-     "name_fr": "Croco Larme",
-     "name_en": "Fake Tears",
-     "type": "dark",
-     "usage": 30.3
     },
     {
      "id": "foulplay",
@@ -36431,7 +37027,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 17.8
+    }
+   ],
    "speed": [
     {
      "id": "icywind",
@@ -36485,18 +37089,18 @@
      "usage": 19.8
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 17.8
-    },
-    {
      "id": "thunderbolt",
      "name_fr": "Tonnerre",
      "name_en": "Thunderbolt",
      "type": "electric",
      "usage": 17.0
+    },
+    {
+     "id": "scald",
+     "name_fr": "Ébullition",
+     "name_en": "Scald",
+     "type": "water",
+     "usage": 14.5
     }
    ]
   },
@@ -36564,7 +37168,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 17.8
+    }
+   ],
    "speed": [
     {
      "id": "icywind",
@@ -36618,18 +37230,18 @@
      "usage": 19.8
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 17.8
-    },
-    {
      "id": "thunderbolt",
      "name_fr": "Tonnerre",
      "name_en": "Thunderbolt",
      "type": "electric",
      "usage": 17.0
+    },
+    {
+     "id": "scald",
+     "name_fr": "Ébullition",
+     "name_en": "Scald",
+     "type": "water",
+     "usage": 14.5
     }
    ]
   },
@@ -37361,6 +37973,13 @@
   "moves": {
    "support": [
     {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 9.8
+    },
+    {
      "id": "sandstorm",
      "name_fr": "Tempête de Sable",
      "name_en": "Sandstorm",
@@ -37536,7 +38155,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 15.1
+    }
+   ],
    "speed": [
     {
      "id": "tailwind",
@@ -37597,13 +38224,6 @@
      "usage": 15.6
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 15.1
-    },
-    {
      "id": "shadowsneak",
      "name_fr": "Ombre Portée",
      "name_en": "Shadow Sneak",
@@ -37616,6 +38236,13 @@
      "name_en": "Upper Hand",
      "type": "fighting",
      "usage": 7.6
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 7.0
     }
    ]
   },
@@ -37702,6 +38329,20 @@
   "moves": {
    "support": [
     {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 36.3
+    },
+    {
      "id": "raindance",
      "name_fr": "Danse Pluie",
      "name_en": "Rain Dance",
@@ -37741,13 +38382,6 @@
      "usage": 41.2
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 36.3
-    },
-    {
      "id": "allyswitch",
      "name_fr": "Interversion",
      "name_en": "Ally Switch",
@@ -37774,6 +38408,13 @@
      "name_en": "Hex",
      "type": "ghost",
      "usage": 11.7
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 11.4
     }
    ]
   },
@@ -38966,6 +39607,13 @@
      "usage": 10.8
     },
     {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
+    },
+    {
      "id": "raindance",
      "name_fr": "Danse Pluie",
      "name_en": "Rain Dance",
@@ -39144,6 +39792,13 @@
   "moves": {
    "support": [
     {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 9.1
+    },
+    {
      "id": "sandstorm",
      "name_fr": "Tempête de Sable",
      "name_en": "Sandstorm",
@@ -39211,11 +39866,11 @@
      "usage": 10.0
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 9.1
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 5.3
     }
    ]
   },
@@ -39450,7 +40105,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 26.0
+    }
+   ],
    "speed": [
     {
      "id": "icywind",
@@ -39497,13 +40160,6 @@
      "usage": 29.9
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 26.0
-    },
-    {
      "id": "recover",
      "name_fr": "Soin",
      "name_en": "Recover",
@@ -39523,6 +40179,13 @@
      "name_en": "Flash Cannon",
      "type": "steel",
      "usage": 14.2
+    },
+    {
+     "id": "iceshard",
+     "name_fr": "Éclats Glace",
+     "name_en": "Ice Shard",
+     "type": "ice",
+     "usage": 12.1
     }
    ]
   },
@@ -39802,7 +40465,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 5.6
+    }
+   ],
    "speed": [],
    "popular": [
     {
@@ -39855,11 +40526,11 @@
      "usage": 21.5
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 5.6
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 5.3
     }
    ]
   },
@@ -40177,6 +40848,13 @@
      "name_en": "Helping Hand",
      "type": "normal",
      "usage": null
+    },
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 17.0
     }
    ],
    "speed": [
@@ -40223,13 +40901,6 @@
      "name_en": "Expanding Force",
      "type": "psychic",
      "usage": 17.3
-    },
-    {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 17.0
     },
     {
      "id": "skillswap",
@@ -41682,6 +42353,13 @@
      "usage": null
     },
     {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 22.3
+    },
+    {
      "id": "raindance",
      "name_fr": "Danse Pluie",
      "name_en": "Rain Dance",
@@ -41735,13 +42413,6 @@
      "usage": 33.9
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 22.3
-    },
-    {
      "id": "detect",
      "name_fr": "Détection",
      "name_en": "Detect",
@@ -41754,6 +42425,13 @@
      "name_en": "Acid Armor",
      "type": "poison",
      "usage": 16.0
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 15.0
     }
    ]
   },
@@ -43185,6 +43863,13 @@
      "name_en": "Helping Hand",
      "type": "normal",
      "usage": 6.9
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
     },
     {
      "id": "sunnyday",
@@ -44820,6 +45505,13 @@
      "name_en": "Charm",
      "type": "fairy",
      "usage": 7.8
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
     }
    ],
    "speed": [
@@ -45320,6 +46012,13 @@
   "moves": {
    "support": [
     {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 22.0
+    },
+    {
      "id": "raindance",
      "name_fr": "Danse Pluie",
      "name_en": "Rain Dance",
@@ -45373,13 +46072,6 @@
      "usage": 23.2
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 22.0
-    },
-    {
      "id": "woodhammer",
      "name_fr": "Martobois",
      "name_en": "Wood Hammer",
@@ -45392,6 +46084,13 @@
      "name_en": "Phantom Force",
      "type": "ghost",
      "usage": 16.4
+    },
+    {
+     "id": "leechseed",
+     "name_fr": "Vampigraine",
+     "name_en": "Leech Seed",
+     "type": "grass",
+     "usage": 16.1
     }
    ]
   },
@@ -46494,8 +47193,73 @@
   ],
   "moves": {
    "support": [],
-   "speed": [],
-   "popular": []
+   "speed": [
+    {
+     "id": "trickroom",
+     "name_fr": "Distorsion",
+     "name_en": "Trick Room",
+     "type": "psychic",
+     "usage": 44.3
+    }
+   ],
+   "popular": [
+    {
+     "id": "explosion",
+     "name_fr": "Explosion",
+     "name_en": "Explosion",
+     "type": "normal",
+     "usage": 64.9
+    },
+    {
+     "id": "poltergeist",
+     "name_fr": "Esprit Frappeur",
+     "name_en": "Poltergeist",
+     "type": "ghost",
+     "usage": 64.1
+    },
+    {
+     "id": "powerwhip",
+     "name_fr": "Mégafouet",
+     "name_en": "Power Whip",
+     "type": "grass",
+     "usage": 31.1
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 25.6
+    },
+    {
+     "id": "trickortreat",
+     "name_fr": "Halloween",
+     "name_en": "Trick-or-Treat",
+     "type": "ghost",
+     "usage": 21.8
+    },
+    {
+     "id": "shadowsneak",
+     "name_fr": "Ombre Portée",
+     "name_en": "Shadow Sneak",
+     "type": "ghost",
+     "usage": 21.6
+    },
+    {
+     "id": "leechseed",
+     "name_fr": "Vampigraine",
+     "name_en": "Leech Seed",
+     "type": "grass",
+     "usage": 14.4
+    },
+    {
+     "id": "destinybond",
+     "name_fr": "Lien du Destin",
+     "name_en": "Destiny Bond",
+     "type": "ghost",
+     "usage": 13.9
+    }
+   ]
   },
   "items": [
    {
@@ -47564,6 +48328,13 @@
      "name_en": "Taunt",
      "type": "dark",
      "usage": 10.2
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": null
     }
    ],
    "speed": [],
@@ -48825,8 +49596,73 @@
   ],
   "moves": {
    "support": [],
-   "speed": [],
-   "popular": []
+   "speed": [
+    {
+     "id": "bulldoze",
+     "name_fr": "Piétisol",
+     "name_en": "Bulldoze",
+     "type": "ground",
+     "usage": null
+    }
+   ],
+   "popular": [
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 62.3
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 54.4
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 51.3
+    },
+    {
+     "id": "icepunch",
+     "name_fr": "Poing Glace",
+     "name_en": "Ice Punch",
+     "type": "ice",
+     "usage": 40.5
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 36.9
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 34.0
+    },
+    {
+     "id": "quickattack",
+     "name_fr": "Vive-Attaque",
+     "name_en": "Quick Attack",
+     "type": "normal",
+     "usage": 26.8
+    },
+    {
+     "id": "bodyslam",
+     "name_fr": "Plaquage",
+     "name_en": "Body Slam",
+     "type": "normal",
+     "usage": 17.6
+    }
+   ]
   },
   "items": [
    {
@@ -50708,7 +51544,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 16.6
+    }
+   ],
    "speed": [
     {
      "id": "tailwind",
@@ -50755,13 +51599,6 @@
      "usage": 18.2
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 16.6
-    },
-    {
      "id": "shadowsneak",
      "name_fr": "Ombre Portée",
      "name_en": "Shadow Sneak",
@@ -50774,6 +51611,13 @@
      "name_en": "Steel Wing",
      "type": "steel",
      "usage": 10.0
+    },
+    {
+     "id": "bravebird",
+     "name_fr": "Rapace",
+     "name_en": "Brave Bird",
+     "type": "flying",
+     "usage": 8.3
     }
    ]
   },
@@ -50874,7 +51718,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 21.5
+    }
+   ],
    "speed": [
     {
      "id": "rocktomb",
@@ -50928,13 +51780,6 @@
      "usage": 26.6
     },
     {
-     "id": "haze",
-     "name_fr": "Buée Noire",
-     "name_en": "Haze",
-     "type": "ice",
-     "usage": 21.5
-    },
-    {
      "id": "suckerpunch",
      "name_fr": "Coup Bas",
      "name_en": "Sucker Punch",
@@ -50947,6 +51792,13 @@
      "name_en": "Earthquake",
      "type": "ground",
      "usage": 16.9
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 15.0
     }
    ]
   },
@@ -51858,9 +52710,74 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "wideguard",
+     "name_fr": "Garde Large",
+     "name_en": "Wide Guard",
+     "type": "rock",
+     "usage": 62.8
+    }
+   ],
    "speed": [],
-   "popular": []
+   "popular": [
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 85.3
+    },
+    {
+     "id": "icespinner",
+     "name_fr": "Cryo-Pirouette",
+     "name_en": "Ice Spinner",
+     "type": "ice",
+     "usage": 41.5
+    },
+    {
+     "id": "mirrorcoat",
+     "name_fr": "Voile Miroir",
+     "name_en": "Mirror Coat",
+     "type": "psychic",
+     "usage": 31.2
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 26.7
+    },
+    {
+     "id": "heavyslam",
+     "name_fr": "Tacle Lourd",
+     "name_en": "Heavy Slam",
+     "type": "steel",
+     "usage": 18.2
+    },
+    {
+     "id": "recover",
+     "name_fr": "Soin",
+     "name_en": "Recover",
+     "type": "normal",
+     "usage": 18.2
+    },
+    {
+     "id": "iciclecrash",
+     "name_fr": "Chute Glace",
+     "name_en": "Icicle Crash",
+     "type": "ice",
+     "usage": 14.7
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 13.7
+    }
+   ]
   },
   "items": [
    {
@@ -53128,6 +54045,13 @@
      "name_en": "Taunt",
      "type": "dark",
      "usage": 22.0
+    },
+    {
+     "id": "faketears",
+     "name_fr": "Croco Larme",
+     "name_en": "Fake Tears",
+     "type": "dark",
+     "usage": 21.5
     }
    ],
    "speed": [
@@ -53174,13 +54098,6 @@
      "name_en": "Parting Shot",
      "type": "dark",
      "usage": 24.6
-    },
-    {
-     "id": "faketears",
-     "name_fr": "Croco Larme",
-     "name_en": "Fake Tears",
-     "type": "dark",
-     "usage": 21.5
     },
     {
      "id": "grassknot",
@@ -54944,7 +55861,15 @@
    }
   ],
   "moves": {
-   "support": [],
+   "support": [
+    {
+     "id": "haze",
+     "name_fr": "Buée Noire",
+     "name_en": "Haze",
+     "type": "ice",
+     "usage": 15.9
+    }
+   ],
    "speed": [],
    "popular": [
     {

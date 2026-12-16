@@ -3,7 +3,7 @@
   "support": {
     "label": "Soutien",
     "moves": ["fakeout", "taunt", "encore", "helpinghand", "wideguard", "followme", "ragepowder",
-              "charm", "featherdance", "coaching", "sunnyday", "raindance", "sandstorm", "snowscape", "hail"]
+              "charm", "featherdance", "faketears", "haze", "coaching", "sunnyday", "raindance", "sandstorm", "snowscape", "hail"]
   },
   "speed": {
     "label": "Contrôle de vitesse",
