@@ -22736,7 +22736,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": true,
     "usage": 72.8
    },
@@ -29414,7 +29414,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": true,
     "usage": 80.0
    },
@@ -38916,7 +38916,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": false,
     "usage": 0.2
    }
@@ -41432,7 +41432,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": true,
     "usage": 8.9
    },
@@ -41627,7 +41627,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": false,
     "usage": 8.9
    }
@@ -46970,7 +46970,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": false,
     "usage": 4.8
    },
@@ -47885,7 +47885,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": true,
     "usage": 1.2
    }
@@ -52464,7 +52464,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": false,
     "usage": 40.9
    },
@@ -62144,7 +62144,7 @@
     "id": "infiltrator",
     "name_fr": "Infiltration",
     "name_en": "Infiltrator",
-    "desc_fr": "Ignore Abri-like, Clone et écrans.",
+    "desc_fr": "Ignore Clone, Brume et les écrans.",
     "hidden": false,
     "usage": 14.8
    },
