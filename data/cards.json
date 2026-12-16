@@ -100,6 +100,13 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 3.25
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 2.7
     }
    ]
   },
@@ -279,6 +286,13 @@
      "name_en": "Swords Dance",
      "type": "normal",
      "usage": 5.2
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 3.8
     }
    ]
   },
@@ -725,6 +739,13 @@
      "name_en": "Beat Up",
      "type": "dark",
      "usage": 8.9
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 2.9
     }
    ]
   },
@@ -880,6 +901,13 @@
      "name_fr": "Éco-Sphère",
      "name_en": "Energy Ball",
      "type": "grass",
+     "usage": 3.15
+    },
+    {
+     "id": "hydrocannon",
+     "name_fr": "Hydroblast",
+     "name_en": "Hydro Cannon",
+     "type": "water",
      "usage": 3.15
     }
    ]
@@ -1161,6 +1189,41 @@
      "name_en": "Hyper Beam",
      "type": "normal",
      "usage": 3.5
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 2.9
+    },
+    {
+     "id": "reflect",
+     "name_fr": "Protection",
+     "name_en": "Reflect",
+     "type": "psychic",
+     "usage": 2.7
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 2.7
+    },
+    {
+     "id": "ancientpower",
+     "name_fr": "Pouvoir Antique",
+     "name_en": "Ancient Power",
+     "type": "rock",
+     "usage": 2.4000000000000004
+    },
+    {
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 2.0
     }
    ]
   },
@@ -1317,6 +1380,34 @@
      "name_en": "Draco Meteor",
      "type": "dragon",
      "usage": 20.55
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 13.2
+    },
+    {
+     "id": "dragonpulse",
+     "name_fr": "Draco-Choc",
+     "name_en": "Dragon Pulse",
+     "type": "dragon",
+     "usage": 12.5
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 3.8
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 2.2
     }
    ]
   },
@@ -2213,6 +2304,27 @@
      "name_en": "Liquidation",
      "type": "water",
      "usage": 12.75
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 2.4
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 2.4
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 2.0
     }
    ]
   },
@@ -2357,6 +2469,13 @@
      "name_en": "Aurora Veil",
      "type": "ice",
      "usage": 93.4
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 2.3
     }
    ]
   },
@@ -2468,6 +2587,13 @@
      "name_en": "Aurora Veil",
      "type": "ice",
      "usage": 93.4
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 2.3
     }
    ]
   },
@@ -2630,6 +2756,27 @@
      "name_en": "Psychic Noise",
      "type": "psychic",
      "usage": 6.8
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 5.0
+    },
+    {
+     "id": "roar",
+     "name_fr": "Hurlement",
+     "name_en": "Roar",
+     "type": "normal",
+     "usage": 3.3
+    },
+    {
+     "id": "beatup",
+     "name_fr": "Baston",
+     "name_en": "Beat Up",
+     "type": "dark",
+     "usage": 2.1
     }
    ]
   },
@@ -3000,6 +3147,20 @@
      "name_en": "Hurricane",
      "type": "flying",
      "usage": 4.65
+    },
+    {
+     "id": "dragonpulse",
+     "name_fr": "Draco-Choc",
+     "name_en": "Dragon Pulse",
+     "type": "dragon",
+     "usage": 2.7
+    },
+    {
+     "id": "airslash",
+     "name_fr": "Lame d’Air",
+     "name_en": "Air Slash",
+     "type": "flying",
+     "usage": 2.3499999999999996
     }
    ]
   },
@@ -3154,6 +3315,13 @@
      "name_en": "Mystical Fire",
      "type": "fire",
      "usage": 3.5
+    },
+    {
+     "id": "dazzlinggleam",
+     "name_fr": "Éclat Magique",
+     "name_en": "Dazzling Gleam",
+     "type": "fairy",
+     "usage": 2.5
     }
    ]
   },
@@ -3302,6 +3470,13 @@
      "name_en": "Swords Dance",
      "type": "normal",
      "usage": 28.1
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 2.35
     }
    ]
   },
@@ -3448,6 +3623,13 @@
      "name_en": "Final Gambit",
      "type": "fighting",
      "usage": 3.35
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 2.4499999999999997
     }
    ]
   },
@@ -3559,6 +3741,13 @@
      "name_en": "Final Gambit",
      "type": "fighting",
      "usage": 3.35
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 2.4499999999999997
     }
    ]
   },
@@ -3681,6 +3870,20 @@
      "name_en": "Dazzling Gleam",
      "type": "fairy",
      "usage": 3.6
+    },
+    {
+     "id": "steelbeam",
+     "name_fr": "Métalaser",
+     "name_en": "Steel Beam",
+     "type": "steel",
+     "usage": 2.85
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 2.1
     }
    ]
   },
@@ -3841,6 +4044,13 @@
      "name_en": "Heat Wave",
      "type": "fire",
      "usage": 3.9
+    },
+    {
+     "id": "dragonclaw",
+     "name_fr": "Draco-Griffe",
+     "name_en": "Dragon Claw",
+     "type": "dragon",
+     "usage": 2.25
     }
    ]
   },
@@ -3966,6 +4176,13 @@
      "name_en": "Heat Wave",
      "type": "fire",
      "usage": 3.9
+    },
+    {
+     "id": "dragonclaw",
+     "name_fr": "Draco-Griffe",
+     "name_en": "Dragon Claw",
+     "type": "dragon",
+     "usage": 2.25
     }
    ]
   },
@@ -4453,6 +4670,20 @@
      "name_en": "Ice Beam",
      "type": "ice",
      "usage": 6.05
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 2.65
+    },
+    {
+     "id": "hydropump",
+     "name_fr": "Hydrocanon",
+     "name_en": "Hydro Pump",
+     "type": "water",
+     "usage": 2.4
     }
    ]
   },
@@ -4604,6 +4835,20 @@
      "name_en": "Liquidation",
      "type": "water",
      "usage": 8.45
+    },
+    {
+     "id": "closecombat",
+     "name_fr": "Close Combat",
+     "name_en": "Close Combat",
+     "type": "fighting",
+     "usage": 4.7
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 4.7
     }
    ]
   },
@@ -4713,6 +4958,20 @@
      "name_en": "Liquidation",
      "type": "water",
      "usage": 8.45
+    },
+    {
+     "id": "closecombat",
+     "name_fr": "Close Combat",
+     "name_en": "Close Combat",
+     "type": "fighting",
+     "usage": 4.7
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 4.7
     }
    ]
   },
@@ -4835,6 +5094,20 @@
      "name_en": "Meteor Mash",
      "type": "steel",
      "usage": 8.95
+    },
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 4.4
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 3.45
     }
    ]
   },
@@ -4952,6 +5225,20 @@
      "name_en": "Meteor Mash",
      "type": "steel",
      "usage": 8.95
+    },
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 4.4
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 3.45
     }
    ]
   },
@@ -5100,6 +5387,20 @@
      "name_en": "Fire Punch",
      "type": "fire",
      "usage": 3.1
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 2.55
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 2.15
     }
    ]
   },
@@ -5226,6 +5527,20 @@
      "name_en": "Fire Punch",
      "type": "fire",
      "usage": 3.1
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 2.55
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 2.15
     }
    ]
   },
@@ -5384,6 +5699,34 @@
      "name_en": "Substitute",
      "type": "normal",
      "usage": 7.25
+    },
+    {
+     "id": "avalanche",
+     "name_fr": "Avalanche",
+     "name_en": "Avalanche",
+     "type": "ice",
+     "usage": 6.35
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 4.4
+    },
+    {
+     "id": "heavyslam",
+     "name_fr": "Tacle Lourd",
+     "name_en": "Heavy Slam",
+     "type": "steel",
+     "usage": 3.2
+    },
+    {
+     "id": "rest",
+     "name_fr": "Repos",
+     "name_en": "Rest",
+     "type": "psychic",
+     "usage": 2.6
     }
    ]
   },
@@ -5534,6 +5877,34 @@
      "name_en": "Mystical Fire",
      "type": "fire",
      "usage": 15.1
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 14.75
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 6.9
+    },
+    {
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 5.4
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 3.3
     }
    ]
   },
@@ -5925,6 +6296,13 @@
      "name_en": "Psych Up",
      "type": "normal",
      "usage": 3.05
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 2.8
     }
    ]
   },
@@ -6057,6 +6435,13 @@
      "name_en": "Psych Up",
      "type": "normal",
      "usage": 3.05
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 2.8
     }
    ]
   },
@@ -6213,6 +6598,20 @@
      "name_en": "Reflect",
      "type": "psychic",
      "usage": 3.9
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 2.7
+    },
+    {
+     "id": "scald",
+     "name_fr": "Ébullition",
+     "name_en": "Scald",
+     "type": "water",
+     "usage": 2.0
     }
    ]
   },
@@ -6395,6 +6794,13 @@
      "name_en": "Endure",
      "type": "normal",
      "usage": 5.55
+    },
+    {
+     "id": "soak",
+     "name_fr": "Détrempage",
+     "name_en": "Soak",
+     "type": "water",
+     "usage": 2.4
     }
    ]
   },
@@ -6545,6 +6951,13 @@
      "name_en": "Endure",
      "type": "normal",
      "usage": 5.55
+    },
+    {
+     "id": "soak",
+     "name_fr": "Détrempage",
+     "name_en": "Soak",
+     "type": "water",
+     "usage": 2.4
     }
    ]
   },
@@ -6697,6 +7110,34 @@
      "name_en": "Trick",
      "type": "psychic",
      "usage": 9.55
+    },
+    {
+     "id": "simplebeam",
+     "name_fr": "Rayon Simple",
+     "name_en": "Simple Beam",
+     "type": "normal",
+     "usage": 6.3500000000000005
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 4.4
+    },
+    {
+     "id": "mysticalfire",
+     "name_fr": "Feu Ensorcelé",
+     "name_en": "Mystical Fire",
+     "type": "fire",
+     "usage": 3.6
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 2.6
     }
    ]
   },
@@ -6863,6 +7304,34 @@
      "name_en": "Trick",
      "type": "psychic",
      "usage": 9.55
+    },
+    {
+     "id": "simplebeam",
+     "name_fr": "Rayon Simple",
+     "name_en": "Simple Beam",
+     "type": "normal",
+     "usage": 6.3500000000000005
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 4.4
+    },
+    {
+     "id": "mysticalfire",
+     "name_fr": "Feu Ensorcelé",
+     "name_en": "Mystical Fire",
+     "type": "fire",
+     "usage": 3.6
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 2.6
     }
    ]
   },
@@ -6996,6 +7465,20 @@
      "name_en": "Scorching Sands",
      "type": "ground",
      "usage": 8.5
+    },
+    {
+     "id": "clearsmog",
+     "name_fr": "Bain de Smog",
+     "name_en": "Clear Smog",
+     "type": "poison",
+     "usage": 2.9
+    },
+    {
+     "id": "energyball",
+     "name_fr": "Éco-Sphère",
+     "name_en": "Energy Ball",
+     "type": "grass",
+     "usage": 2.2
     }
    ]
   },
@@ -7334,6 +7817,13 @@
      "name_en": "Poison Jab",
      "type": "poison",
      "usage": 3.9
+    },
+    {
+     "id": "megahorn",
+     "name_fr": "Mégacorne",
+     "name_en": "Megahorn",
+     "type": "bug",
+     "usage": 2.55
     }
    ]
   },
@@ -7481,6 +7971,13 @@
      "name_en": "Poison Jab",
      "type": "poison",
      "usage": 3.9
+    },
+    {
+     "id": "megahorn",
+     "name_fr": "Mégacorne",
+     "name_en": "Megahorn",
+     "type": "bug",
+     "usage": 2.55
     }
    ]
   },
@@ -7610,6 +8107,34 @@
      "name_en": "Moonblast",
      "type": "fairy",
      "usage": 12.45
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 7.949999999999999
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 4.8
+    },
+    {
+     "id": "hyperbeam",
+     "name_fr": "Ultralaser",
+     "name_en": "Hyper Beam",
+     "type": "normal",
+     "usage": 2.6
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 2.6
     }
    ]
   },
@@ -7750,6 +8275,34 @@
      "name_en": "Moonblast",
      "type": "fairy",
      "usage": 12.45
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 7.949999999999999
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 4.8
+    },
+    {
+     "id": "hyperbeam",
+     "name_fr": "Ultralaser",
+     "name_en": "Hyper Beam",
+     "type": "normal",
+     "usage": 2.6
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 2.6
     }
    ]
   },
@@ -7900,6 +8453,27 @@
      "name_en": "Sludge Wave",
      "type": "poison",
      "usage": 3.15
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 2.8
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 2.8
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 2.15
     }
    ]
   },
@@ -8032,6 +8606,27 @@
      "name_en": "Sludge Wave",
      "type": "poison",
      "usage": 3.15
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 2.8
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 2.8
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 2.15
     }
    ]
   },
@@ -8338,6 +8933,13 @@
      "name_en": "Sludge Wave",
      "type": "poison",
      "usage": 3.05
+    },
+    {
+     "id": "venoshock",
+     "name_fr": "Choc Venin",
+     "name_en": "Venoshock",
+     "type": "poison",
+     "usage": 2.4
     }
    ]
   },
@@ -8455,6 +9057,13 @@
      "name_en": "Sludge Wave",
      "type": "poison",
      "usage": 3.05
+    },
+    {
+     "id": "venoshock",
+     "name_fr": "Choc Venin",
+     "name_en": "Venoshock",
+     "type": "poison",
+     "usage": 2.4
     }
    ]
   },
@@ -8616,6 +9225,34 @@
      "name_en": "Earthquake",
      "type": "ground",
      "usage": 12.55
+    },
+    {
+     "id": "upperhand",
+     "name_fr": "Prio-Parade",
+     "name_en": "Upper Hand",
+     "type": "fighting",
+     "usage": 6.65
+    },
+    {
+     "id": "headsmash",
+     "name_fr": "Fracass’Tête",
+     "name_en": "Head Smash",
+     "type": "rock",
+     "usage": 6.45
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": 5.6
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 3.1
     }
    ]
   },
@@ -8793,6 +9430,34 @@
      "name_en": "Will-O-Wisp",
      "type": "fire",
      "usage": 5.5
+    },
+    {
+     "id": "upperhand",
+     "name_fr": "Prio-Parade",
+     "name_en": "Upper Hand",
+     "type": "fighting",
+     "usage": 5.4
+    },
+    {
+     "id": "overheat",
+     "name_fr": "Surchauffe",
+     "name_en": "Overheat",
+     "type": "fire",
+     "usage": 4.3
+    },
+    {
+     "id": "airslash",
+     "name_fr": "Lame d’Air",
+     "name_en": "Air Slash",
+     "type": "flying",
+     "usage": 4.3
+    },
+    {
+     "id": "temperflare",
+     "name_fr": "Indignition",
+     "name_en": "Temper Flare",
+     "type": "fire",
+     "usage": 3.4
     }
    ]
   },
@@ -8931,6 +9596,13 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 3.3
+    },
+    {
+     "id": "flashcannon",
+     "name_fr": "Luminocanon",
+     "name_en": "Flash Cannon",
+     "type": "steel",
+     "usage": 2.6
     }
    ]
   },
@@ -9042,6 +9714,13 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 3.3
+    },
+    {
+     "id": "flashcannon",
+     "name_fr": "Luminocanon",
+     "name_en": "Flash Cannon",
+     "type": "steel",
+     "usage": 2.6
     }
    ]
   },
@@ -9174,6 +9853,20 @@
      "name_en": "Energy Ball",
      "type": "grass",
      "usage": 6.4
+    },
+    {
+     "id": "leechseed",
+     "name_fr": "Vampigraine",
+     "name_en": "Leech Seed",
+     "type": "grass",
+     "usage": 4.8
+    },
+    {
+     "id": "weatherball",
+     "name_fr": "Ball’Météo",
+     "name_en": "Weather Ball",
+     "type": "normal",
+     "usage": 2.4499999999999997
     }
    ]
   },
@@ -9333,6 +10026,20 @@
      "name_en": "Energy Ball",
      "type": "grass",
      "usage": 6.4
+    },
+    {
+     "id": "leechseed",
+     "name_fr": "Vampigraine",
+     "name_en": "Leech Seed",
+     "type": "grass",
+     "usage": 4.8
+    },
+    {
+     "id": "weatherball",
+     "name_fr": "Ball’Météo",
+     "name_en": "Weather Ball",
+     "type": "normal",
+     "usage": 2.4499999999999997
     }
    ]
   },
@@ -9516,6 +10223,34 @@
      "name_en": "Hex",
      "type": "ghost",
      "usage": 5.1
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 5.1
+    },
+    {
+     "id": "recover",
+     "name_fr": "Soin",
+     "name_en": "Recover",
+     "type": "normal",
+     "usage": 5.1
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 5.1
+    },
+    {
+     "id": "skillswap",
+     "name_fr": "Échange",
+     "name_en": "Skill Swap",
+     "type": "psychic",
+     "usage": 3.4
     }
    ]
   },
@@ -9726,6 +10461,34 @@
      "name_en": "Hex",
      "type": "ghost",
      "usage": 5.1
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 5.1
+    },
+    {
+     "id": "recover",
+     "name_fr": "Soin",
+     "name_en": "Recover",
+     "type": "normal",
+     "usage": 5.1
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 5.1
+    },
+    {
+     "id": "skillswap",
+     "name_fr": "Échange",
+     "name_en": "Skill Swap",
+     "type": "psychic",
+     "usage": 3.4
     }
    ]
   },
@@ -9866,6 +10629,34 @@
      "name_en": "Psychic Fangs",
      "type": "psychic",
      "usage": 20.1
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 17.15
+    },
+    {
+     "id": "dragonpulse",
+     "name_fr": "Draco-Choc",
+     "name_en": "Dragon Pulse",
+     "type": "dragon",
+     "usage": 14.649999999999999
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 9.7
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 7.9
     }
    ]
   },
@@ -10050,6 +10841,34 @@
      "name_en": "Ice Spinner",
      "type": "ice",
      "usage": 17.9
+    },
+    {
+     "id": "outrage",
+     "name_fr": "Colère",
+     "name_en": "Outrage",
+     "type": "dragon",
+     "usage": 15.9
+    },
+    {
+     "id": "aerialace",
+     "name_fr": "Aéropique",
+     "name_en": "Aerial Ace",
+     "type": "flying",
+     "usage": 15.2
+    },
+    {
+     "id": "scaleshot",
+     "name_fr": "Rafale Écailles",
+     "name_en": "Scale Shot",
+     "type": "dragon",
+     "usage": 9.8
+    },
+    {
+     "id": "hurricane",
+     "name_fr": "Vent Violent",
+     "name_en": "Hurricane",
+     "type": "flying",
+     "usage": 9.55
     }
    ]
   },
@@ -10232,6 +11051,34 @@
      "name_en": "Ice Spinner",
      "type": "ice",
      "usage": 17.9
+    },
+    {
+     "id": "outrage",
+     "name_fr": "Colère",
+     "name_en": "Outrage",
+     "type": "dragon",
+     "usage": 15.9
+    },
+    {
+     "id": "aerialace",
+     "name_fr": "Aéropique",
+     "name_en": "Aerial Ace",
+     "type": "flying",
+     "usage": 15.2
+    },
+    {
+     "id": "scaleshot",
+     "name_fr": "Rafale Écailles",
+     "name_en": "Scale Shot",
+     "type": "dragon",
+     "usage": 9.8
+    },
+    {
+     "id": "hurricane",
+     "name_fr": "Vent Violent",
+     "name_en": "Hurricane",
+     "type": "flying",
+     "usage": 9.55
     }
    ]
   },
@@ -10380,6 +11227,34 @@
      "name_en": "Phantom Force",
      "type": "ghost",
      "usage": 10.65
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 9.4
+    },
+    {
+     "id": "stormthrow",
+     "name_fr": "Yama Arashi",
+     "name_en": "Storm Throw",
+     "type": "fighting",
+     "usage": 7.45
+    },
+    {
+     "id": "shadowclaw",
+     "name_fr": "Griffe Ombre",
+     "name_en": "Shadow Claw",
+     "type": "ghost",
+     "usage": 7.05
+    },
+    {
+     "id": "gunkshot",
+     "name_fr": "Détricanon",
+     "name_en": "Gunk Shot",
+     "type": "poison",
+     "usage": 4.7
     }
    ]
   },
@@ -10545,6 +11420,34 @@
      "name_en": "Ancient Power",
      "type": "rock",
      "usage": 16.4
+    },
+    {
+     "id": "chargebeam",
+     "name_fr": "Rayon Chargé",
+     "name_en": "Charge Beam",
+     "type": "electric",
+     "usage": 7.449999999999999
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 6.2
+    },
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 2.5
+    },
+    {
+     "id": "substitute",
+     "name_fr": "Clonage",
+     "name_en": "Substitute",
+     "type": "normal",
+     "usage": 2.5
     }
    ]
   },
@@ -10703,6 +11606,20 @@
      "name_en": "Throat Chop",
      "type": "dark",
      "usage": 7.35
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 2.5
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 2.3
     }
    ]
   },
@@ -10839,6 +11756,34 @@
      "name_en": "Yawn",
      "type": "normal",
      "usage": 6.4
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 3.25
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 2.9
+    },
+    {
+     "id": "waterfall",
+     "name_fr": "Cascade",
+     "name_en": "Waterfall",
+     "type": "water",
+     "usage": 2.3
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 2.1
     }
    ]
   },
@@ -10964,6 +11909,34 @@
      "name_en": "Yawn",
      "type": "normal",
      "usage": 6.4
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 3.25
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 2.9
+    },
+    {
+     "id": "waterfall",
+     "name_fr": "Cascade",
+     "name_en": "Waterfall",
+     "type": "water",
+     "usage": 2.3
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 2.1
     }
    ]
   },
@@ -11333,6 +12306,27 @@
      "name_en": "Imprison",
      "type": "psychic",
      "usage": 16.35
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 7.9
+    },
+    {
+     "id": "terrainpulse",
+     "name_fr": "Champlification",
+     "name_en": "Terrain Pulse",
+     "type": "normal",
+     "usage": 5.9
+    },
+    {
+     "id": "psyshock",
+     "name_fr": "Choc Psy",
+     "name_en": "Psyshock",
+     "type": "psychic",
+     "usage": 5.1
     }
    ]
   },
@@ -11499,6 +12493,20 @@
      "name_en": "Clear Smog",
      "type": "poison",
      "usage": 5.0
+    },
+    {
+     "id": "ancientpower",
+     "name_fr": "Pouvoir Antique",
+     "name_en": "Ancient Power",
+     "type": "rock",
+     "usage": 4.7
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 4.5
     }
    ]
   },
@@ -11657,6 +12665,20 @@
      "name_en": "Dazzling Gleam",
      "type": "fairy",
      "usage": 4.85
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 4.8
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 3.1500000000000004
     }
    ]
   },
@@ -11782,6 +12804,20 @@
      "name_en": "Dazzling Gleam",
      "type": "fairy",
      "usage": 4.85
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 4.8
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 3.1500000000000004
     }
    ]
   },
@@ -11930,6 +12966,34 @@
      "name_en": "Feint",
      "type": "normal",
      "usage": 9.8
+    },
+    {
+     "id": "upperhand",
+     "name_fr": "Prio-Parade",
+     "name_en": "Upper Hand",
+     "type": "fighting",
+     "usage": 7.8
+    },
+    {
+     "id": "roost",
+     "name_fr": "Atterrissage",
+     "name_en": "Roost",
+     "type": "flying",
+     "usage": 6.9
+    },
+    {
+     "id": "acrobatics",
+     "name_fr": "Acrobatie",
+     "name_en": "Acrobatics",
+     "type": "flying",
+     "usage": 2.9
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": 2.0
     }
    ]
   },
@@ -12100,6 +13164,27 @@
      "name_en": "Last Respects",
      "type": "ghost",
      "usage": 5.85
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 5.1
+    },
+    {
+     "id": "wavecrash",
+     "name_fr": "Aquatacle",
+     "name_en": "Wave Crash",
+     "type": "water",
+     "usage": 4.05
+    },
+    {
+     "id": "hex",
+     "name_fr": "Châtiment",
+     "name_en": "Hex",
+     "type": "ghost",
+     "usage": 3.6
     }
    ]
   },
@@ -12274,6 +13359,13 @@
      "name_en": "Hypnosis",
      "type": "psychic",
      "usage": 10.1
+    },
+    {
+     "id": "earthpower",
+     "name_fr": "Telluriforce",
+     "name_en": "Earth Power",
+     "type": "ground",
+     "usage": 2.4
     }
    ]
   },
@@ -12432,6 +13524,34 @@
      "name_en": "Curse",
      "type": "ghost",
      "usage": 3.7
+    },
+    {
+     "id": "rest",
+     "name_fr": "Repos",
+     "name_en": "Rest",
+     "type": "psychic",
+     "usage": 3.6
+    },
+    {
+     "id": "metalburst",
+     "name_fr": "Fulmifer",
+     "name_en": "Metal Burst",
+     "type": "steel",
+     "usage": 3.4
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 3.4
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 2.5
     }
    ]
   },
@@ -12586,6 +13706,34 @@
      "name_en": "Sucker Punch",
      "type": "dark",
      "usage": 15.6
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 14.5
+    },
+    {
+     "id": "throatchop",
+     "name_fr": "Exécu-Son",
+     "name_en": "Throat Chop",
+     "type": "dark",
+     "usage": 10.8
+    },
+    {
+     "id": "nightslash",
+     "name_fr": "Tranche-Nuit",
+     "name_en": "Night Slash",
+     "type": "dark",
+     "usage": 8.3
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 6.199999999999999
     }
    ]
   },
@@ -12751,6 +13899,34 @@
      "name_en": "Heavy Slam",
      "type": "steel",
      "usage": 14.45
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 13.2
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 8.4
+    },
+    {
+     "id": "darkestlariat",
+     "name_fr": "Dark Lariat",
+     "name_en": "Darkest Lariat",
+     "type": "dark",
+     "usage": 8.05
+    },
+    {
+     "id": "heatcrash",
+     "name_fr": "Tacle Feu",
+     "name_en": "Heat Crash",
+     "type": "fire",
+     "usage": 6.7
     }
    ]
   },
@@ -12932,6 +14108,20 @@
      "name_en": "Zen Headbutt",
      "type": "psychic",
      "usage": 18.85
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 11.8
+    },
+    {
+     "id": "synthesis",
+     "name_fr": "Synthèse",
+     "name_en": "Synthesis",
+     "type": "grass",
+     "usage": 3.7
     }
    ]
   },
@@ -13110,6 +14300,20 @@
      "name_en": "Earthquake",
      "type": "ground",
      "usage": 4.7
+    },
+    {
+     "id": "psychicfangs",
+     "name_fr": "Psycho-Croc",
+     "name_en": "Psychic Fangs",
+     "type": "psychic",
+     "usage": 2.8
+    },
+    {
+     "id": "firefang",
+     "name_fr": "Crocs Feu",
+     "name_en": "Fire Fang",
+     "type": "fire",
+     "usage": 2.8
     }
    ]
   },
@@ -13278,6 +14482,20 @@
      "name_en": "Earthquake",
      "type": "ground",
      "usage": 4.7
+    },
+    {
+     "id": "psychicfangs",
+     "name_fr": "Psycho-Croc",
+     "name_en": "Psychic Fangs",
+     "type": "psychic",
+     "usage": 2.8
+    },
+    {
+     "id": "firefang",
+     "name_fr": "Crocs Feu",
+     "name_en": "Fire Fang",
+     "type": "fire",
+     "usage": 2.8
     }
    ]
   },
@@ -13607,6 +14825,13 @@
      "name_en": "Thunder Punch",
      "type": "electric",
      "usage": 7.75
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 4.0
     }
    ]
   },
@@ -13732,6 +14957,13 @@
      "name_en": "Thunder Punch",
      "type": "electric",
      "usage": 7.75
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 4.0
     }
    ]
   },
@@ -13897,6 +15129,27 @@
      "name_en": "Drain Punch",
      "type": "fighting",
      "usage": 4.7
+    },
+    {
+     "id": "explosion",
+     "name_fr": "Explosion",
+     "name_en": "Explosion",
+     "type": "normal",
+     "usage": 4.45
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 3.1
+    },
+    {
+     "id": "curse",
+     "name_fr": "Malédiction",
+     "name_en": "Curse",
+     "type": "ghost",
+     "usage": 3.0
     }
    ]
   },
@@ -14047,6 +15300,27 @@
      "name_en": "Knock Off",
      "type": "dark",
      "usage": 3.9
+    },
+    {
+     "id": "thunderpunch",
+     "name_fr": "Poing Éclair",
+     "name_en": "Thunder Punch",
+     "type": "electric",
+     "usage": 3.6
+    },
+    {
+     "id": "firefang",
+     "name_fr": "Crocs Feu",
+     "name_en": "Fire Fang",
+     "type": "fire",
+     "usage": 2.45
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 2.1
     }
    ]
   },
@@ -14172,6 +15446,27 @@
      "name_en": "Knock Off",
      "type": "dark",
      "usage": 3.9
+    },
+    {
+     "id": "thunderpunch",
+     "name_fr": "Poing Éclair",
+     "name_en": "Thunder Punch",
+     "type": "electric",
+     "usage": 3.6
+    },
+    {
+     "id": "firefang",
+     "name_fr": "Crocs Feu",
+     "name_en": "Fire Fang",
+     "type": "fire",
+     "usage": 2.45
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 2.1
     }
    ]
   },
@@ -14364,6 +15659,13 @@
      "name_en": "U-turn",
      "type": "bug",
      "usage": 3.1
+    },
+    {
+     "id": "tidyup",
+     "name_fr": "Grand Nettoyage",
+     "name_en": "Tidy Up",
+     "type": "normal",
+     "usage": 3.1
     }
    ]
   },
@@ -14548,6 +15850,27 @@
      "name_en": "Knock Off",
      "type": "dark",
      "usage": 9.55
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 4.0
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 4.0
+    },
+    {
+     "id": "batonpass",
+     "name_fr": "Relais",
+     "name_en": "Baton Pass",
+     "type": "normal",
+     "usage": 4.0
     }
    ]
   },
@@ -14722,6 +16045,27 @@
      "name_en": "Knock Off",
      "type": "dark",
      "usage": 9.55
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 4.0
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 4.0
+    },
+    {
+     "id": "batonpass",
+     "name_fr": "Relais",
+     "name_en": "Baton Pass",
+     "type": "normal",
+     "usage": 4.0
     }
    ]
   },
@@ -14844,6 +16188,34 @@
      "name_en": "Scale Shot",
      "type": "dragon",
      "usage": 6.3
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 6.3
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 5.9
+    },
+    {
+     "id": "iciclespear",
+     "name_fr": "Stalactite",
+     "name_en": "Icicle Spear",
+     "type": "ice",
+     "usage": 4.4
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 3.1
     }
    ]
   },
@@ -14969,6 +16341,34 @@
      "name_en": "Scale Shot",
      "type": "dragon",
      "usage": 6.3
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 6.3
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 5.9
+    },
+    {
+     "id": "iciclespear",
+     "name_fr": "Stalactite",
+     "name_en": "Icicle Spear",
+     "type": "ice",
+     "usage": 4.4
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 3.1
     }
    ]
   },
@@ -15366,6 +16766,34 @@
      "name_en": "Close Combat",
      "type": "fighting",
      "usage": 14.75
+    },
+    {
+     "id": "meteormash",
+     "name_fr": "Poing Météore",
+     "name_en": "Meteor Mash",
+     "type": "steel",
+     "usage": 12.25
+    },
+    {
+     "id": "vacuumwave",
+     "name_fr": "Onde Vide",
+     "name_en": "Vacuum Wave",
+     "type": "fighting",
+     "usage": 9.25
+    },
+    {
+     "id": "steelbeam",
+     "name_fr": "Métalaser",
+     "name_en": "Steel Beam",
+     "type": "steel",
+     "usage": 8.9
+    },
+    {
+     "id": "terrainpulse",
+     "name_fr": "Champlification",
+     "name_en": "Terrain Pulse",
+     "type": "normal",
+     "usage": 8.1
     }
    ]
   },
@@ -15524,6 +16952,34 @@
      "name_en": "U-turn",
      "type": "bug",
      "usage": 13.0
+    },
+    {
+     "id": "toxic",
+     "name_fr": "Toxik",
+     "name_en": "Toxic",
+     "type": "poison",
+     "usage": 10.05
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 8.649999999999999
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 4.3
+    },
+    {
+     "id": "crosspoison",
+     "name_fr": "Poison Croix",
+     "name_en": "Cross Poison",
+     "type": "poison",
+     "usage": 4.3
     }
    ]
   },
@@ -15679,6 +17135,20 @@
      "name_en": "Terrain Pulse",
      "type": "normal",
      "usage": 9.95
+    },
+    {
+     "id": "waterpulse",
+     "name_fr": "Vibraqua",
+     "name_en": "Water Pulse",
+     "type": "water",
+     "usage": 8.85
+    },
+    {
+     "id": "dragonpulse",
+     "name_fr": "Draco-Choc",
+     "name_en": "Dragon Pulse",
+     "type": "dragon",
+     "usage": 6.05
     }
    ]
   },
@@ -15800,6 +17270,20 @@
      "name_en": "Terrain Pulse",
      "type": "normal",
      "usage": 9.95
+    },
+    {
+     "id": "waterpulse",
+     "name_fr": "Vibraqua",
+     "name_en": "Water Pulse",
+     "type": "water",
+     "usage": 8.85
+    },
+    {
+     "id": "dragonpulse",
+     "name_fr": "Draco-Choc",
+     "name_en": "Dragon Pulse",
+     "type": "dragon",
+     "usage": 6.05
     }
    ]
   },
@@ -15962,6 +17446,13 @@
      "name_en": "Will-O-Wisp",
      "type": "fire",
      "usage": 3.8499999999999996
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 2.1
     }
    ]
   },
@@ -16132,6 +17623,20 @@
      "name_en": "Knock Off",
      "type": "dark",
      "usage": 4.2
+    },
+    {
+     "id": "heavyslam",
+     "name_fr": "Tacle Lourd",
+     "name_en": "Heavy Slam",
+     "type": "steel",
+     "usage": 3.25
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 2.9
     }
    ]
   },
@@ -16310,6 +17815,34 @@
      "name_en": "Triple Axel",
      "type": "ice",
      "usage": 6.1
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 5.0
+    },
+    {
+     "id": "feint",
+     "name_fr": "Ruse",
+     "name_en": "Feint",
+     "type": "normal",
+     "usage": 5.0
+    },
+    {
+     "id": "upperhand",
+     "name_fr": "Prio-Parade",
+     "name_en": "Upper Hand",
+     "type": "fighting",
+     "usage": 5.0
+    },
+    {
+     "id": "closecombat",
+     "name_fr": "Close Combat",
+     "name_en": "Close Combat",
+     "type": "fighting",
+     "usage": 5.0
     }
    ]
   },
@@ -16476,6 +18009,34 @@
      "name_en": "Triple Axel",
      "type": "ice",
      "usage": 6.1
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 5.0
+    },
+    {
+     "id": "feint",
+     "name_fr": "Ruse",
+     "name_en": "Feint",
+     "type": "normal",
+     "usage": 5.0
+    },
+    {
+     "id": "upperhand",
+     "name_fr": "Prio-Parade",
+     "name_en": "Upper Hand",
+     "type": "fighting",
+     "usage": 5.0
+    },
+    {
+     "id": "closecombat",
+     "name_fr": "Close Combat",
+     "name_en": "Close Combat",
+     "type": "fighting",
+     "usage": 5.0
     }
    ]
   },
@@ -16623,6 +18184,34 @@
      "name_en": "Bulk Up",
      "type": "fighting",
      "usage": 5.6
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 4.35
+    },
+    {
+     "id": "throatchop",
+     "name_fr": "Exécu-Son",
+     "name_en": "Throat Chop",
+     "type": "dark",
+     "usage": 3.6
+    },
+    {
+     "id": "icepunch",
+     "name_fr": "Poing Glace",
+     "name_en": "Ice Punch",
+     "type": "ice",
+     "usage": 3.3
+    },
+    {
+     "id": "superfang",
+     "name_fr": "Croc Fatal",
+     "name_en": "Super Fang",
+     "type": "normal",
+     "usage": 2.8
     }
    ]
   },
@@ -16797,6 +18386,34 @@
      "name_en": "Bulk Up",
      "type": "fighting",
      "usage": 5.6
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 4.35
+    },
+    {
+     "id": "throatchop",
+     "name_fr": "Exécu-Son",
+     "name_en": "Throat Chop",
+     "type": "dark",
+     "usage": 3.6
+    },
+    {
+     "id": "icepunch",
+     "name_fr": "Poing Glace",
+     "name_en": "Ice Punch",
+     "type": "ice",
+     "usage": 3.3
+    },
+    {
+     "id": "superfang",
+     "name_fr": "Croc Fatal",
+     "name_en": "Super Fang",
+     "type": "normal",
+     "usage": 2.8
     }
    ]
   },
@@ -16929,6 +18546,27 @@
      "name_en": "Curse",
      "type": "ghost",
      "usage": 14.649999999999999
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 12.8
+    },
+    {
+     "id": "beatup",
+     "name_fr": "Baston",
+     "name_en": "Beat Up",
+     "type": "dark",
+     "usage": 5.6
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 5.6
     }
    ]
   },
@@ -17105,6 +18743,34 @@
      "name_en": "Will-O-Wisp",
      "type": "fire",
      "usage": 18.2
+    },
+    {
+     "id": "snarl",
+     "name_fr": "Aboiement",
+     "name_en": "Snarl",
+     "type": "dark",
+     "usage": 16.5
+    },
+    {
+     "id": "sludgebomb",
+     "name_fr": "Bombe Beurk",
+     "name_en": "Sludge Bomb",
+     "type": "poison",
+     "usage": 14.9
+    },
+    {
+     "id": "hyperbeam",
+     "name_fr": "Ultralaser",
+     "name_en": "Hyper Beam",
+     "type": "normal",
+     "usage": 9.1
+    },
+    {
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 9.1
     }
    ]
   },
@@ -17259,6 +18925,34 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 13.8
+    },
+    {
+     "id": "extrasensory",
+     "name_fr": "Extrasenseur",
+     "name_en": "Extrasensory",
+     "type": "psychic",
+     "usage": 12.25
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 12.2
+    },
+    {
+     "id": "infernalparade",
+     "name_fr": "Cortège Funèbre",
+     "name_en": "Infernal Parade",
+     "type": "ghost",
+     "usage": 12.15
+    },
+    {
+     "id": "solarbeam",
+     "name_fr": "Lance-Soleil",
+     "name_en": "Solar Beam",
+     "type": "grass",
+     "usage": 8.149999999999999
     }
    ]
   },
@@ -17437,6 +19131,27 @@
      "name_en": "Giga Drain",
      "type": "grass",
      "usage": 3.2
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 3.1
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 2.6
+    },
+    {
+     "id": "psyshock",
+     "name_fr": "Choc Psy",
+     "name_en": "Psyshock",
+     "type": "psychic",
+     "usage": 2.6
     }
    ]
   },
@@ -17591,6 +19306,34 @@
      "name_en": "Shadow Claw",
      "type": "ghost",
      "usage": 15.9
+    },
+    {
+     "id": "phantomforce",
+     "name_fr": "Hantise",
+     "name_en": "Phantom Force",
+     "type": "ghost",
+     "usage": 11.2
+    },
+    {
+     "id": "psychocut",
+     "name_fr": "Coupe Psycho",
+     "name_en": "Psycho Cut",
+     "type": "psychic",
+     "usage": 8.3
+    },
+    {
+     "id": "throatchop",
+     "name_fr": "Exécu-Son",
+     "name_en": "Throat Chop",
+     "type": "dark",
+     "usage": 8.3
+    },
+    {
+     "id": "clearsmog",
+     "name_fr": "Bain de Smog",
+     "name_en": "Clear Smog",
+     "type": "poison",
+     "usage": 8.3
     }
    ]
   },
@@ -17752,6 +19495,34 @@
      "name_en": "Zen Headbutt",
      "type": "psychic",
      "usage": 7.1
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 6.3
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": 5.4
+    },
+    {
+     "id": "flashcannon",
+     "name_fr": "Luminocanon",
+     "name_en": "Flash Cannon",
+     "type": "steel",
+     "usage": 3.4
+    },
+    {
+     "id": "megahorn",
+     "name_fr": "Mégacorne",
+     "name_en": "Megahorn",
+     "type": "bug",
+     "usage": 3.4
     }
    ]
   },
@@ -17940,6 +19711,34 @@
      "name_en": "Heal Pulse",
      "type": "psychic",
      "usage": 9.1
+    },
+    {
+     "id": "airslash",
+     "name_fr": "Lame d’Air",
+     "name_en": "Air Slash",
+     "type": "flying",
+     "usage": 9.1
+    },
+    {
+     "id": "moonlight",
+     "name_fr": "Rayon Lune",
+     "name_en": "Moonlight",
+     "type": "fairy",
+     "usage": 7.8
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 6.1
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 6.1
     }
    ]
   },
@@ -18122,6 +19921,34 @@
      "name_en": "Heal Pulse",
      "type": "psychic",
      "usage": 9.1
+    },
+    {
+     "id": "airslash",
+     "name_fr": "Lame d’Air",
+     "name_en": "Air Slash",
+     "type": "flying",
+     "usage": 9.1
+    },
+    {
+     "id": "moonlight",
+     "name_fr": "Rayon Lune",
+     "name_en": "Moonlight",
+     "type": "fairy",
+     "usage": 7.8
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 6.1
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 6.1
     }
    ]
   },
@@ -18258,6 +20085,34 @@
      "name_en": "Blizzard",
      "type": "ice",
      "usage": 23.8
+    },
+    {
+     "id": "trick",
+     "name_fr": "Tour de Magie",
+     "name_en": "Trick",
+     "type": "psychic",
+     "usage": 23.8
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 20.3
+    },
+    {
+     "id": "selfdestruct",
+     "name_fr": "Destruction",
+     "name_en": "Self-Destruct",
+     "type": "normal",
+     "usage": 13.4
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 12.3
     }
    ]
   },
@@ -18418,6 +20273,34 @@
      "name_en": "Flip Turn",
      "type": "water",
      "usage": 16.7
+    },
+    {
+     "id": "powergem",
+     "name_fr": "Rayon Gemme",
+     "name_en": "Power Gem",
+     "type": "rock",
+     "usage": 16.7
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 12.5
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 12.5
+    },
+    {
+     "id": "scald",
+     "name_fr": "Ébullition",
+     "name_en": "Scald",
+     "type": "water",
+     "usage": 11.4
     }
    ]
   },
@@ -18551,6 +20434,34 @@
      "name_en": "Flip Turn",
      "type": "water",
      "usage": 16.7
+    },
+    {
+     "id": "powergem",
+     "name_fr": "Rayon Gemme",
+     "name_en": "Power Gem",
+     "type": "rock",
+     "usage": 16.7
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 12.5
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 12.5
+    },
+    {
+     "id": "scald",
+     "name_fr": "Ébullition",
+     "name_en": "Scald",
+     "type": "water",
+     "usage": 11.4
     }
    ]
   },
@@ -18804,6 +20715,34 @@
      "name_en": "Aerial Ace",
      "type": "flying",
      "usage": 14.3
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 11.25
+    },
+    {
+     "id": "xscissor",
+     "name_fr": "Plaie Croix",
+     "name_en": "X-Scissor",
+     "type": "bug",
+     "usage": 9.1
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 7.1
+    },
+    {
+     "id": "stoneedge",
+     "name_fr": "Lame de Roc",
+     "name_en": "Stone Edge",
+     "type": "rock",
+     "usage": 7.1
     }
    ]
   },
@@ -19049,6 +20988,27 @@
      "name_en": "Dragon Cheer",
      "type": "dragon",
      "usage": 3.4
+    },
+    {
+     "id": "shedtail",
+     "name_fr": "Queulonage",
+     "name_en": "Shed Tail",
+     "type": "normal",
+     "usage": 3.25
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": 2.4
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 2.1
     }
    ]
   },
@@ -19170,6 +21130,27 @@
      "name_en": "Dragon Cheer",
      "type": "dragon",
      "usage": 3.4
+    },
+    {
+     "id": "shedtail",
+     "name_fr": "Queulonage",
+     "name_en": "Shed Tail",
+     "type": "normal",
+     "usage": 3.25
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": 2.4
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 2.1
     }
    ]
   },
@@ -19310,6 +21291,27 @@
      "name_en": "Burning Jealousy",
      "type": "fire",
      "usage": 3.4
+    },
+    {
+     "id": "endure",
+     "name_fr": "Ténacité",
+     "name_en": "Endure",
+     "type": "normal",
+     "usage": 2.9
+    },
+    {
+     "id": "leafstorm",
+     "name_fr": "Tempête Verte",
+     "name_en": "Leaf Storm",
+     "type": "grass",
+     "usage": 2.55
+    },
+    {
+     "id": "energyball",
+     "name_fr": "Éco-Sphère",
+     "name_en": "Energy Ball",
+     "type": "grass",
+     "usage": 2.3
     }
    ]
   },
@@ -19436,6 +21438,27 @@
      "name_en": "Burning Jealousy",
      "type": "fire",
      "usage": 3.4
+    },
+    {
+     "id": "endure",
+     "name_fr": "Ténacité",
+     "name_en": "Endure",
+     "type": "normal",
+     "usage": 2.9
+    },
+    {
+     "id": "leafstorm",
+     "name_fr": "Tempête Verte",
+     "name_en": "Leaf Storm",
+     "type": "grass",
+     "usage": 2.55
+    },
+    {
+     "id": "energyball",
+     "name_fr": "Éco-Sphère",
+     "name_en": "Energy Ball",
+     "type": "grass",
+     "usage": 2.3
     }
    ]
   },
@@ -19608,6 +21631,27 @@
      "name_en": "Poison Jab",
      "type": "poison",
      "usage": 5.05
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 4.4
+    },
+    {
+     "id": "psychocut",
+     "name_fr": "Coupe Psycho",
+     "name_en": "Psycho Cut",
+     "type": "psychic",
+     "usage": 4.35
+    },
+    {
+     "id": "beatup",
+     "name_fr": "Baston",
+     "name_en": "Beat Up",
+     "type": "dark",
+     "usage": 2.0
     }
    ]
   },
@@ -19764,6 +21808,20 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 12.850000000000001
+    },
+    {
+     "id": "bodyslam",
+     "name_fr": "Plaquage",
+     "name_en": "Body Slam",
+     "type": "normal",
+     "usage": 7.6
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 3.8
     }
    ]
   },
@@ -19893,6 +21951,20 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 12.850000000000001
+    },
+    {
+     "id": "bodyslam",
+     "name_fr": "Plaquage",
+     "name_en": "Body Slam",
+     "type": "normal",
+     "usage": 7.6
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 3.8
     }
    ]
   },
@@ -20067,6 +22139,13 @@
      "name_en": "Rock Slide",
      "type": "rock",
      "usage": 3.6999999999999997
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 3.4
     }
    ]
   },
@@ -20215,6 +22294,13 @@
      "name_en": "Rock Slide",
      "type": "rock",
      "usage": 3.6999999999999997
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 3.4
     }
    ]
   },
@@ -20389,6 +22475,34 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 22.55
+    },
+    {
+     "id": "thunderpunch",
+     "name_fr": "Poing Éclair",
+     "name_en": "Thunder Punch",
+     "type": "electric",
+     "usage": 21.35
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 15.8
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 7.9
+    },
+    {
+     "id": "hammerarm",
+     "name_fr": "Marto-Poing",
+     "name_en": "Hammer Arm",
+     "type": "fighting",
+     "usage": 2.6
     }
    ]
   },
@@ -20555,6 +22669,20 @@
      "name_en": "Power Trip",
      "type": "dark",
      "usage": 10.149999999999999
+    },
+    {
+     "id": "drillpeck",
+     "name_fr": "Bec Vrille",
+     "name_en": "Drill Peck",
+     "type": "flying",
+     "usage": 4.9
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 2.4
     }
    ]
   },
@@ -20717,6 +22845,20 @@
      "name_en": "Nasty Plot",
      "type": "dark",
      "usage": 8.3
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 6.800000000000001
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 5.6
     }
    ]
   },
@@ -20916,6 +23058,34 @@
      "name_en": "Rock Slide",
      "type": "rock",
      "usage": 5.1
+    },
+    {
+     "id": "endeavor",
+     "name_fr": "Effort",
+     "name_en": "Endeavor",
+     "type": "normal",
+     "usage": 4.8
+    },
+    {
+     "id": "drainingkiss",
+     "name_fr": "Vampibaiser",
+     "name_en": "Draining Kiss",
+     "type": "fairy",
+     "usage": 4.8
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 4.8
+    },
+    {
+     "id": "skillswap",
+     "name_fr": "Échange",
+     "name_en": "Skill Swap",
+     "type": "psychic",
+     "usage": 4.8
     }
    ]
   },
@@ -21078,6 +23248,27 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 11.75
+    },
+    {
+     "id": "flashcannon",
+     "name_fr": "Luminocanon",
+     "name_en": "Flash Cannon",
+     "type": "steel",
+     "usage": 8.6
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 6.35
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 2.9
     }
    ]
   },
@@ -21236,6 +23427,34 @@
      "name_en": "Yawn",
      "type": "normal",
      "usage": 14.899999999999999
+    },
+    {
+     "id": "selfdestruct",
+     "name_fr": "Destruction",
+     "name_en": "Self-Destruct",
+     "type": "normal",
+     "usage": 13.65
+    },
+    {
+     "id": "bodyslam",
+     "name_fr": "Plaquage",
+     "name_en": "Body Slam",
+     "type": "normal",
+     "usage": 12.2
+    },
+    {
+     "id": "bellydrum",
+     "name_fr": "Cognobidon",
+     "name_en": "Belly Drum",
+     "type": "normal",
+     "usage": 11.45
+    },
+    {
+     "id": "superpower",
+     "name_fr": "Surpuissance",
+     "name_en": "Superpower",
+     "type": "fighting",
+     "usage": 5.7
     }
    ]
   },
@@ -21399,6 +23618,34 @@
      "name_en": "Venoshock",
      "type": "poison",
      "usage": 3.2
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 2.9
+    },
+    {
+     "id": "toxicspikes",
+     "name_fr": "Pics Toxik",
+     "name_en": "Toxic Spikes",
+     "type": "poison",
+     "usage": 2.5
+    },
+    {
+     "id": "lunge",
+     "name_fr": "Furie-Bond",
+     "name_en": "Lunge",
+     "type": "bug",
+     "usage": 2.0
+    },
+    {
+     "id": "crosspoison",
+     "name_fr": "Poison Croix",
+     "name_en": "Cross Poison",
+     "type": "poison",
+     "usage": 2.0
     }
    ]
   },
@@ -21568,6 +23815,34 @@
      "name_en": "Psychic",
      "type": "psychic",
      "usage": 7.8500000000000005
+    },
+    {
+     "id": "clearsmog",
+     "name_fr": "Bain de Smog",
+     "name_en": "Clear Smog",
+     "type": "poison",
+     "usage": 2.8
+    },
+    {
+     "id": "mysticalfire",
+     "name_fr": "Feu Ensorcelé",
+     "name_en": "Mystical Fire",
+     "type": "fire",
+     "usage": 2.8
+    },
+    {
+     "id": "substitute",
+     "name_fr": "Clonage",
+     "name_en": "Substitute",
+     "type": "normal",
+     "usage": 2.8
+    },
+    {
+     "id": "solarbeam",
+     "name_fr": "Lance-Soleil",
+     "name_en": "Solar Beam",
+     "type": "grass",
+     "usage": 2.8
     }
    ]
   },
@@ -21716,6 +23991,34 @@
      "name_en": "Psychic",
      "type": "psychic",
      "usage": 7.8500000000000005
+    },
+    {
+     "id": "clearsmog",
+     "name_fr": "Bain de Smog",
+     "name_en": "Clear Smog",
+     "type": "poison",
+     "usage": 2.8
+    },
+    {
+     "id": "mysticalfire",
+     "name_fr": "Feu Ensorcelé",
+     "name_en": "Mystical Fire",
+     "type": "fire",
+     "usage": 2.8
+    },
+    {
+     "id": "substitute",
+     "name_fr": "Clonage",
+     "name_en": "Substitute",
+     "type": "normal",
+     "usage": 2.8
+    },
+    {
+     "id": "solarbeam",
+     "name_fr": "Lance-Soleil",
+     "name_en": "Solar Beam",
+     "type": "grass",
+     "usage": 2.8
     }
    ]
   },
@@ -21886,6 +24189,20 @@
      "name_en": "Entrainment",
      "type": "normal",
      "usage": 9.1
+    },
+    {
+     "id": "lunge",
+     "name_fr": "Furie-Bond",
+     "name_en": "Lunge",
+     "type": "bug",
+     "usage": 6.9
+    },
+    {
+     "id": "hydropump",
+     "name_fr": "Hydrocanon",
+     "name_en": "Hydro Pump",
+     "type": "water",
+     "usage": 5.9
     }
    ]
   },
@@ -22059,6 +24376,34 @@
      "name_en": "Cotton Guard",
      "type": "grass",
      "usage": 5.6
+    },
+    {
+     "id": "aurasphere",
+     "name_fr": "Aurasphère",
+     "name_en": "Aura Sphere",
+     "type": "fighting",
+     "usage": 5.6
+    },
+    {
+     "id": "batonpass",
+     "name_fr": "Relais",
+     "name_en": "Baton Pass",
+     "type": "normal",
+     "usage": 5.6
+    },
+    {
+     "id": "drainpunch",
+     "name_fr": "Vampi-Poing",
+     "name_en": "Drain Punch",
+     "type": "fighting",
+     "usage": 5.6
+    },
+    {
+     "id": "entrainment",
+     "name_fr": "Ten-Danse",
+     "name_en": "Entrainment",
+     "type": "normal",
+     "usage": 5.6
     }
    ]
   },
@@ -22203,6 +24548,34 @@
      "name_en": "Cotton Guard",
      "type": "grass",
      "usage": 5.6
+    },
+    {
+     "id": "aurasphere",
+     "name_fr": "Aurasphère",
+     "name_en": "Aura Sphere",
+     "type": "fighting",
+     "usage": 5.6
+    },
+    {
+     "id": "batonpass",
+     "name_fr": "Relais",
+     "name_en": "Baton Pass",
+     "type": "normal",
+     "usage": 5.6
+    },
+    {
+     "id": "drainpunch",
+     "name_fr": "Vampi-Poing",
+     "name_en": "Drain Punch",
+     "type": "fighting",
+     "usage": 5.6
+    },
+    {
+     "id": "entrainment",
+     "name_fr": "Ten-Danse",
+     "name_en": "Entrainment",
+     "type": "normal",
+     "usage": 5.6
     }
    ]
   },
@@ -22341,6 +24714,34 @@
      "name_en": "Flash Cannon",
      "type": "steel",
      "usage": 6.65
+    },
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 5.800000000000001
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 5.7
+    },
+    {
+     "id": "boomburst",
+     "name_fr": "Bang Sonique",
+     "name_en": "Boomburst",
+     "type": "normal",
+     "usage": 3.3499999999999996
+    },
+    {
+     "id": "dracometeor",
+     "name_fr": "Draco-Météore",
+     "name_en": "Draco Meteor",
+     "type": "dragon",
+     "usage": 2.9
     }
    ]
   },
@@ -22526,6 +24927,27 @@
      "name_en": "Foul Play",
      "type": "dark",
      "usage": 9.7
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 9.0
+    },
+    {
+     "id": "reflect",
+     "name_fr": "Protection",
+     "name_en": "Reflect",
+     "type": "psychic",
+     "usage": 8.3
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 6.3
     }
    ]
   },
@@ -22680,6 +25102,20 @@
      "name_en": "Flash Cannon",
      "type": "steel",
      "usage": 11.15
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 9.1
+    },
+    {
+     "id": "psychocut",
+     "name_fr": "Coupe Psycho",
+     "name_en": "Psycho Cut",
+     "type": "psychic",
+     "usage": 7.7
     }
    ]
   },
@@ -22871,6 +25307,27 @@
      "name_en": "Toxic Spikes",
      "type": "poison",
      "usage": 11.9
+    },
+    {
+     "id": "acidspray",
+     "name_fr": "Bombe Acide",
+     "name_en": "Acid Spray",
+     "type": "poison",
+     "usage": 10.0
+    },
+    {
+     "id": "crosspoison",
+     "name_fr": "Poison Croix",
+     "name_en": "Cross Poison",
+     "type": "poison",
+     "usage": 10.0
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 10.0
     }
    ]
   },
@@ -23056,6 +25513,34 @@
      "name_en": "Stockpile",
      "type": "normal",
      "usage": 23.9
+    },
+    {
+     "id": "gunkshot",
+     "name_fr": "Détricanon",
+     "name_en": "Gunk Shot",
+     "type": "poison",
+     "usage": 12.5
+    },
+    {
+     "id": "lashout",
+     "name_fr": "Cent Rancunes",
+     "name_en": "Lash Out",
+     "type": "dark",
+     "usage": 12.5
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 11.0
+    },
+    {
+     "id": "fellstinger",
+     "name_fr": "Dard Mortel",
+     "name_en": "Fell Stinger",
+     "type": "bug",
+     "usage": 6.3
     }
    ]
   },
@@ -23244,6 +25729,20 @@
      "name_en": "Lash Out",
      "type": "dark",
      "usage": 8.7
+    },
+    {
+     "id": "dragontail",
+     "name_fr": "Draco-Queue",
+     "name_en": "Dragon Tail",
+     "type": "dragon",
+     "usage": 4.3
+    },
+    {
+     "id": "avalanche",
+     "name_fr": "Avalanche",
+     "name_en": "Avalanche",
+     "type": "ice",
+     "usage": 4.3
     }
    ]
   },
@@ -23398,6 +25897,20 @@
      "name_en": "Lash Out",
      "type": "dark",
      "usage": 8.7
+    },
+    {
+     "id": "dragontail",
+     "name_fr": "Draco-Queue",
+     "name_en": "Dragon Tail",
+     "type": "dragon",
+     "usage": 4.3
+    },
+    {
+     "id": "avalanche",
+     "name_fr": "Avalanche",
+     "name_en": "Avalanche",
+     "type": "ice",
+     "usage": 4.3
     }
    ]
   },
@@ -23575,6 +26088,20 @@
      "name_en": "Thunder Punch",
      "type": "electric",
      "usage": 7.0
+    },
+    {
+     "id": "voltswitch",
+     "name_fr": "Change Éclair",
+     "name_en": "Volt Switch",
+     "type": "electric",
+     "usage": 2.9
+    },
+    {
+     "id": "supercellslam",
+     "name_fr": "Volt Assaut",
+     "name_en": "Supercell Slam",
+     "type": "electric",
+     "usage": 2.6
     }
    ]
   },
@@ -23753,6 +26280,13 @@
      "name_en": "Rock Slide",
      "type": "rock",
      "usage": 9.5
+    },
+    {
+     "id": "feint",
+     "name_fr": "Ruse",
+     "name_en": "Feint",
+     "type": "normal",
+     "usage": 7.05
     }
    ]
   },
@@ -23915,6 +26449,27 @@
      "name_en": "Hyper Voice",
      "type": "normal",
      "usage": 10.3
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 6.9
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 5.9
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 4.5
     }
    ]
   },
@@ -24091,6 +26646,34 @@
      "name_en": "Weather Ball",
      "type": "normal",
      "usage": 10.3
+    },
+    {
+     "id": "sludgewave",
+     "name_fr": "Cradovague",
+     "name_en": "Sludge Wave",
+     "type": "poison",
+     "usage": 9.299999999999999
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 8.6
+    },
+    {
+     "id": "flipturn",
+     "name_fr": "Eau Revoir",
+     "name_en": "Flip Turn",
+     "type": "water",
+     "usage": 7.6000000000000005
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 6.9
     }
    ]
   },
@@ -24283,6 +26866,34 @@
      "name_en": "Weather Ball",
      "type": "normal",
      "usage": 10.3
+    },
+    {
+     "id": "sludgewave",
+     "name_fr": "Cradovague",
+     "name_en": "Sludge Wave",
+     "type": "poison",
+     "usage": 9.299999999999999
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 8.6
+    },
+    {
+     "id": "flipturn",
+     "name_fr": "Eau Revoir",
+     "name_en": "Flip Turn",
+     "type": "water",
+     "usage": 7.6000000000000005
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 6.9
     }
    ]
   },
@@ -24465,6 +27076,34 @@
      "name_en": "Weather Ball",
      "type": "normal",
      "usage": 10.3
+    },
+    {
+     "id": "sludgewave",
+     "name_fr": "Cradovague",
+     "name_en": "Sludge Wave",
+     "type": "poison",
+     "usage": 9.299999999999999
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 8.6
+    },
+    {
+     "id": "flipturn",
+     "name_fr": "Eau Revoir",
+     "name_en": "Flip Turn",
+     "type": "water",
+     "usage": 7.6000000000000005
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 6.9
     }
    ]
   },
@@ -24583,6 +27222,34 @@
      "name_en": "Psychic",
      "type": "psychic",
      "usage": 23.0
+    },
+    {
+     "id": "psychicterrain",
+     "name_fr": "Champ Psychique",
+     "name_en": "Psychic Terrain",
+     "type": "psychic",
+     "usage": 18.2
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 18.2
+    },
+    {
+     "id": "energyball",
+     "name_fr": "Éco-Sphère",
+     "name_en": "Energy Ball",
+     "type": "grass",
+     "usage": 12.2
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 9.1
     }
    ]
   },
@@ -24712,6 +27379,34 @@
      "name_en": "Psychic",
      "type": "psychic",
      "usage": 23.0
+    },
+    {
+     "id": "psychicterrain",
+     "name_fr": "Champ Psychique",
+     "name_en": "Psychic Terrain",
+     "type": "psychic",
+     "usage": 18.2
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 18.2
+    },
+    {
+     "id": "energyball",
+     "name_fr": "Éco-Sphère",
+     "name_en": "Energy Ball",
+     "type": "grass",
+     "usage": 12.2
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 9.1
     }
    ]
   },
@@ -24896,6 +27591,34 @@
      "name_en": "Shadow Sneak",
      "type": "ghost",
      "usage": 5.3
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 3.9
+    },
+    {
+     "id": "hex",
+     "name_fr": "Châtiment",
+     "name_en": "Hex",
+     "type": "ghost",
+     "usage": 3.8
+    },
+    {
+     "id": "disable",
+     "name_fr": "Entrave",
+     "name_en": "Disable",
+     "type": "normal",
+     "usage": 3.3
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 2.3
     }
    ]
   },
@@ -25050,6 +27773,34 @@
      "name_en": "Zen Headbutt",
      "type": "psychic",
      "usage": 23.55
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 11.100000000000001
+    },
+    {
+     "id": "xscissor",
+     "name_fr": "Plaie Croix",
+     "name_en": "X-Scissor",
+     "type": "bug",
+     "usage": 8.45
+    },
+    {
+     "id": "smartstrike",
+     "name_fr": "Estocorne",
+     "name_en": "Smart Strike",
+     "type": "steel",
+     "usage": 5.3
+    },
+    {
+     "id": "megahorn",
+     "name_fr": "Mégacorne",
+     "name_en": "Megahorn",
+     "type": "bug",
+     "usage": 5.3
     }
    ]
   },
@@ -25223,6 +27974,13 @@
      "name_en": "Skill Swap",
      "type": "psychic",
      "usage": 8.35
+    },
+    {
+     "id": "expandingforce",
+     "name_fr": "Vaste Pouvoir",
+     "name_en": "Expanding Force",
+     "type": "psychic",
+     "usage": 5.0
     }
    ]
   },
@@ -25385,6 +28143,34 @@
      "name_en": "Perish Song",
      "type": "normal",
      "usage": 10.1
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 8.6
+    },
+    {
+     "id": "aquatail",
+     "name_fr": "Hydro-Queue",
+     "name_en": "Aqua Tail",
+     "type": "water",
+     "usage": 7.7
+    },
+    {
+     "id": "mudslap",
+     "name_fr": "Coud’Boue",
+     "name_en": "Mud-Slap",
+     "type": "ground",
+     "usage": 7.7
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 7.7
     }
    ]
   },
@@ -25569,6 +28355,34 @@
      "name_en": "Grass Knot",
      "type": "grass",
      "usage": 5.05
+    },
+    {
+     "id": "hydrocannon",
+     "name_fr": "Hydroblast",
+     "name_en": "Hydro Cannon",
+     "type": "water",
+     "usage": 4.3
+    },
+    {
+     "id": "airslash",
+     "name_fr": "Lame d’Air",
+     "name_en": "Air Slash",
+     "type": "flying",
+     "usage": 4.0
+    },
+    {
+     "id": "blizzard",
+     "name_fr": "Blizzard",
+     "name_en": "Blizzard",
+     "type": "ice",
+     "usage": 2.7
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 2.7
     }
    ]
   },
@@ -25719,6 +28533,27 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 23.7
+    },
+    {
+     "id": "lowkick",
+     "name_fr": "Balayage",
+     "name_en": "Low Kick",
+     "type": "fighting",
+     "usage": 10.0
+    },
+    {
+     "id": "quickattack",
+     "name_fr": "Vive-Attaque",
+     "name_en": "Quick Attack",
+     "type": "normal",
+     "usage": 10.0
+    },
+    {
+     "id": "smackdown",
+     "name_fr": "Anti-Air",
+     "name_en": "Smack Down",
+     "type": "rock",
+     "usage": 5.1
     }
    ]
   },
@@ -25885,6 +28720,34 @@
      "name_en": "Octolock",
      "type": "fighting",
      "usage": 13.45
+    },
+    {
+     "id": "feint",
+     "name_fr": "Ruse",
+     "name_en": "Feint",
+     "type": "normal",
+     "usage": 11.55
+    },
+    {
+     "id": "icepunch",
+     "name_fr": "Poing Glace",
+     "name_en": "Ice Punch",
+     "type": "ice",
+     "usage": 7.1499999999999995
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 2.1
+    },
+    {
+     "id": "liquidation",
+     "name_fr": "Aqua-Brèche",
+     "name_en": "Liquidation",
+     "type": "water",
+     "usage": 2.1
     }
    ]
   },
@@ -26063,6 +28926,13 @@
      "name_en": "Struggle Bug",
      "type": "bug",
      "usage": 5.35
+    },
+    {
+     "id": "aircutter",
+     "name_fr": "Tranch’Air",
+     "name_en": "Air Cutter",
+     "type": "flying",
+     "usage": 2.6
     }
    ]
   },
@@ -26251,6 +29121,27 @@
      "name_en": "Psych Up",
      "type": "normal",
      "usage": 5.7
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 3.1
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 3.1
+    },
+    {
+     "id": "hypervoice",
+     "name_fr": "Mégaphone",
+     "name_en": "Hyper Voice",
+     "type": "normal",
+     "usage": 2.5
     }
    ]
   },
@@ -26416,6 +29307,27 @@
      "name_en": "Psych Up",
      "type": "normal",
      "usage": 5.7
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 3.1
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 3.1
+    },
+    {
+     "id": "hypervoice",
+     "name_fr": "Mégaphone",
+     "name_en": "Hyper Voice",
+     "type": "normal",
+     "usage": 2.5
     }
    ]
   },
@@ -26578,6 +29490,34 @@
      "name_en": "High Horsepower",
      "type": "ground",
      "usage": 10.8
+    },
+    {
+     "id": "dynamicpunch",
+     "name_fr": "Dynamo-Poing",
+     "name_en": "Dynamic Punch",
+     "type": "fighting",
+     "usage": 7.1
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 6.449999999999999
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 4.3
+    },
+    {
+     "id": "firepunch",
+     "name_fr": "Poing Feu",
+     "name_en": "Fire Punch",
+     "type": "fire",
+     "usage": 4.3
     }
    ]
   },
@@ -26729,6 +29669,34 @@
      "name_en": "High Horsepower",
      "type": "ground",
      "usage": 10.8
+    },
+    {
+     "id": "dynamicpunch",
+     "name_fr": "Dynamo-Poing",
+     "name_en": "Dynamic Punch",
+     "type": "fighting",
+     "usage": 7.1
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 6.449999999999999
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 4.3
+    },
+    {
+     "id": "firepunch",
+     "name_fr": "Poing Feu",
+     "name_en": "Fire Punch",
+     "type": "fire",
+     "usage": 4.3
     }
    ]
   },
@@ -26869,6 +29837,34 @@
      "name_en": "Dragon Pulse",
      "type": "dragon",
      "usage": 15.1
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 11.4
+    },
+    {
+     "id": "heavyslam",
+     "name_fr": "Tacle Lourd",
+     "name_en": "Heavy Slam",
+     "type": "steel",
+     "usage": 11.3
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 10.4
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 4.5
     }
    ]
   },
@@ -27039,6 +30035,34 @@
      "name_en": "Heat Wave",
      "type": "fire",
      "usage": 13.05
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 9.25
+    },
+    {
+     "id": "energyball",
+     "name_fr": "Éco-Sphère",
+     "name_en": "Energy Ball",
+     "type": "grass",
+     "usage": 8.4
+    },
+    {
+     "id": "snarl",
+     "name_fr": "Aboiement",
+     "name_en": "Snarl",
+     "type": "dark",
+     "usage": 8.3
+    },
+    {
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 8.3
     }
    ]
   },
@@ -27198,6 +30222,34 @@
      "name_en": "Heat Wave",
      "type": "fire",
      "usage": 13.05
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 9.25
+    },
+    {
+     "id": "energyball",
+     "name_fr": "Éco-Sphère",
+     "name_en": "Energy Ball",
+     "type": "grass",
+     "usage": 8.4
+    },
+    {
+     "id": "snarl",
+     "name_fr": "Aboiement",
+     "name_en": "Snarl",
+     "type": "dark",
+     "usage": 8.3
+    },
+    {
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 8.3
     }
    ]
   },
@@ -27334,6 +30386,34 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 17.9
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 12.95
+    },
+    {
+     "id": "perishsong",
+     "name_fr": "Requiem",
+     "name_en": "Perish Song",
+     "type": "normal",
+     "usage": 9.7
+    },
+    {
+     "id": "hurricane",
+     "name_fr": "Vent Violent",
+     "name_en": "Hurricane",
+     "type": "flying",
+     "usage": 7.1
+    },
+    {
+     "id": "dazzlinggleam",
+     "name_fr": "Éclat Magique",
+     "name_en": "Dazzling Gleam",
+     "type": "fairy",
+     "usage": 7.1
     }
    ]
   },
@@ -27474,6 +30554,34 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 17.9
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 12.95
+    },
+    {
+     "id": "perishsong",
+     "name_fr": "Requiem",
+     "name_en": "Perish Song",
+     "type": "normal",
+     "usage": 9.7
+    },
+    {
+     "id": "hurricane",
+     "name_fr": "Vent Violent",
+     "name_en": "Hurricane",
+     "type": "flying",
+     "usage": 7.1
+    },
+    {
+     "id": "dazzlinggleam",
+     "name_fr": "Éclat Magique",
+     "name_en": "Dazzling Gleam",
+     "type": "fairy",
+     "usage": 7.1
     }
    ]
   },
@@ -27654,6 +30762,34 @@
      "name_en": "Flip Turn",
      "type": "water",
      "usage": 9.6
+    },
+    {
+     "id": "focusenergy",
+     "name_fr": "Puissance",
+     "name_en": "Focus Energy",
+     "type": "normal",
+     "usage": 7.8
+    },
+    {
+     "id": "airslash",
+     "name_fr": "Lame d’Air",
+     "name_en": "Air Slash",
+     "type": "flying",
+     "usage": 7.25
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 3.5
+    },
+    {
+     "id": "blizzard",
+     "name_fr": "Blizzard",
+     "name_en": "Blizzard",
+     "type": "ice",
+     "usage": 2.3
     }
    ]
   },
@@ -27816,6 +30952,34 @@
      "name_en": "Heavy Slam",
      "type": "steel",
      "usage": 8.4
+    },
+    {
+     "id": "supercellslam",
+     "name_fr": "Volt Assaut",
+     "name_en": "Supercell Slam",
+     "type": "electric",
+     "usage": 8.0
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 6.199999999999999
+    },
+    {
+     "id": "stoneedge",
+     "name_fr": "Lame de Roc",
+     "name_en": "Stone Edge",
+     "type": "rock",
+     "usage": 5.7
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 5.6
     }
    ]
   },
@@ -28000,6 +31164,13 @@
      "name_en": "Psych Up",
      "type": "normal",
      "usage": 12.6
+    },
+    {
+     "id": "foulplay",
+     "name_fr": "Tricherie",
+     "name_en": "Foul Play",
+     "type": "dark",
+     "usage": 7.1
     }
    ]
   },
@@ -28150,6 +31321,20 @@
      "name_en": "Bulk Up",
      "type": "fighting",
      "usage": 5.6
+    },
+    {
+     "id": "throatchop",
+     "name_fr": "Exécu-Son",
+     "name_en": "Throat Chop",
+     "type": "dark",
+     "usage": 4.7
+    },
+    {
+     "id": "liquidation",
+     "name_fr": "Aqua-Brèche",
+     "name_en": "Liquidation",
+     "type": "water",
+     "usage": 4.5
     }
    ]
   },
@@ -28363,6 +31548,34 @@
      "name_en": "Heal Pulse",
      "type": "psychic",
      "usage": 8.6
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 8.45
+    },
+    {
+     "id": "eeriespell",
+     "name_fr": "Sort Sinistre",
+     "name_en": "Eerie Spell",
+     "type": "psychic",
+     "usage": 7.9
+    },
+    {
+     "id": "swagger",
+     "name_fr": "Vantardise",
+     "name_en": "Swagger",
+     "type": "normal",
+     "usage": 6.1
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 3.0
     }
    ]
   },
@@ -28521,6 +31734,34 @@
      "name_en": "Dual Wingbeat",
      "type": "flying",
      "usage": 17.5
+    },
+    {
+     "id": "acrobatics",
+     "name_fr": "Acrobatie",
+     "name_en": "Acrobatics",
+     "type": "flying",
+     "usage": 16.15
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 12.9
+    },
+    {
+     "id": "flyingpress",
+     "name_fr": "Flying Press",
+     "name_en": "Flying Press",
+     "type": "fighting",
+     "usage": 7.4
+    },
+    {
+     "id": "drainpunch",
+     "name_fr": "Vampi-Poing",
+     "name_en": "Drain Punch",
+     "type": "fighting",
+     "usage": 7.4
     }
    ]
   },
@@ -28654,6 +31895,34 @@
      "name_en": "Dual Wingbeat",
      "type": "flying",
      "usage": 17.5
+    },
+    {
+     "id": "acrobatics",
+     "name_fr": "Acrobatie",
+     "name_en": "Acrobatics",
+     "type": "flying",
+     "usage": 16.15
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 12.9
+    },
+    {
+     "id": "flyingpress",
+     "name_fr": "Flying Press",
+     "name_en": "Flying Press",
+     "type": "fighting",
+     "usage": 7.4
+    },
+    {
+     "id": "drainpunch",
+     "name_fr": "Vampi-Poing",
+     "name_en": "Drain Punch",
+     "type": "fighting",
+     "usage": 7.4
     }
    ]
   },
@@ -28838,6 +32107,27 @@
      "name_en": "Drain Punch",
      "type": "fighting",
      "usage": 7.55
+    },
+    {
+     "id": "highjumpkick",
+     "name_fr": "Pied Voltige",
+     "name_en": "High Jump Kick",
+     "type": "fighting",
+     "usage": 2.6
+    },
+    {
+     "id": "feint",
+     "name_fr": "Ruse",
+     "name_en": "Feint",
+     "type": "normal",
+     "usage": 2.6
+    },
+    {
+     "id": "acupressure",
+     "name_fr": "Acupression",
+     "name_en": "Acupressure",
+     "type": "normal",
+     "usage": 2.1
     }
    ]
   },
@@ -29020,6 +32310,27 @@
      "name_en": "Drain Punch",
      "type": "fighting",
      "usage": 7.55
+    },
+    {
+     "id": "highjumpkick",
+     "name_fr": "Pied Voltige",
+     "name_en": "High Jump Kick",
+     "type": "fighting",
+     "usage": 2.6
+    },
+    {
+     "id": "feint",
+     "name_fr": "Ruse",
+     "name_en": "Feint",
+     "type": "normal",
+     "usage": 2.6
+    },
+    {
+     "id": "acupressure",
+     "name_fr": "Acupression",
+     "name_en": "Acupressure",
+     "type": "normal",
+     "usage": 2.1
     }
    ]
   },
@@ -29156,6 +32467,20 @@
      "name_en": "Curse",
      "type": "ghost",
      "usage": 6.7
+    },
+    {
+     "id": "stoneedge",
+     "name_fr": "Lame de Roc",
+     "name_en": "Stone Edge",
+     "type": "rock",
+     "usage": 5.6
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 4.2
     }
    ]
   },
@@ -29339,6 +32664,34 @@
      "name_en": "Rock Slide",
      "type": "rock",
      "usage": 8.700000000000001
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 7.6499999999999995
+    },
+    {
+     "id": "dualwingbeat",
+     "name_fr": "Double Volée",
+     "name_en": "Dual Wingbeat",
+     "type": "flying",
+     "usage": 2.4
+    },
+    {
+     "id": "fissure",
+     "name_fr": "Abîme",
+     "name_en": "Fissure",
+     "type": "ground",
+     "usage": 2.4
+    },
+    {
+     "id": "scorchingsands",
+     "name_fr": "Sable Ardent",
+     "name_en": "Scorching Sands",
+     "type": "ground",
+     "usage": 2.4
     }
    ]
   },
@@ -29507,6 +32860,34 @@
      "name_en": "Wood Hammer",
      "type": "grass",
      "usage": 6.95
+    },
+    {
+     "id": "iceshard",
+     "name_fr": "Éclats Glace",
+     "name_en": "Ice Shard",
+     "type": "ice",
+     "usage": 6.55
+    },
+    {
+     "id": "leafstorm",
+     "name_fr": "Tempête Verte",
+     "name_en": "Leaf Storm",
+     "type": "grass",
+     "usage": 4.25
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 2.1
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 2.1
     }
    ]
   },
@@ -29640,6 +33021,34 @@
      "name_en": "Wood Hammer",
      "type": "grass",
      "usage": 6.95
+    },
+    {
+     "id": "iceshard",
+     "name_fr": "Éclats Glace",
+     "name_en": "Ice Shard",
+     "type": "ice",
+     "usage": 6.55
+    },
+    {
+     "id": "leafstorm",
+     "name_fr": "Tempête Verte",
+     "name_en": "Leaf Storm",
+     "type": "grass",
+     "usage": 4.25
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 2.1
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 2.1
     }
    ]
   },
@@ -29856,6 +33265,34 @@
      "name_en": "Tickle",
      "type": "normal",
      "usage": 5.6
+    },
+    {
+     "id": "gravity",
+     "name_fr": "Gravité",
+     "name_en": "Gravity",
+     "type": "psychic",
+     "usage": 5.0
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 4.5
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 3.4
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": 2.2
     }
    ]
   },
@@ -30060,6 +33497,34 @@
      "name_en": "Tickle",
      "type": "normal",
      "usage": 5.6
+    },
+    {
+     "id": "gravity",
+     "name_fr": "Gravité",
+     "name_en": "Gravity",
+     "type": "psychic",
+     "usage": 5.0
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 4.5
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 3.4
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": 2.2
     }
    ]
   },
@@ -30191,6 +33656,34 @@
      "name_en": "Slack Off",
      "type": "normal",
      "usage": 8.3
+    },
+    {
+     "id": "acidspray",
+     "name_fr": "Bombe Acide",
+     "name_en": "Acid Spray",
+     "type": "poison",
+     "usage": 7.05
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 4.2
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 3.1
+    },
+    {
+     "id": "discharge",
+     "name_fr": "Coup d’Jus",
+     "name_en": "Discharge",
+     "type": "electric",
+     "usage": 2.6
     }
    ]
   },
@@ -30372,6 +33865,13 @@
      "name_en": "Drill Peck",
      "type": "flying",
      "usage": 5.75
+    },
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 5.5
     }
    ]
   },
@@ -30527,6 +34027,13 @@
      "name_en": "Drill Peck",
      "type": "flying",
      "usage": 5.75
+    },
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 5.5
     }
    ]
   },
@@ -30701,6 +34208,34 @@
      "name_en": "Wish",
      "type": "normal",
      "usage": 11.6
+    },
+    {
+     "id": "reflect",
+     "name_fr": "Protection",
+     "name_en": "Reflect",
+     "type": "psychic",
+     "usage": 7.6
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 2.2
+    },
+    {
+     "id": "skillswap",
+     "name_fr": "Échange",
+     "name_en": "Skill Swap",
+     "type": "psychic",
+     "usage": 2.2
+    },
+    {
+     "id": "meanlook",
+     "name_fr": "Regard Noir",
+     "name_en": "Mean Look",
+     "type": "normal",
+     "usage": 2.2
     }
    ]
   },
@@ -30855,6 +34390,20 @@
      "name_en": "Flip Turn",
      "type": "water",
      "usage": 21.35
+    },
+    {
+     "id": "detect",
+     "name_fr": "Détection",
+     "name_en": "Detect",
+     "type": "fighting",
+     "usage": 11.7
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 9.7
     }
    ]
   },
@@ -31035,6 +34584,13 @@
      "name_en": "Weather Ball",
      "type": "normal",
      "usage": 13.5
+    },
+    {
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 8.3
     }
    ]
   },
@@ -31193,6 +34749,34 @@
      "name_en": "Poltergeist",
      "type": "ghost",
      "usage": 10.35
+    },
+    {
+     "id": "howl",
+     "name_fr": "Grondement",
+     "name_en": "Howl",
+     "type": "normal",
+     "usage": 8.6
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 7.05
+    },
+    {
+     "id": "disable",
+     "name_fr": "Entrave",
+     "name_en": "Disable",
+     "type": "normal",
+     "usage": 2.0
+    },
+    {
+     "id": "destinybond",
+     "name_fr": "Lien du Destin",
+     "name_en": "Destiny Bond",
+     "type": "ghost",
+     "usage": 2.0
     }
    ]
   },
@@ -31366,6 +34950,27 @@
      "name_en": "Iron Head",
      "type": "steel",
      "usage": 5.3
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 3.7
+    },
+    {
+     "id": "headsmash",
+     "name_fr": "Fracass’Tête",
+     "name_en": "Head Smash",
+     "type": "rock",
+     "usage": 3.3
+    },
+    {
+     "id": "irontail",
+     "name_fr": "Queue de Fer",
+     "name_en": "Iron Tail",
+     "type": "steel",
+     "usage": 3.3
     }
    ]
   },
@@ -31514,6 +35119,27 @@
      "name_en": "Iron Head",
      "type": "steel",
      "usage": 5.3
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 3.7
+    },
+    {
+     "id": "headsmash",
+     "name_fr": "Fracass’Tête",
+     "name_en": "Head Smash",
+     "type": "rock",
+     "usage": 3.3
+    },
+    {
+     "id": "irontail",
+     "name_fr": "Queue de Fer",
+     "name_en": "Iron Tail",
+     "type": "steel",
+     "usage": 3.3
     }
    ]
   },
@@ -31687,6 +35313,34 @@
      "name_en": "Chilling Water",
      "type": "water",
      "usage": 9.1
+    },
+    {
+     "id": "roar",
+     "name_fr": "Hurlement",
+     "name_en": "Roar",
+     "type": "normal",
+     "usage": 9.1
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 9.1
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 9.1
+    },
+    {
+     "id": "mirrorcoat",
+     "name_fr": "Voile Miroir",
+     "name_en": "Mirror Coat",
+     "type": "psychic",
+     "usage": 8.15
     }
    ]
   },
@@ -31856,6 +35510,34 @@
      "name_en": "Coil",
      "type": "poison",
      "usage": 11.149999999999999
+    },
+    {
+     "id": "dragonpulse",
+     "name_fr": "Draco-Choc",
+     "name_en": "Dragon Pulse",
+     "type": "dragon",
+     "usage": 10.65
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 5.6499999999999995
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 4.0
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 4.0
     }
    ]
   },
@@ -31983,6 +35665,34 @@
      "name_en": "Coil",
      "type": "poison",
      "usage": 11.149999999999999
+    },
+    {
+     "id": "dragonpulse",
+     "name_fr": "Draco-Choc",
+     "name_en": "Dragon Pulse",
+     "type": "dragon",
+     "usage": 10.65
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 5.6499999999999995
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 4.0
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 4.0
     }
    ]
   },
@@ -32160,6 +35870,34 @@
      "name_en": "Throat Chop",
      "type": "dark",
      "usage": 16.15
+    },
+    {
+     "id": "gunkshot",
+     "name_fr": "Détricanon",
+     "name_en": "Gunk Shot",
+     "type": "poison",
+     "usage": 11.65
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 9.65
+    },
+    {
+     "id": "breakingswipe",
+     "name_fr": "Abattage",
+     "name_en": "Breaking Swipe",
+     "type": "dragon",
+     "usage": 8.8
+    },
+    {
+     "id": "bulkup",
+     "name_fr": "Gonflette",
+     "name_en": "Bulk Up",
+     "type": "fighting",
+     "usage": 8.3
     }
    ]
   },
@@ -32310,6 +36048,27 @@
      "name_en": "Stealth Rock",
      "type": "rock",
      "usage": 11.7
+    },
+    {
+     "id": "icefang",
+     "name_fr": "Crocs Givre",
+     "name_en": "Ice Fang",
+     "type": "ice",
+     "usage": 9.6
+    },
+    {
+     "id": "fissure",
+     "name_fr": "Abîme",
+     "name_en": "Fissure",
+     "type": "ground",
+     "usage": 7.7
+    },
+    {
+     "id": "whirlwind",
+     "name_fr": "Cyclone",
+     "name_en": "Whirlwind",
+     "type": "normal",
+     "usage": 5.9
     }
    ]
   },
@@ -32475,6 +36234,34 @@
      "name_en": "Discharge",
      "type": "electric",
      "usage": 7.15
+    },
+    {
+     "id": "recover",
+     "name_fr": "Soin",
+     "name_en": "Recover",
+     "type": "normal",
+     "usage": 6.3
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 4.8
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 3.4
+    },
+    {
+     "id": "memento",
+     "name_fr": "Souvenir",
+     "name_en": "Memento",
+     "type": "dark",
+     "usage": 2.8
     }
    ]
   },
@@ -32734,6 +36521,27 @@
      "name_en": "Play Rough",
      "type": "fairy",
      "usage": 14.6
+    },
+    {
+     "id": "psychicfangs",
+     "name_fr": "Psycho-Croc",
+     "name_en": "Psychic Fangs",
+     "type": "psychic",
+     "usage": 13.9
+    },
+    {
+     "id": "howl",
+     "name_fr": "Grondement",
+     "name_en": "Howl",
+     "type": "normal",
+     "usage": 10.0
+    },
+    {
+     "id": "scorchingsands",
+     "name_fr": "Sable Ardent",
+     "name_en": "Scorching Sands",
+     "type": "ground",
+     "usage": 8.7
     }
    ]
   },
@@ -32918,6 +36726,34 @@
      "name_en": "Drain Punch",
      "type": "fighting",
      "usage": 12.4
+    },
+    {
+     "id": "thunderpunch",
+     "name_fr": "Poing Éclair",
+     "name_en": "Thunder Punch",
+     "type": "electric",
+     "usage": 10.399999999999999
+    },
+    {
+     "id": "heatwave",
+     "name_fr": "Canicule",
+     "name_en": "Heat Wave",
+     "type": "fire",
+     "usage": 9.1
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 5.2
+    },
+    {
+     "id": "feint",
+     "name_fr": "Ruse",
+     "name_en": "Feint",
+     "type": "normal",
+     "usage": 3.4
     }
    ]
   },
@@ -33078,6 +36914,27 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 11.600000000000001
+    },
+    {
+     "id": "solarbeam",
+     "name_fr": "Lance-Soleil",
+     "name_en": "Solar Beam",
+     "type": "grass",
+     "usage": 10.8
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 7.55
+    },
+    {
+     "id": "snarl",
+     "name_fr": "Aboiement",
+     "name_en": "Snarl",
+     "type": "dark",
+     "usage": 6.5
     }
    ]
   },
@@ -33211,6 +37068,27 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 11.600000000000001
+    },
+    {
+     "id": "solarbeam",
+     "name_fr": "Lance-Soleil",
+     "name_en": "Solar Beam",
+     "type": "grass",
+     "usage": 10.8
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 7.55
+    },
+    {
+     "id": "snarl",
+     "name_fr": "Aboiement",
+     "name_en": "Snarl",
+     "type": "dark",
+     "usage": 6.5
     }
    ]
   },
@@ -33383,6 +37261,34 @@
      "name_en": "Simple Beam",
      "type": "normal",
      "usage": 10.8
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 8.850000000000001
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 6.2
+    },
+    {
+     "id": "hypnosis",
+     "name_fr": "Hypnose",
+     "name_en": "Hypnosis",
+     "type": "psychic",
+     "usage": 3.8
+    },
+    {
+     "id": "psychicnoise",
+     "name_fr": "Dissonance Psy",
+     "name_en": "Psychic Noise",
+     "type": "psychic",
+     "usage": 2.3
     }
    ]
   },
@@ -33533,6 +37439,34 @@
      "name_en": "Night Slash",
      "type": "dark",
      "usage": 12.549999999999999
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 12.5
+    },
+    {
+     "id": "bravebird",
+     "name_fr": "Rapace",
+     "name_en": "Brave Bird",
+     "type": "flying",
+     "usage": 12.35
+    },
+    {
+     "id": "simplebeam",
+     "name_fr": "Rayon Simple",
+     "name_en": "Simple Beam",
+     "type": "normal",
+     "usage": 8.3
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 7.1
     }
    ]
   },
@@ -33695,6 +37629,20 @@
      "name_en": "Will-O-Wisp",
      "type": "fire",
      "usage": 7.75
+    },
+    {
+     "id": "alluringvoice",
+     "name_fr": "Voix Envoûtante",
+     "name_en": "Alluring Voice",
+     "type": "fairy",
+     "usage": 6.55
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 5.3
     }
    ]
   },
@@ -33874,6 +37822,27 @@
      "name_en": "Psych Up",
      "type": "normal",
      "usage": 7.9
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 4.9
+    },
+    {
+     "id": "acidarmor",
+     "name_fr": "Acidarmure",
+     "name_en": "Acid Armor",
+     "type": "poison",
+     "usage": 3.0
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 2.4
     }
    ]
   },
@@ -34024,6 +37993,34 @@
      "name_en": "Lunge",
      "type": "bug",
      "usage": 7.65
+    },
+    {
+     "id": "crosspoison",
+     "name_fr": "Poison Croix",
+     "name_en": "Cross Poison",
+     "type": "poison",
+     "usage": 7.4
+    },
+    {
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 6.3
+    },
+    {
+     "id": "pinmissile",
+     "name_fr": "Dard-Nuée",
+     "name_en": "Pin Missile",
+     "type": "bug",
+     "usage": 6.3
+    },
+    {
+     "id": "xscissor",
+     "name_fr": "Plaie Croix",
+     "name_en": "X-Scissor",
+     "type": "bug",
+     "usage": 4.0
     }
    ]
   },
@@ -34141,6 +38138,34 @@
      "name_en": "Lunge",
      "type": "bug",
      "usage": 7.65
+    },
+    {
+     "id": "crosspoison",
+     "name_fr": "Poison Croix",
+     "name_en": "Cross Poison",
+     "type": "poison",
+     "usage": 7.4
+    },
+    {
+     "id": "round",
+     "name_fr": "Chant Canon",
+     "name_en": "Round",
+     "type": "normal",
+     "usage": 6.3
+    },
+    {
+     "id": "pinmissile",
+     "name_fr": "Dard-Nuée",
+     "name_en": "Pin Missile",
+     "type": "bug",
+     "usage": 6.3
+    },
+    {
+     "id": "xscissor",
+     "name_fr": "Plaie Croix",
+     "name_en": "X-Scissor",
+     "type": "bug",
+     "usage": 4.0
     }
    ]
   },
@@ -34297,6 +38322,20 @@
      "name_en": "Flash Cannon",
      "type": "steel",
      "usage": 14.2
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 10.6
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 9.1
     }
    ]
   },
@@ -34452,6 +38491,13 @@
      "name_en": "Discharge",
      "type": "electric",
      "usage": 9.5
+    },
+    {
+     "id": "eerieimpulse",
+     "name_fr": "Ondes Étranges",
+     "name_en": "Eerie Impulse",
+     "type": "electric",
+     "usage": 8.05
     }
    ]
   },
@@ -34581,6 +38627,13 @@
      "name_en": "Discharge",
      "type": "electric",
      "usage": 9.5
+    },
+    {
+     "id": "eerieimpulse",
+     "name_fr": "Ondes Étranges",
+     "name_en": "Eerie Impulse",
+     "type": "electric",
+     "usage": 8.05
     }
    ]
   },
@@ -34739,6 +38792,34 @@
      "name_en": "Synthesis",
      "type": "grass",
      "usage": 8.6
+    },
+    {
+     "id": "hyperbeam",
+     "name_fr": "Ultralaser",
+     "name_en": "Hyper Beam",
+     "type": "normal",
+     "usage": 7.8
+    },
+    {
+     "id": "gastroacid",
+     "name_fr": "Suc Digestif",
+     "name_en": "Gastro Acid",
+     "type": "poison",
+     "usage": 6.199999999999999
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 3.2
+    },
+    {
+     "id": "mirrorcoat",
+     "name_fr": "Voile Miroir",
+     "name_en": "Mirror Coat",
+     "type": "psychic",
+     "usage": 3.2
     }
    ]
   },
@@ -34918,6 +38999,34 @@
      "name_en": "Weather Ball",
      "type": "normal",
      "usage": 13.9
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 10.5
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 9.1
+    },
+    {
+     "id": "burningjealousy",
+     "name_fr": "Feu Envieux",
+     "name_en": "Burning Jealousy",
+     "type": "fire",
+     "usage": 7.7
+    },
+    {
+     "id": "extrasensory",
+     "name_fr": "Extrasenseur",
+     "name_en": "Extrasensory",
+     "type": "psychic",
+     "usage": 7.7
     }
    ]
   },
@@ -35090,6 +39199,34 @@
      "name_en": "Body Press",
      "type": "fighting",
      "usage": 11.15
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 11.05
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 9.7
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 7.1
+    },
+    {
+     "id": "amnesia",
+     "name_fr": "Amnésie",
+     "name_en": "Amnesia",
+     "type": "psychic",
+     "usage": 4.1
     }
    ]
   },
@@ -35238,6 +39375,34 @@
      "name_en": "Body Press",
      "type": "fighting",
      "usage": 11.15
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 11.05
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 9.7
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 7.1
+    },
+    {
+     "id": "amnesia",
+     "name_fr": "Amnésie",
+     "name_en": "Amnesia",
+     "type": "psychic",
+     "usage": 4.1
     }
    ]
   },
@@ -35392,6 +39557,27 @@
      "name_en": "Head Smash",
      "type": "rock",
      "usage": 6.7
+    },
+    {
+     "id": "metalburst",
+     "name_fr": "Fulmifer",
+     "name_en": "Metal Burst",
+     "type": "steel",
+     "usage": 6.6
+    },
+    {
+     "id": "steelroller",
+     "name_fr": "Métalliroue",
+     "name_en": "Steel Roller",
+     "type": "steel",
+     "usage": 6.5
+    },
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 6.2
     }
    ]
   },
@@ -35525,6 +39711,27 @@
      "name_en": "Head Smash",
      "type": "rock",
      "usage": 6.7
+    },
+    {
+     "id": "metalburst",
+     "name_fr": "Fulmifer",
+     "name_en": "Metal Burst",
+     "type": "steel",
+     "usage": 6.6
+    },
+    {
+     "id": "steelroller",
+     "name_fr": "Métalliroue",
+     "name_en": "Steel Roller",
+     "type": "steel",
+     "usage": 6.5
+    },
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 6.2
     }
    ]
   },
@@ -35702,6 +39909,13 @@
      "name_en": "Freeze-Dry",
      "type": "ice",
      "usage": 6.5
+    },
+    {
+     "id": "switcheroo",
+     "name_fr": "Passe-Passe",
+     "name_en": "Switcheroo",
+     "type": "dark",
+     "usage": 5.1499999999999995
     }
    ]
   },
@@ -35860,6 +40074,13 @@
      "name_en": "Freeze-Dry",
      "type": "ice",
      "usage": 6.5
+    },
+    {
+     "id": "switcheroo",
+     "name_fr": "Passe-Passe",
+     "name_en": "Switcheroo",
+     "type": "dark",
+     "usage": 5.1499999999999995
     }
    ]
   },
@@ -36026,6 +40247,27 @@
      "name_en": "Fire Fang",
      "type": "fire",
      "usage": 4.2
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 4.05
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 2.9
+    },
+    {
+     "id": "endeavor",
+     "name_fr": "Effort",
+     "name_en": "Endeavor",
+     "type": "normal",
+     "usage": 2.9
     }
    ]
   },
@@ -36176,6 +40418,27 @@
      "name_en": "Fire Fang",
      "type": "fire",
      "usage": 4.2
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 4.05
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 2.9
+    },
+    {
+     "id": "endeavor",
+     "name_fr": "Effort",
+     "name_en": "Endeavor",
+     "type": "normal",
+     "usage": 2.9
     }
    ]
   },
@@ -36335,6 +40598,34 @@
      "name_en": "Megahorn",
      "type": "bug",
      "usage": 6.8
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 5.75
+    },
+    {
+     "id": "lunge",
+     "name_fr": "Furie-Bond",
+     "name_en": "Lunge",
+     "type": "bug",
+     "usage": 5.7
+    },
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 3.5
+    },
+    {
+     "id": "facade",
+     "name_fr": "Façade",
+     "name_en": "Facade",
+     "type": "normal",
+     "usage": 3.5
     }
    ]
   },
@@ -36468,6 +40759,34 @@
      "name_en": "Megahorn",
      "type": "bug",
      "usage": 6.8
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 5.75
+    },
+    {
+     "id": "lunge",
+     "name_fr": "Furie-Bond",
+     "name_en": "Lunge",
+     "type": "bug",
+     "usage": 5.7
+    },
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 3.5
+    },
+    {
+     "id": "facade",
+     "name_fr": "Façade",
+     "name_en": "Facade",
+     "type": "normal",
+     "usage": 3.5
     }
    ]
   },
@@ -36672,6 +40991,13 @@
      "name_en": "Copycat",
      "type": "normal",
      "usage": 5.5
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 2.8
     }
    ]
   },
@@ -36885,6 +41211,20 @@
      "name_en": "Shadow Claw",
      "type": "ghost",
      "usage": 11.2
+    },
+    {
+     "id": "shadowsneak",
+     "name_fr": "Ombre Portée",
+     "name_en": "Shadow Sneak",
+     "type": "ghost",
+     "usage": 10.75
+    },
+    {
+     "id": "gunkshot",
+     "name_fr": "Détricanon",
+     "name_en": "Gunk Shot",
+     "type": "poison",
+     "usage": 5.0
     }
    ]
   },
@@ -37071,6 +41411,20 @@
      "name_en": "Shadow Claw",
      "type": "ghost",
      "usage": 11.2
+    },
+    {
+     "id": "shadowsneak",
+     "name_fr": "Ombre Portée",
+     "name_en": "Shadow Sneak",
+     "type": "ghost",
+     "usage": 10.75
+    },
+    {
+     "id": "gunkshot",
+     "name_fr": "Détricanon",
+     "name_en": "Gunk Shot",
+     "type": "poison",
+     "usage": 5.0
     }
    ]
   },
@@ -37216,6 +41570,34 @@
      "name_en": "Dazzling Gleam",
      "type": "fairy",
      "usage": 9.05
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 8.4
+    },
+    {
+     "id": "risingvoltage",
+     "name_fr": "Monte-Tension",
+     "name_en": "Rising Voltage",
+     "type": "electric",
+     "usage": 8.350000000000001
+    },
+    {
+     "id": "voltswitch",
+     "name_fr": "Change Éclair",
+     "name_en": "Volt Switch",
+     "type": "electric",
+     "usage": 3.6
+    },
+    {
+     "id": "charge",
+     "name_fr": "Chargeur",
+     "name_en": "Charge",
+     "type": "electric",
+     "usage": 3.6
     }
    ]
   },
@@ -37352,6 +41734,34 @@
      "name_en": "Dazzling Gleam",
      "type": "fairy",
      "usage": 9.05
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 8.4
+    },
+    {
+     "id": "risingvoltage",
+     "name_fr": "Monte-Tension",
+     "name_en": "Rising Voltage",
+     "type": "electric",
+     "usage": 8.350000000000001
+    },
+    {
+     "id": "voltswitch",
+     "name_fr": "Change Éclair",
+     "name_en": "Volt Switch",
+     "type": "electric",
+     "usage": 3.6
+    },
+    {
+     "id": "charge",
+     "name_fr": "Chargeur",
+     "name_en": "Charge",
+     "type": "electric",
+     "usage": 3.6
     }
    ]
   },
@@ -37519,6 +41929,34 @@
      "name_en": "Scald",
      "type": "water",
      "usage": 10.1
+    },
+    {
+     "id": "toxic",
+     "name_fr": "Toxik",
+     "name_en": "Toxic",
+     "type": "poison",
+     "usage": 9.2
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 6.15
+    },
+    {
+     "id": "toxicspikes",
+     "name_fr": "Pics Toxik",
+     "name_en": "Toxic Spikes",
+     "type": "poison",
+     "usage": 3.4
+    },
+    {
+     "id": "hydropump",
+     "name_fr": "Hydrocanon",
+     "name_en": "Hydro Pump",
+     "type": "water",
+     "usage": 2.3
     }
    ]
   },
@@ -37660,6 +42098,34 @@
      "name_en": "Scald",
      "type": "water",
      "usage": 10.1
+    },
+    {
+     "id": "toxic",
+     "name_fr": "Toxik",
+     "name_en": "Toxic",
+     "type": "poison",
+     "usage": 9.2
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 6.15
+    },
+    {
+     "id": "toxicspikes",
+     "name_fr": "Pics Toxik",
+     "name_en": "Toxic Spikes",
+     "type": "poison",
+     "usage": 3.4
+    },
+    {
+     "id": "hydropump",
+     "name_fr": "Hydrocanon",
+     "name_en": "Hydro Pump",
+     "type": "water",
+     "usage": 2.3
     }
    ]
   },
@@ -37847,6 +42313,34 @@
      "name_en": "Fire Punch",
      "type": "fire",
      "usage": 8.15
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 3.4
+    },
+    {
+     "id": "bodyslam",
+     "name_fr": "Plaquage",
+     "name_en": "Body Slam",
+     "type": "normal",
+     "usage": 3.4
+    },
+    {
+     "id": "foulplay",
+     "name_fr": "Tricherie",
+     "name_en": "Foul Play",
+     "type": "dark",
+     "usage": 3.4
+    },
+    {
+     "id": "fling",
+     "name_fr": "Dégommage",
+     "name_en": "Fling",
+     "type": "dark",
+     "usage": 2.2
     }
    ]
   },
@@ -38039,6 +42533,34 @@
      "name_en": "Hypnosis",
      "type": "psychic",
      "usage": 5.9
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 5.3
+    },
+    {
+     "id": "gravity",
+     "name_fr": "Gravité",
+     "name_en": "Gravity",
+     "type": "psychic",
+     "usage": 4.5
+    },
+    {
+     "id": "lunge",
+     "name_fr": "Furie-Bond",
+     "name_en": "Lunge",
+     "type": "bug",
+     "usage": 3.0
+    },
+    {
+     "id": "megahorn",
+     "name_fr": "Mégacorne",
+     "name_en": "Megahorn",
+     "type": "bug",
+     "usage": 3.0
     }
    ]
   },
@@ -38198,6 +42720,34 @@
      "name_en": "Rock Slide",
      "type": "rock",
      "usage": 6.85
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 6.55
+    },
+    {
+     "id": "waterfall",
+     "name_fr": "Cascade",
+     "name_en": "Waterfall",
+     "type": "water",
+     "usage": 6.2
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 3.7
+    },
+    {
+     "id": "curse",
+     "name_fr": "Malédiction",
+     "name_en": "Curse",
+     "type": "ghost",
+     "usage": 2.5
     }
    ]
   },
@@ -38319,6 +42869,34 @@
      "name_en": "Rock Slide",
      "type": "rock",
      "usage": 6.85
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 6.55
+    },
+    {
+     "id": "waterfall",
+     "name_fr": "Cascade",
+     "name_en": "Waterfall",
+     "type": "water",
+     "usage": 6.2
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 3.7
+    },
+    {
+     "id": "curse",
+     "name_fr": "Malédiction",
+     "name_en": "Curse",
+     "type": "ghost",
+     "usage": 2.5
     }
    ]
   },
@@ -38489,6 +43067,27 @@
      "name_en": "Destiny Bond",
      "type": "ghost",
      "usage": 8.0
+    },
+    {
+     "id": "sandtomb",
+     "name_fr": "Tourbi-Sable",
+     "name_en": "Sand Tomb",
+     "type": "ground",
+     "usage": 5.3
+    },
+    {
+     "id": "payback",
+     "name_fr": "Représailles",
+     "name_en": "Payback",
+     "type": "dark",
+     "usage": 2.0
+    },
+    {
+     "id": "phantomforce",
+     "name_fr": "Hantise",
+     "name_en": "Phantom Force",
+     "type": "ghost",
+     "usage": 2.0
     }
    ]
   },
@@ -38673,6 +43272,20 @@
      "name_en": "U-turn",
      "type": "bug",
      "usage": 4.7
+    },
+    {
+     "id": "upperhand",
+     "name_fr": "Prio-Parade",
+     "name_en": "Upper Hand",
+     "type": "fighting",
+     "usage": 4.3999999999999995
+    },
+    {
+     "id": "bulkup",
+     "name_fr": "Gonflette",
+     "name_en": "Bulk Up",
+     "type": "fighting",
+     "usage": 2.4
     }
    ]
   },
@@ -38845,6 +43458,27 @@
      "name_en": "Iron Defense",
      "type": "steel",
      "usage": 6.7
+    },
+    {
+     "id": "nightshade",
+     "name_fr": "Ombre Nocturne",
+     "name_en": "Night Shade",
+     "type": "ghost",
+     "usage": 4.6
+    },
+    {
+     "id": "toxicspikes",
+     "name_fr": "Pics Toxik",
+     "name_en": "Toxic Spikes",
+     "type": "poison",
+     "usage": 3.3
+    },
+    {
+     "id": "gigadrain",
+     "name_fr": "Giga-Sangsue",
+     "name_en": "Giga Drain",
+     "type": "grass",
+     "usage": 2.0
     }
    ]
   },
@@ -39004,6 +43638,27 @@
      "name_en": "Ice Punch",
      "type": "ice",
      "usage": 16.2
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 10.9
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 9.25
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 7.1
     }
    ]
   },
@@ -39137,6 +43792,27 @@
      "name_en": "Ice Punch",
      "type": "ice",
      "usage": 16.2
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 10.9
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 9.25
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 7.1
     }
    ]
   },
@@ -39310,6 +43986,34 @@
      "name_en": "Close Combat",
      "type": "fighting",
      "usage": 17.9
+    },
+    {
+     "id": "facade",
+     "name_fr": "Façade",
+     "name_en": "Facade",
+     "type": "normal",
+     "usage": 17.9
+    },
+    {
+     "id": "stormthrow",
+     "name_fr": "Yama Arashi",
+     "name_en": "Storm Throw",
+     "type": "fighting",
+     "usage": 17.4
+    },
+    {
+     "id": "detect",
+     "name_fr": "Détection",
+     "name_en": "Detect",
+     "type": "fighting",
+     "usage": 15.5
+    },
+    {
+     "id": "bulkup",
+     "name_fr": "Gonflette",
+     "name_en": "Bulk Up",
+     "type": "fighting",
+     "usage": 10.7
     }
    ]
   },
@@ -39480,6 +44184,13 @@
      "name_en": "Earthquake",
      "type": "ground",
      "usage": 9.85
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 6.9
     }
    ]
   },
@@ -39657,6 +44368,20 @@
      "name_en": "Psychic Noise",
      "type": "psychic",
      "usage": 11.799999999999999
+    },
+    {
+     "id": "nuzzle",
+     "name_fr": "Frotte-Frimousse",
+     "name_en": "Nuzzle",
+     "type": "electric",
+     "usage": 4.1
+    },
+    {
+     "id": "hypervoice",
+     "name_fr": "Mégaphone",
+     "name_en": "Hyper Voice",
+     "type": "normal",
+     "usage": 3.3499999999999996
     }
    ]
   },
@@ -39816,6 +44541,27 @@
      "name_en": "Leech Seed",
      "type": "grass",
      "usage": 12.1
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 6.75
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 5.3
+    },
+    {
+     "id": "seedbomb",
+     "name_fr": "Canon Graine",
+     "name_en": "Seed Bomb",
+     "type": "grass",
+     "usage": 5.3
     }
    ]
   },
@@ -39941,6 +44687,27 @@
      "name_en": "Leech Seed",
      "type": "grass",
      "usage": 12.1
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 6.75
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 5.3
+    },
+    {
+     "id": "seedbomb",
+     "name_fr": "Canon Graine",
+     "name_en": "Seed Bomb",
+     "type": "grass",
+     "usage": 5.3
     }
    ]
   },
@@ -40135,6 +44902,34 @@
      "name_en": "Nasty Plot",
      "type": "dark",
      "usage": 7.4
+    },
+    {
+     "id": "alluringvoice",
+     "name_fr": "Voix Envoûtante",
+     "name_en": "Alluring Voice",
+     "type": "fairy",
+     "usage": 7.3
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 5.2
+    },
+    {
+     "id": "aromaticmist",
+     "name_fr": "Brume Capiteuse",
+     "name_en": "Aromatic Mist",
+     "type": "fairy",
+     "usage": 2.4
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 2.4
     }
    ]
   },
@@ -40320,6 +45115,34 @@
      "name_en": "Heal Pulse",
      "type": "psychic",
      "usage": 11.8
+    },
+    {
+     "id": "powergem",
+     "name_fr": "Rayon Gemme",
+     "name_en": "Power Gem",
+     "type": "rock",
+     "usage": 10.0
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 8.8
+    },
+    {
+     "id": "drainpunch",
+     "name_fr": "Vampi-Poing",
+     "name_en": "Drain Punch",
+     "type": "fighting",
+     "usage": 8.8
+    },
+    {
+     "id": "focusblast",
+     "name_fr": "Exploforce",
+     "name_en": "Focus Blast",
+     "type": "fighting",
+     "usage": 7.050000000000001
     }
    ]
   },
@@ -40470,6 +45293,34 @@
      "name_en": "Muddy Water",
      "type": "water",
      "usage": 6.2
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 6.0
+    },
+    {
+     "id": "healpulse",
+     "name_fr": "Vibra Soin",
+     "name_en": "Heal Pulse",
+     "type": "psychic",
+     "usage": 4.800000000000001
+    },
+    {
+     "id": "sludgebomb",
+     "name_fr": "Bombe Beurk",
+     "name_en": "Sludge Bomb",
+     "type": "poison",
+     "usage": 3.2
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 2.5
     }
    ]
   },
@@ -40635,6 +45486,34 @@
      "name_en": "Ice Shard",
      "type": "ice",
      "usage": 6.75
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 4.2
+    },
+    {
+     "id": "ancientpower",
+     "name_fr": "Pouvoir Antique",
+     "name_en": "Ancient Power",
+     "type": "rock",
+     "usage": 2.8
+    },
+    {
+     "id": "auroraveil",
+     "name_fr": "Voile Aurore",
+     "name_en": "Aurora Veil",
+     "type": "ice",
+     "usage": 2.8
+    },
+    {
+     "id": "acidarmor",
+     "name_fr": "Acidarmure",
+     "name_en": "Acid Armor",
+     "type": "poison",
+     "usage": 2.8
     }
    ]
   },
@@ -40818,6 +45697,27 @@
      "name_en": "Beat Up",
      "type": "dark",
      "usage": 8.3
+    },
+    {
+     "id": "sludgewave",
+     "name_fr": "Cradovague",
+     "name_en": "Sludge Wave",
+     "type": "poison",
+     "usage": 7.1
+    },
+    {
+     "id": "endeavor",
+     "name_fr": "Effort",
+     "name_en": "Endeavor",
+     "type": "normal",
+     "usage": 5.0
+    },
+    {
+     "id": "acidspray",
+     "name_fr": "Bombe Acide",
+     "name_en": "Acid Spray",
+     "type": "poison",
+     "usage": 3.3
     }
    ]
   },
@@ -40980,6 +45880,20 @@
      "name_en": "Round",
      "type": "normal",
      "usage": 5.3
+    },
+    {
+     "id": "discharge",
+     "name_fr": "Coup d’Jus",
+     "name_en": "Discharge",
+     "type": "electric",
+     "usage": 4.8
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 4.55
     }
    ]
   },
@@ -41186,6 +46100,27 @@
      "name_en": "Sucker Punch",
      "type": "dark",
      "usage": 5.6
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 4.2
+    },
+    {
+     "id": "fling",
+     "name_fr": "Dégommage",
+     "name_en": "Fling",
+     "type": "dark",
+     "usage": 2.8
+    },
+    {
+     "id": "reflect",
+     "name_fr": "Protection",
+     "name_en": "Reflect",
+     "type": "psychic",
+     "usage": 2.8
     }
    ]
   },
@@ -41385,6 +46320,34 @@
      "name_en": "Blizzard",
      "type": "ice",
      "usage": 6.3
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 4.7
+    },
+    {
+     "id": "slackoff",
+     "name_fr": "Paresse",
+     "name_en": "Slack Off",
+     "type": "normal",
+     "usage": 4.7
+    },
+    {
+     "id": "dazzlinggleam",
+     "name_fr": "Éclat Magique",
+     "name_en": "Dazzling Gleam",
+     "type": "fairy",
+     "usage": 4.7
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 3.1
     }
    ]
   },
@@ -41579,6 +46542,34 @@
      "name_en": "Snarl",
      "type": "dark",
      "usage": 11.899999999999999
+    },
+    {
+     "id": "cosmicpower",
+     "name_fr": "Force Cosmique",
+     "name_en": "Cosmic Power",
+     "type": "psychic",
+     "usage": 10.6
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 8.25
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 6.5
+    },
+    {
+     "id": "expandingforce",
+     "name_fr": "Vaste Pouvoir",
+     "name_en": "Expanding Force",
+     "type": "psychic",
+     "usage": 5.7
     }
    ]
   },
@@ -41728,6 +46719,34 @@
      "name_en": "Snarl",
      "type": "dark",
      "usage": 11.899999999999999
+    },
+    {
+     "id": "cosmicpower",
+     "name_fr": "Force Cosmique",
+     "name_en": "Cosmic Power",
+     "type": "psychic",
+     "usage": 10.6
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 8.25
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 6.5
+    },
+    {
+     "id": "expandingforce",
+     "name_fr": "Vaste Pouvoir",
+     "name_en": "Expanding Force",
+     "type": "psychic",
+     "usage": 5.7
     }
    ]
   },
@@ -41887,6 +46906,20 @@
      "name_en": "Solar Beam",
      "type": "grass",
      "usage": 8.5
+    },
+    {
+     "id": "overheat",
+     "name_fr": "Surchauffe",
+     "name_en": "Overheat",
+     "type": "fire",
+     "usage": 5.7
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 5.0
     }
    ]
   },
@@ -42020,6 +47053,20 @@
      "name_en": "Solar Beam",
      "type": "grass",
      "usage": 8.5
+    },
+    {
+     "id": "overheat",
+     "name_fr": "Surchauffe",
+     "name_en": "Overheat",
+     "type": "fire",
+     "usage": 5.7
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 5.0
     }
    ]
   },
@@ -42190,6 +47237,34 @@
      "name_en": "Shed Tail",
      "type": "normal",
      "usage": 13.049999999999999
+    },
+    {
+     "id": "electrify",
+     "name_fr": "Électrisation",
+     "name_en": "Electrify",
+     "type": "electric",
+     "usage": 11.6
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 10.25
+    },
+    {
+     "id": "electricterrain",
+     "name_fr": "Champ Électrifié",
+     "name_en": "Electric Terrain",
+     "type": "electric",
+     "usage": 9.3
+    },
+    {
+     "id": "paraboliccharge",
+     "name_fr": "Parabocharge",
+     "name_en": "Parabolic Charge",
+     "type": "electric",
+     "usage": 8.1
     }
    ]
   },
@@ -42375,6 +47450,34 @@
      "name_en": "Dragon Cheer",
      "type": "dragon",
      "usage": 6.7
+    },
+    {
+     "id": "boomburst",
+     "name_fr": "Bang Sonique",
+     "name_en": "Boomburst",
+     "type": "normal",
+     "usage": 5.7
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 5.6
+    },
+    {
+     "id": "screech",
+     "name_fr": "Grincement",
+     "name_en": "Screech",
+     "type": "normal",
+     "usage": 2.2
+    },
+    {
+     "id": "aircutter",
+     "name_fr": "Tranch’Air",
+     "name_en": "Air Cutter",
+     "type": "flying",
+     "usage": 2.2
     }
    ]
   },
@@ -42537,6 +47640,20 @@
      "name_en": "Seed Bomb",
      "type": "grass",
      "usage": 8.15
+    },
+    {
+     "id": "grassyglide",
+     "name_fr": "Gliss’Herbe",
+     "name_en": "Grassy Glide",
+     "type": "grass",
+     "usage": 5.3
+    },
+    {
+     "id": "hypervoice",
+     "name_fr": "Mégaphone",
+     "name_en": "Hyper Voice",
+     "type": "normal",
+     "usage": 3.5
     }
    ]
   },
@@ -42915,6 +48032,34 @@
      "name_en": "Yawn",
      "type": "normal",
      "usage": 9.7
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 8.2
+    },
+    {
+     "id": "wish",
+     "name_fr": "Vœu",
+     "name_en": "Wish",
+     "type": "normal",
+     "usage": 6.9
+    },
+    {
+     "id": "batonpass",
+     "name_fr": "Relais",
+     "name_en": "Baton Pass",
+     "type": "normal",
+     "usage": 5.6
+    },
+    {
+     "id": "hydropump",
+     "name_fr": "Hydrocanon",
+     "name_en": "Hydro Pump",
+     "type": "water",
+     "usage": 2.8
     }
    ]
   },
@@ -43085,6 +48230,34 @@
      "name_en": "Draco Meteor",
      "type": "dragon",
      "usage": 10.600000000000001
+    },
+    {
+     "id": "syrupbomb",
+     "name_fr": "Bombe au Sirop",
+     "name_en": "Syrup Bomb",
+     "type": "grass",
+     "usage": 5.75
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 4.800000000000001
+    },
+    {
+     "id": "hydropump",
+     "name_fr": "Hydrocanon",
+     "name_en": "Hydro Pump",
+     "type": "water",
+     "usage": 3.3
+    },
+    {
+     "id": "nastyplot",
+     "name_fr": "Machination",
+     "name_en": "Nasty Plot",
+     "type": "dark",
+     "usage": 2.2
     }
    ]
   },
@@ -43269,6 +48442,27 @@
      "name_en": "Knock Off",
      "type": "dark",
      "usage": 8.3
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 7.9
+    },
+    {
+     "id": "feint",
+     "name_fr": "Ruse",
+     "name_en": "Feint",
+     "type": "normal",
+     "usage": 6.2
+    },
+    {
+     "id": "fling",
+     "name_fr": "Dégommage",
+     "name_en": "Fling",
+     "type": "dark",
+     "usage": 5.0
     }
    ]
   },
@@ -43421,6 +48615,27 @@
      "name_en": "Baton Pass",
      "type": "normal",
      "usage": 10.95
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 10.8
+    },
+    {
+     "id": "megahorn",
+     "name_fr": "Mégacorne",
+     "name_en": "Megahorn",
+     "type": "bug",
+     "usage": 8.549999999999999
+    },
+    {
+     "id": "acidspray",
+     "name_fr": "Bombe Acide",
+     "name_en": "Acid Spray",
+     "type": "poison",
+     "usage": 3.4
     }
    ]
   },
@@ -43546,6 +48761,27 @@
      "name_en": "Baton Pass",
      "type": "normal",
      "usage": 10.95
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 10.8
+    },
+    {
+     "id": "megahorn",
+     "name_fr": "Mégacorne",
+     "name_en": "Megahorn",
+     "type": "bug",
+     "usage": 8.549999999999999
+    },
+    {
+     "id": "acidspray",
+     "name_fr": "Bombe Acide",
+     "name_en": "Acid Spray",
+     "type": "poison",
+     "usage": 3.4
     }
    ]
   },
@@ -43745,6 +48981,34 @@
      "name_en": "Flamethrower",
      "type": "fire",
      "usage": 7.550000000000001
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 7.4
+    },
+    {
+     "id": "trick",
+     "name_fr": "Tour de Magie",
+     "name_en": "Trick",
+     "type": "psychic",
+     "usage": 6.7
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 4.4
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 4.4
     }
    ]
   },
@@ -43907,6 +49171,34 @@
      "name_en": "Leech Seed",
      "type": "grass",
      "usage": 12.55
+    },
+    {
+     "id": "terrainpulse",
+     "name_fr": "Champlification",
+     "name_en": "Terrain Pulse",
+     "type": "normal",
+     "usage": 11.05
+    },
+    {
+     "id": "weatherball",
+     "name_fr": "Ball’Météo",
+     "name_en": "Weather Ball",
+     "type": "normal",
+     "usage": 9.0
+    },
+    {
+     "id": "energyball",
+     "name_fr": "Éco-Sphère",
+     "name_en": "Energy Ball",
+     "type": "grass",
+     "usage": 8.0
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 6.0
     }
    ]
   },
@@ -44077,6 +49369,34 @@
      "name_en": "Volt Switch",
      "type": "electric",
      "usage": 10.700000000000001
+    },
+    {
+     "id": "sludgewave",
+     "name_fr": "Cradovague",
+     "name_en": "Sludge Wave",
+     "type": "poison",
+     "usage": 9.9
+    },
+    {
+     "id": "nuzzle",
+     "name_fr": "Frotte-Frimousse",
+     "name_en": "Nuzzle",
+     "type": "electric",
+     "usage": 4.8
+    },
+    {
+     "id": "venoshock",
+     "name_fr": "Choc Venin",
+     "name_en": "Venoshock",
+     "type": "poison",
+     "usage": 4.8
+    },
+    {
+     "id": "magneticflux",
+     "name_fr": "Magné-Contrôle",
+     "name_en": "Magnetic Flux",
+     "type": "electric",
+     "usage": 4.8
     }
    ]
   },
@@ -44247,6 +49567,34 @@
      "name_en": "Wild Charge",
      "type": "electric",
      "usage": 10.7
+    },
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 7.5
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 5.9
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 4.0
+    },
+    {
+     "id": "reversal",
+     "name_fr": "Contre",
+     "name_en": "Reversal",
+     "type": "fighting",
+     "usage": 4.0
     }
    ]
   },
@@ -44427,6 +49775,34 @@
      "name_en": "Skill Swap",
      "type": "psychic",
      "usage": 14.3
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 8.6
+    },
+    {
+     "id": "psychicnoise",
+     "name_fr": "Dissonance Psy",
+     "name_en": "Psychic Noise",
+     "type": "psychic",
+     "usage": 7.5
+    },
+    {
+     "id": "imprison",
+     "name_fr": "Possessif",
+     "name_en": "Imprison",
+     "type": "psychic",
+     "usage": 5.7
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 5.7
     }
    ]
   },
@@ -44595,6 +49971,27 @@
      "name_en": "Storm Throw",
      "type": "fighting",
      "usage": 11.0
+    },
+    {
+     "id": "slackoff",
+     "name_fr": "Paresse",
+     "name_en": "Slack Off",
+     "type": "normal",
+     "usage": 10.9
+    },
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 5.4
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 3.6
     }
    ]
   },
@@ -44728,6 +50125,27 @@
      "name_en": "Storm Throw",
      "type": "fighting",
      "usage": 11.0
+    },
+    {
+     "id": "slackoff",
+     "name_fr": "Paresse",
+     "name_en": "Slack Off",
+     "type": "normal",
+     "usage": 10.9
+    },
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 5.4
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 3.6
     }
    ]
   },
@@ -44909,6 +50327,34 @@
      "name_en": "Calm Mind",
      "type": "psychic",
      "usage": 8.7
+    },
+    {
+     "id": "psyshock",
+     "name_fr": "Choc Psy",
+     "name_en": "Psyshock",
+     "type": "psychic",
+     "usage": 7.8
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 7.8
+    },
+    {
+     "id": "reflect",
+     "name_fr": "Protection",
+     "name_en": "Reflect",
+     "type": "psychic",
+     "usage": 5.2
+    },
+    {
+     "id": "recover",
+     "name_fr": "Soin",
+     "name_en": "Recover",
+     "type": "normal",
+     "usage": 5.0
     }
    ]
   },
@@ -45075,6 +50521,20 @@
      "name_en": "Iron Head",
      "type": "steel",
      "usage": 10.45
+    },
+    {
+     "id": "irontail",
+     "name_fr": "Queue de Fer",
+     "name_en": "Iron Tail",
+     "type": "steel",
+     "usage": 7.699999999999999
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 5.2
     }
    ]
   },
@@ -45233,6 +50693,34 @@
      "name_en": "Double-Edge",
      "type": "normal",
      "usage": 8.3
+    },
+    {
+     "id": "leechseed",
+     "name_fr": "Vampigraine",
+     "name_en": "Leech Seed",
+     "type": "grass",
+     "usage": 6.050000000000001
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 5.7
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 4.2
+    },
+    {
+     "id": "substitute",
+     "name_fr": "Clonage",
+     "name_en": "Substitute",
+     "type": "normal",
+     "usage": 4.2
     }
    ]
   },
@@ -45392,6 +50880,34 @@
      "name_en": "Clear Smog",
      "type": "poison",
      "usage": 12.600000000000001
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 11.75
+    },
+    {
+     "id": "leafblade",
+     "name_fr": "Lame Feuille",
+     "name_en": "Leaf Blade",
+     "type": "grass",
+     "usage": 9.4
+    },
+    {
+     "id": "toxic",
+     "name_fr": "Toxik",
+     "name_en": "Toxic",
+     "type": "poison",
+     "usage": 3.4
+    },
+    {
+     "id": "weatherball",
+     "name_fr": "Ball’Météo",
+     "name_en": "Weather Ball",
+     "type": "normal",
+     "usage": 3.4
     }
    ]
   },
@@ -45517,6 +51033,34 @@
      "name_en": "Clear Smog",
      "type": "poison",
      "usage": 12.600000000000001
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 11.75
+    },
+    {
+     "id": "leafblade",
+     "name_fr": "Lame Feuille",
+     "name_en": "Leaf Blade",
+     "type": "grass",
+     "usage": 9.4
+    },
+    {
+     "id": "toxic",
+     "name_fr": "Toxik",
+     "name_en": "Toxic",
+     "type": "poison",
+     "usage": 3.4
+    },
+    {
+     "id": "weatherball",
+     "name_fr": "Ball’Météo",
+     "name_en": "Weather Ball",
+     "type": "normal",
+     "usage": 3.4
     }
    ]
   },
@@ -45704,6 +51248,34 @@
      "name_en": "Volt Switch",
      "type": "electric",
      "usage": 9.5
+    },
+    {
+     "id": "endeavor",
+     "name_fr": "Effort",
+     "name_en": "Endeavor",
+     "type": "normal",
+     "usage": 9.5
+    },
+    {
+     "id": "quickattack",
+     "name_fr": "Vive-Attaque",
+     "name_en": "Quick Attack",
+     "type": "normal",
+     "usage": 6.9
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 3.4
+    },
+    {
+     "id": "discharge",
+     "name_fr": "Coup d’Jus",
+     "name_en": "Discharge",
+     "type": "electric",
+     "usage": 3.4
     }
    ]
   },
@@ -45860,6 +51432,27 @@
      "name_en": "Icicle Spear",
      "type": "ice",
      "usage": 9.2
+    },
+    {
+     "id": "icepunch",
+     "name_fr": "Poing Glace",
+     "name_en": "Ice Punch",
+     "type": "ice",
+     "usage": 8.200000000000001
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 5.7
+    },
+    {
+     "id": "lowkick",
+     "name_fr": "Balayage",
+     "name_en": "Low Kick",
+     "type": "fighting",
+     "usage": 3.1
     }
    ]
   },
@@ -46048,6 +51641,20 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 7.65
+    },
+    {
+     "id": "powergem",
+     "name_fr": "Rayon Gemme",
+     "name_en": "Power Gem",
+     "type": "rock",
+     "usage": 2.8
+    },
+    {
+     "id": "switcheroo",
+     "name_fr": "Passe-Passe",
+     "name_en": "Switcheroo",
+     "type": "dark",
+     "usage": 2.8
     }
    ]
   },
@@ -46206,6 +51813,34 @@
      "name_en": "Energy Ball",
      "type": "grass",
      "usage": 10.6
+    },
+    {
+     "id": "drainingkiss",
+     "name_fr": "Vampibaiser",
+     "name_en": "Draining Kiss",
+     "type": "fairy",
+     "usage": 10.4
+    },
+    {
+     "id": "skillswap",
+     "name_fr": "Échange",
+     "name_en": "Skill Swap",
+     "type": "psychic",
+     "usage": 9.5
+    },
+    {
+     "id": "mistyterrain",
+     "name_fr": "Champ Brumeux",
+     "name_en": "Misty Terrain",
+     "type": "fairy",
+     "usage": 9.5
+    },
+    {
+     "id": "chillingwater",
+     "name_fr": "Douche Froide",
+     "name_en": "Chilling Water",
+     "type": "water",
+     "usage": 4.8
     }
    ]
   },
@@ -46389,6 +52024,34 @@
      "name_en": "Discharge",
      "type": "electric",
      "usage": 8.9
+    },
+    {
+     "id": "nuzzle",
+     "name_fr": "Frotte-Frimousse",
+     "name_en": "Nuzzle",
+     "type": "electric",
+     "usage": 6.4
+    },
+    {
+     "id": "electricterrain",
+     "name_fr": "Champ Électrifié",
+     "name_en": "Electric Terrain",
+     "type": "electric",
+     "usage": 4.3
+    },
+    {
+     "id": "skillswap",
+     "name_fr": "Échange",
+     "name_en": "Skill Swap",
+     "type": "psychic",
+     "usage": 4.3
+    },
+    {
+     "id": "upperhand",
+     "name_fr": "Prio-Parade",
+     "name_en": "Upper Hand",
+     "type": "fighting",
+     "usage": 4.3
     }
    ]
   },
@@ -46574,6 +52237,34 @@
      "name_en": "Will-O-Wisp",
      "type": "fire",
      "usage": 14.75
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 12.5
+    },
+    {
+     "id": "leechseed",
+     "name_fr": "Vampigraine",
+     "name_en": "Leech Seed",
+     "type": "grass",
+     "usage": 11.200000000000001
+    },
+    {
+     "id": "skillswap",
+     "name_fr": "Échange",
+     "name_en": "Skill Swap",
+     "type": "psychic",
+     "usage": 6.3
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 6.3
     }
    ]
   },
@@ -46762,6 +52453,34 @@
      "name_en": "Facade",
      "type": "normal",
      "usage": 19.4
+    },
+    {
+     "id": "superpower",
+     "name_fr": "Surpuissance",
+     "name_en": "Superpower",
+     "type": "fighting",
+     "usage": 16.55
+    },
+    {
+     "id": "crunch",
+     "name_fr": "Mâchouille",
+     "name_en": "Crunch",
+     "type": "dark",
+     "usage": 6.5
+    },
+    {
+     "id": "thunderbolt",
+     "name_fr": "Tonnerre",
+     "name_en": "Thunderbolt",
+     "type": "electric",
+     "usage": 6.5
+    },
+    {
+     "id": "playrough",
+     "name_fr": "Câlinerie",
+     "name_en": "Play Rough",
+     "type": "fairy",
+     "usage": 6.5
     }
    ]
   },
@@ -46932,6 +52651,27 @@
      "name_en": "Ice Fang",
      "type": "ice",
      "usage": 9.75
+    },
+    {
+     "id": "auroraveil",
+     "name_fr": "Voile Aurore",
+     "name_en": "Aurora Veil",
+     "type": "ice",
+     "usage": 8.5
+    },
+    {
+     "id": "highhorsepower",
+     "name_fr": "Cavalerie Lourde",
+     "name_en": "High Horsepower",
+     "type": "ground",
+     "usage": 7.699999999999999
+    },
+    {
+     "id": "heavyslam",
+     "name_fr": "Tacle Lourd",
+     "name_en": "Heavy Slam",
+     "type": "steel",
+     "usage": 5.3
     }
    ]
   },
@@ -47082,6 +52822,27 @@
      "name_en": "Burn Up",
      "type": "fire",
      "usage": 15.7
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 14.9
+    },
+    {
+     "id": "extrasensory",
+     "name_fr": "Extrasenseur",
+     "name_en": "Extrasensory",
+     "type": "psychic",
+     "usage": 10.3
+    },
+    {
+     "id": "lavaplume",
+     "name_fr": "Ébullilave",
+     "name_en": "Lava Plume",
+     "type": "fire",
+     "usage": 6.7
     }
    ]
   },
@@ -47255,6 +53016,27 @@
      "name_en": "Gyro Ball",
      "type": "steel",
      "usage": 7.8
+    },
+    {
+     "id": "playrough",
+     "name_fr": "Câlinerie",
+     "name_en": "Play Rough",
+     "type": "fairy",
+     "usage": 5.3
+    },
+    {
+     "id": "swagger",
+     "name_fr": "Vantardise",
+     "name_en": "Swagger",
+     "type": "normal",
+     "usage": 2.0
+    },
+    {
+     "id": "foulplay",
+     "name_fr": "Tricherie",
+     "name_en": "Foul Play",
+     "type": "dark",
+     "usage": 2.0
     }
    ]
   },
@@ -47409,6 +53191,20 @@
      "name_en": "Shadow Ball",
      "type": "ghost",
      "usage": 9.549999999999999
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 8.6
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 3.4
     }
    ]
   },
@@ -47571,6 +53367,34 @@
      "name_en": "Leech Seed",
      "type": "grass",
      "usage": 17.3
+    },
+    {
+     "id": "solarbeam",
+     "name_fr": "Lance-Soleil",
+     "name_en": "Solar Beam",
+     "type": "grass",
+     "usage": 14.3
+    },
+    {
+     "id": "weatherball",
+     "name_fr": "Ball’Météo",
+     "name_en": "Weather Ball",
+     "type": "normal",
+     "usage": 2.9
+    },
+    {
+     "id": "sludgewave",
+     "name_fr": "Cradovague",
+     "name_en": "Sludge Wave",
+     "type": "poison",
+     "usage": 2.9
+    },
+    {
+     "id": "moonlight",
+     "name_fr": "Rayon Lune",
+     "name_en": "Moonlight",
+     "type": "fairy",
+     "usage": 2.9
     }
    ]
   },
@@ -47741,6 +53565,34 @@
      "name_en": "Leech Seed",
      "type": "grass",
      "usage": 11.15
+    },
+    {
+     "id": "destinybond",
+     "name_fr": "Lien du Destin",
+     "name_en": "Destiny Bond",
+     "type": "ghost",
+     "usage": 10.9
+    },
+    {
+     "id": "hypnosis",
+     "name_fr": "Hypnose",
+     "name_en": "Hypnosis",
+     "type": "psychic",
+     "usage": 10.5
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 5.3
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 5.3
     }
    ]
   },
@@ -47903,6 +53755,34 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 15.3
+    },
+    {
+     "id": "headlongrush",
+     "name_fr": "Assaut Frontal",
+     "name_en": "Headlong Rush",
+     "type": "ground",
+     "usage": 12.9
+    },
+    {
+     "id": "icepunch",
+     "name_fr": "Poing Glace",
+     "name_en": "Ice Punch",
+     "type": "ice",
+     "usage": 9.85
+    },
+    {
+     "id": "gunkshot",
+     "name_fr": "Détricanon",
+     "name_en": "Gunk Shot",
+     "type": "poison",
+     "usage": 4.5
+    },
+    {
+     "id": "entrainment",
+     "name_fr": "Ten-Danse",
+     "name_en": "Entrainment",
+     "type": "normal",
+     "usage": 4.5
     }
    ]
   },
@@ -48053,6 +53933,20 @@
      "name_en": "Thunder Punch",
      "type": "electric",
      "usage": 12.65
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 11.7
+    },
+    {
+     "id": "hammerarm",
+     "name_fr": "Marto-Poing",
+     "name_en": "Hammer Arm",
+     "type": "fighting",
+     "usage": 11.55
     }
    ]
   },
@@ -48215,6 +54109,34 @@
      "name_en": "Brick Break",
      "type": "fighting",
      "usage": 9.9
+    },
+    {
+     "id": "upperhand",
+     "name_fr": "Prio-Parade",
+     "name_en": "Upper Hand",
+     "type": "fighting",
+     "usage": 7.199999999999999
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 4.3
+    },
+    {
+     "id": "aquacutter",
+     "name_fr": "Tranch'Aqua",
+     "name_en": "Aqua Cutter",
+     "type": "water",
+     "usage": 4.3
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 4.3
     }
    ]
   },
@@ -48393,6 +54315,34 @@
      "name_en": "Ice Beam",
      "type": "ice",
      "usage": 17.9
+    },
+    {
+     "id": "stockpile",
+     "name_fr": "Stockage",
+     "name_en": "Stockpile",
+     "type": "normal",
+     "usage": 15.8
+    },
+    {
+     "id": "triattack",
+     "name_fr": "Triplattaque",
+     "name_en": "Tri Attack",
+     "type": "normal",
+     "usage": 15.1
+    },
+    {
+     "id": "perishsong",
+     "name_fr": "Requiem",
+     "name_en": "Perish Song",
+     "type": "normal",
+     "usage": 10.9
+    },
+    {
+     "id": "storedpower",
+     "name_fr": "Force Ajoutée",
+     "name_en": "Stored Power",
+     "type": "psychic",
+     "usage": 10.5
     }
    ]
   },
@@ -48543,6 +54493,34 @@
      "name_en": "Quick Attack",
      "type": "normal",
      "usage": 15.1
+    },
+    {
+     "id": "bite",
+     "name_fr": "Morsure",
+     "name_en": "Bite",
+     "type": "dark",
+     "usage": 12.5
+    },
+    {
+     "id": "temperflare",
+     "name_fr": "Indignition",
+     "name_en": "Temper Flare",
+     "type": "fire",
+     "usage": 8.2
+    },
+    {
+     "id": "calmmind",
+     "name_fr": "Plénitude",
+     "name_en": "Calm Mind",
+     "type": "psychic",
+     "usage": 6.7
+    },
+    {
+     "id": "batonpass",
+     "name_fr": "Relais",
+     "name_en": "Baton Pass",
+     "type": "normal",
+     "usage": 6.7
     }
    ]
   },
@@ -48709,6 +54687,34 @@
      "name_en": "Sticky Web",
      "type": "bug",
      "usage": 11.1
+    },
+    {
+     "id": "yawn",
+     "name_fr": "Bâillement",
+     "name_en": "Yawn",
+     "type": "normal",
+     "usage": 11.1
+    },
+    {
+     "id": "amnesia",
+     "name_fr": "Amnésie",
+     "name_en": "Amnesia",
+     "type": "psychic",
+     "usage": 11.1
+    },
+    {
+     "id": "stringshot",
+     "name_fr": "Sécrétion",
+     "name_en": "String Shot",
+     "type": "bug",
+     "usage": 9.8
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 8.3
     }
    ]
   },
@@ -48877,6 +54883,34 @@
      "name_en": "Knock Off",
      "type": "dark",
      "usage": 9.15
+    },
+    {
+     "id": "endure",
+     "name_fr": "Ténacité",
+     "name_en": "Endure",
+     "type": "normal",
+     "usage": 8.0
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 6.3
+    },
+    {
+     "id": "icefang",
+     "name_fr": "Crocs Givre",
+     "name_en": "Ice Fang",
+     "type": "ice",
+     "usage": 4.8
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 4.8
     }
    ]
   },
@@ -49043,6 +55077,34 @@
      "name_en": "Fissure",
      "type": "ground",
      "usage": 7.9
+    },
+    {
+     "id": "stealthrock",
+     "name_fr": "Piège de Roc",
+     "name_en": "Stealth Rock",
+     "type": "rock",
+     "usage": 5.7
+    },
+    {
+     "id": "gravity",
+     "name_fr": "Gravité",
+     "name_en": "Gravity",
+     "type": "psychic",
+     "usage": 3.4
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 3.4
+    },
+    {
+     "id": "heavyslam",
+     "name_fr": "Tacle Lourd",
+     "name_en": "Heavy Slam",
+     "type": "steel",
+     "usage": 3.4
     }
    ]
   },
@@ -49213,6 +55275,34 @@
      "name_en": "Bullet Seed",
      "type": "grass",
      "usage": 13.0
+    },
+    {
+     "id": "leafstorm",
+     "name_fr": "Tempête Verte",
+     "name_en": "Leaf Storm",
+     "type": "grass",
+     "usage": 9.0
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 8.7
+    },
+    {
+     "id": "grassyglide",
+     "name_fr": "Gliss’Herbe",
+     "name_en": "Grassy Glide",
+     "type": "grass",
+     "usage": 8.7
+    },
+    {
+     "id": "leechseed",
+     "name_fr": "Vampigraine",
+     "name_en": "Leech Seed",
+     "type": "grass",
+     "usage": 7.5
     }
    ]
   },
@@ -49363,6 +55453,13 @@
      "name_en": "Dark Pulse",
      "type": "dark",
      "usage": 14.1
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 12.9
     }
    ]
   },
@@ -49521,6 +55618,34 @@
      "name_en": "Giga Drain",
      "type": "grass",
      "usage": 16.6
+    },
+    {
+     "id": "scald",
+     "name_fr": "Ébullition",
+     "name_en": "Scald",
+     "type": "water",
+     "usage": 11.75
+    },
+    {
+     "id": "acidarmor",
+     "name_fr": "Acidarmure",
+     "name_en": "Acid Armor",
+     "type": "poison",
+     "usage": 10.4
+    },
+    {
+     "id": "hydropump",
+     "name_fr": "Hydrocanon",
+     "name_en": "Hydro Pump",
+     "type": "water",
+     "usage": 9.1
+    },
+    {
+     "id": "fireblast",
+     "name_fr": "Déflagration",
+     "name_en": "Fire Blast",
+     "type": "fire",
+     "usage": 9.1
     }
    ]
   },
@@ -49695,6 +55820,34 @@
      "name_en": "Moonlight",
      "type": "fairy",
      "usage": 14.75
+    },
+    {
+     "id": "dazzlinggleam",
+     "name_fr": "Éclat Magique",
+     "name_en": "Dazzling Gleam",
+     "type": "fairy",
+     "usage": 14.2
+    },
+    {
+     "id": "reflect",
+     "name_fr": "Protection",
+     "name_en": "Reflect",
+     "type": "psychic",
+     "usage": 12.8
+    },
+    {
+     "id": "psyshock",
+     "name_fr": "Choc Psy",
+     "name_en": "Psyshock",
+     "type": "psychic",
+     "usage": 7.4
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 3.7
     }
    ]
   },
@@ -49862,6 +56015,34 @@
      "name_en": "Lunge",
      "type": "bug",
      "usage": 11.2
+    },
+    {
+     "id": "guillotine",
+     "name_fr": "Guillotine",
+     "name_en": "Guillotine",
+     "type": "normal",
+     "usage": 9.7
+    },
+    {
+     "id": "quickattack",
+     "name_fr": "Vive-Attaque",
+     "name_en": "Quick Attack",
+     "type": "normal",
+     "usage": 9.6
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 8.3
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 6.5
     }
    ]
   },
@@ -49998,6 +56179,34 @@
      "name_en": "Lunge",
      "type": "bug",
      "usage": 11.2
+    },
+    {
+     "id": "guillotine",
+     "name_fr": "Guillotine",
+     "name_en": "Guillotine",
+     "type": "normal",
+     "usage": 9.7
+    },
+    {
+     "id": "quickattack",
+     "name_fr": "Vive-Attaque",
+     "name_en": "Quick Attack",
+     "type": "normal",
+     "usage": 9.6
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 8.3
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 6.5
     }
    ]
   },
@@ -50156,6 +56365,34 @@
      "name_en": "Quick Attack",
      "type": "normal",
      "usage": 16.9
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 12.9
+    },
+    {
+     "id": "gigaimpact",
+     "name_fr": "Giga Impact",
+     "name_en": "Giga Impact",
+     "type": "normal",
+     "usage": 7.449999999999999
+    },
+    {
+     "id": "thunderpunch",
+     "name_fr": "Poing Éclair",
+     "name_en": "Thunder Punch",
+     "type": "electric",
+     "usage": 7.0
+    },
+    {
+     "id": "foulplay",
+     "name_fr": "Tricherie",
+     "name_en": "Foul Play",
+     "type": "dark",
+     "usage": 2.3
     }
    ]
   },
@@ -50323,6 +56560,20 @@
      "name_en": "Whirlwind",
      "type": "normal",
      "usage": 5.45
+    },
+    {
+     "id": "airslash",
+     "name_fr": "Lame d’Air",
+     "name_en": "Air Slash",
+     "type": "flying",
+     "usage": 4.0
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 4.0
     }
    ]
   },
@@ -50464,6 +56715,20 @@
      "name_en": "Whirlwind",
      "type": "normal",
      "usage": 5.45
+    },
+    {
+     "id": "airslash",
+     "name_fr": "Lame d’Air",
+     "name_en": "Air Slash",
+     "type": "flying",
+     "usage": 4.0
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 4.0
     }
    ]
   },
@@ -50616,6 +56881,34 @@
      "name_en": "Ally Switch",
      "type": "psychic",
      "usage": 9.7
+    },
+    {
+     "id": "darkpulse",
+     "name_fr": "Vibrobscur",
+     "name_en": "Dark Pulse",
+     "type": "dark",
+     "usage": 7.199999999999999
+    },
+    {
+     "id": "willowisp",
+     "name_fr": "Feu Follet",
+     "name_en": "Will-O-Wisp",
+     "type": "fire",
+     "usage": 5.6
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 3.2
+    },
+    {
+     "id": "nastyplot",
+     "name_fr": "Machination",
+     "name_en": "Nasty Plot",
+     "type": "dark",
+     "usage": 3.2
     }
    ]
   },
@@ -50776,6 +57069,34 @@
      "name_en": "Waterfall",
      "type": "water",
      "usage": 9.45
+    },
+    {
+     "id": "flipturn",
+     "name_fr": "Eau Revoir",
+     "name_en": "Flip Turn",
+     "type": "water",
+     "usage": 8.2
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 5.6
+    },
+    {
+     "id": "substitute",
+     "name_fr": "Clonage",
+     "name_en": "Substitute",
+     "type": "normal",
+     "usage": 4.3
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 4.3
     }
    ]
   },
@@ -50901,6 +57222,34 @@
      "name_en": "Waterfall",
      "type": "water",
      "usage": 9.45
+    },
+    {
+     "id": "flipturn",
+     "name_fr": "Eau Revoir",
+     "name_en": "Flip Turn",
+     "type": "water",
+     "usage": 8.2
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 5.6
+    },
+    {
+     "id": "substitute",
+     "name_fr": "Clonage",
+     "name_en": "Substitute",
+     "type": "normal",
+     "usage": 4.3
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 4.3
     }
    ]
   },
@@ -51071,6 +57420,27 @@
      "name_en": "Seed Bomb",
      "type": "grass",
      "usage": 8.3
+    },
+    {
+     "id": "destinybond",
+     "name_fr": "Lien du Destin",
+     "name_en": "Destiny Bond",
+     "type": "ghost",
+     "usage": 7.3
+    },
+    {
+     "id": "worryseed",
+     "name_fr": "Soucigraine",
+     "name_en": "Worry Seed",
+     "type": "grass",
+     "usage": 7.1
+    },
+    {
+     "id": "brutalswing",
+     "name_fr": "Centrifugifle",
+     "name_en": "Brutal Swing",
+     "type": "dark",
+     "usage": 2.8
     }
    ]
   },
@@ -51226,6 +57596,20 @@
      "name_en": "Throat Chop",
      "type": "dark",
      "usage": 9.3
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 9.0
+    },
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 3.2
     }
    ]
   },
@@ -51347,6 +57731,20 @@
      "name_en": "Throat Chop",
      "type": "dark",
      "usage": 9.3
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 9.0
+    },
+    {
+     "id": "bodypress",
+     "name_fr": "Big Splash",
+     "name_en": "Body Press",
+     "type": "fighting",
+     "usage": 3.2
     }
    ]
   },
@@ -51505,6 +57903,20 @@
      "name_en": "Brave Bird",
      "type": "flying",
      "usage": 10.399999999999999
+    },
+    {
+     "id": "steelwing",
+     "name_fr": "Ailes d’Acier",
+     "name_en": "Steel Wing",
+     "type": "steel",
+     "usage": 9.1
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 8.5
     }
    ]
   },
@@ -51655,6 +58067,34 @@
      "name_en": "Sludge Bomb",
      "type": "poison",
      "usage": 12.8
+    },
+    {
+     "id": "acidspray",
+     "name_fr": "Bombe Acide",
+     "name_en": "Acid Spray",
+     "type": "poison",
+     "usage": 11.8
+    },
+    {
+     "id": "finalgambit",
+     "name_fr": "Tout ou Rien",
+     "name_en": "Final Gambit",
+     "type": "fighting",
+     "usage": 11.5
+    },
+    {
+     "id": "flamethrower",
+     "name_fr": "Lance-Flammes",
+     "name_en": "Flamethrower",
+     "type": "fire",
+     "usage": 10.3
+    },
+    {
+     "id": "breakingswipe",
+     "name_fr": "Abattage",
+     "name_en": "Breaking Swipe",
+     "type": "dragon",
+     "usage": 5.9
     }
    ]
   },
@@ -51813,6 +58253,34 @@
      "name_en": "Glare",
      "type": "normal",
      "usage": 18.75
+    },
+    {
+     "id": "endeavor",
+     "name_fr": "Effort",
+     "name_en": "Endeavor",
+     "type": "normal",
+     "usage": 15.8
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 14.1
+    },
+    {
+     "id": "drillrun",
+     "name_fr": "Tunnelier",
+     "name_en": "Drill Run",
+     "type": "ground",
+     "usage": 8.5
+    },
+    {
+     "id": "brutalswing",
+     "name_fr": "Centrifugifle",
+     "name_en": "Brutal Swing",
+     "type": "dark",
+     "usage": 3.8
     }
    ]
   },
@@ -51967,6 +58435,34 @@
      "name_en": "High Horsepower",
      "type": "ground",
      "usage": 16.05
+    },
+    {
+     "id": "firefang",
+     "name_fr": "Crocs Feu",
+     "name_en": "Fire Fang",
+     "type": "fire",
+     "usage": 14.0
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 10.05
+    },
+    {
+     "id": "outrage",
+     "name_fr": "Colère",
+     "name_en": "Outrage",
+     "type": "dragon",
+     "usage": 6.7
+    },
+    {
+     "id": "closecombat",
+     "name_fr": "Close Combat",
+     "name_en": "Close Combat",
+     "type": "fighting",
+     "usage": 6.7
     }
    ]
   },
@@ -52137,6 +58633,27 @@
      "name_en": "Steel Wing",
      "type": "steel",
      "usage": 10.0
+    },
+    {
+     "id": "bravebird",
+     "name_fr": "Rapace",
+     "name_en": "Brave Bird",
+     "type": "flying",
+     "usage": 8.3
+    },
+    {
+     "id": "imprison",
+     "name_fr": "Possessif",
+     "name_en": "Imprison",
+     "type": "psychic",
+     "usage": 6.3
+    },
+    {
+     "id": "gigadrain",
+     "name_fr": "Giga-Sangsue",
+     "name_en": "Giga Drain",
+     "type": "grass",
+     "usage": 6.3
     }
    ]
   },
@@ -52318,6 +58835,34 @@
      "name_en": "Stomping Tantrum",
      "type": "ground",
      "usage": 14.75
+    },
+    {
+     "id": "suckerpunch",
+     "name_fr": "Coup Bas",
+     "name_en": "Sucker Punch",
+     "type": "dark",
+     "usage": 12.2
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 11.9
+    },
+    {
+     "id": "earthquake",
+     "name_fr": "Séisme",
+     "name_en": "Earthquake",
+     "type": "ground",
+     "usage": 9.899999999999999
+    },
+    {
+     "id": "poisonjab",
+     "name_fr": "Direct Toxik",
+     "name_en": "Poison Jab",
+     "type": "poison",
+     "usage": 8.55
     }
    ]
   },
@@ -52472,6 +59017,34 @@
      "name_en": "Hex",
      "type": "ghost",
      "usage": 10.0
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 9.3
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 6.8
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 6.0
+    },
+    {
+     "id": "psychup",
+     "name_fr": "Boost",
+     "name_en": "Psych Up",
+     "type": "normal",
+     "usage": 6.0
     }
    ]
   },
@@ -52650,6 +59223,34 @@
      "name_en": "Focus Energy",
      "type": "normal",
      "usage": 12.0
+    },
+    {
+     "id": "stickyweb",
+     "name_fr": "Toile Gluante",
+     "name_en": "Sticky Web",
+     "type": "bug",
+     "usage": 11.7
+    },
+    {
+     "id": "stringshot",
+     "name_fr": "Sécrétion",
+     "name_en": "String Shot",
+     "type": "bug",
+     "usage": 9.7
+    },
+    {
+     "id": "acidspray",
+     "name_fr": "Bombe Acide",
+     "name_en": "Acid Spray",
+     "type": "poison",
+     "usage": 8.0
+    },
+    {
+     "id": "infestation",
+     "name_fr": "Harcèlement",
+     "name_en": "Infestation",
+     "type": "bug",
+     "usage": 8.0
     }
    ]
   },
@@ -52842,6 +59443,34 @@
      "name_en": "Volt Switch",
      "type": "electric",
      "usage": 15.4
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 15.4
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 15.0
+    },
+    {
+     "id": "drainingkiss",
+     "name_fr": "Vampibaiser",
+     "name_en": "Draining Kiss",
+     "type": "fairy",
+     "usage": 13.7
+    },
+    {
+     "id": "eerieimpulse",
+     "name_fr": "Ondes Étranges",
+     "name_en": "Eerie Impulse",
+     "type": "electric",
+     "usage": 7.7
     }
    ]
   },
@@ -53002,6 +59631,34 @@
      "name_en": "Aqua Cutter",
      "type": "water",
      "usage": 9.1
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 7.0
+    },
+    {
+     "id": "stoneedge",
+     "name_fr": "Lame de Roc",
+     "name_en": "Stone Edge",
+     "type": "rock",
+     "usage": 4.65
+    },
+    {
+     "id": "shadowclaw",
+     "name_fr": "Griffe Ombre",
+     "name_en": "Shadow Claw",
+     "type": "ghost",
+     "usage": 3.7
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 3.7
     }
    ]
   },
@@ -53135,6 +59792,34 @@
      "name_en": "Aqua Cutter",
      "type": "water",
      "usage": 9.1
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 7.0
+    },
+    {
+     "id": "stoneedge",
+     "name_fr": "Lame de Roc",
+     "name_en": "Stone Edge",
+     "type": "rock",
+     "usage": 4.65
+    },
+    {
+     "id": "shadowclaw",
+     "name_fr": "Griffe Ombre",
+     "name_en": "Shadow Claw",
+     "type": "ghost",
+     "usage": 3.7
+    },
+    {
+     "id": "swordsdance",
+     "name_fr": "Danse Lames",
+     "name_en": "Swords Dance",
+     "type": "normal",
+     "usage": 3.7
     }
    ]
   },
@@ -53301,6 +59986,34 @@
      "name_en": "Iron Defense",
      "type": "steel",
      "usage": 13.7
+    },
+    {
+     "id": "heavyslam",
+     "name_fr": "Tacle Lourd",
+     "name_en": "Heavy Slam",
+     "type": "steel",
+     "usage": 11.899999999999999
+    },
+    {
+     "id": "iciclecrash",
+     "name_fr": "Chute Glace",
+     "name_en": "Icicle Crash",
+     "type": "ice",
+     "usage": 10.149999999999999
+    },
+    {
+     "id": "avalanche",
+     "name_fr": "Avalanche",
+     "name_en": "Avalanche",
+     "type": "ice",
+     "usage": 9.55
+    },
+    {
+     "id": "gyroball",
+     "name_fr": "Gyroballe",
+     "name_en": "Gyro Ball",
+     "type": "steel",
+     "usage": 5.6
     }
    ]
   },
@@ -53471,6 +60184,13 @@
      "name_en": "Grassy Glide",
      "type": "grass",
      "usage": 6.25
+    },
+    {
+     "id": "acidspray",
+     "name_fr": "Bombe Acide",
+     "name_en": "Acid Spray",
+     "type": "poison",
+     "usage": 5.55
     }
    ]
   },
@@ -53649,6 +60369,20 @@
      "name_en": "Double-Edge",
      "type": "normal",
      "usage": 7.85
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 6.1
+    },
+    {
+     "id": "endeavor",
+     "name_fr": "Effort",
+     "name_en": "Endeavor",
+     "type": "normal",
+     "usage": 3.0
     }
    ]
   },
@@ -53829,6 +60563,20 @@
      "name_en": "Double-Edge",
      "type": "normal",
      "usage": 7.85
+    },
+    {
+     "id": "uturn",
+     "name_fr": "Demi-Tour",
+     "name_en": "U-turn",
+     "type": "bug",
+     "usage": 6.1
+    },
+    {
+     "id": "endeavor",
+     "name_fr": "Effort",
+     "name_en": "Endeavor",
+     "type": "normal",
+     "usage": 3.0
     }
    ]
   },
@@ -53989,6 +60737,34 @@
      "name_en": "Brick Break",
      "type": "fighting",
      "usage": 21.3
+    },
+    {
+     "id": "surf",
+     "name_fr": "Surf",
+     "name_en": "Surf",
+     "type": "water",
+     "usage": 20.0
+    },
+    {
+     "id": "bulkup",
+     "name_fr": "Gonflette",
+     "name_en": "Bulk Up",
+     "type": "fighting",
+     "usage": 20.0
+    },
+    {
+     "id": "leafblade",
+     "name_fr": "Lame Feuille",
+     "name_en": "Leaf Blade",
+     "type": "grass",
+     "usage": 15.9
+    },
+    {
+     "id": "megahorn",
+     "name_fr": "Mégacorne",
+     "name_en": "Megahorn",
+     "type": "bug",
+     "usage": 15.8
     }
    ]
   },
@@ -54151,6 +60927,34 @@
      "name_en": "Fissure",
      "type": "ground",
      "usage": 14.05
+    },
+    {
+     "id": "guardsplit",
+     "name_fr": "Partage Garde",
+     "name_en": "Guard Split",
+     "type": "psychic",
+     "usage": 11.25
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 11.1
+    },
+    {
+     "id": "steelroller",
+     "name_fr": "Métalliroue",
+     "name_en": "Steel Roller",
+     "type": "steel",
+     "usage": 9.35
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 5.6
     }
    ]
   },
@@ -54313,6 +61117,34 @@
      "name_en": "Phantom Force",
      "type": "ghost",
      "usage": 10.0
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 9.7
+    },
+    {
+     "id": "leechseed",
+     "name_fr": "Vampigraine",
+     "name_en": "Leech Seed",
+     "type": "grass",
+     "usage": 9.3
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 7.4
+    },
+    {
+     "id": "allyswitch",
+     "name_fr": "Interversion",
+     "name_en": "Ally Switch",
+     "type": "psychic",
+     "usage": 3.7
     }
    ]
   },
@@ -54463,6 +61295,34 @@
      "name_en": "U-turn",
      "type": "bug",
      "usage": 15.149999999999999
+    },
+    {
+     "id": "ironhead",
+     "name_fr": "Tête de Fer",
+     "name_en": "Iron Head",
+     "type": "steel",
+     "usage": 13.15
+    },
+    {
+     "id": "acrobatics",
+     "name_fr": "Acrobatie",
+     "name_en": "Acrobatics",
+     "type": "flying",
+     "usage": 11.299999999999999
+    },
+    {
+     "id": "quickguard",
+     "name_fr": "Prévention",
+     "name_en": "Quick Guard",
+     "type": "fighting",
+     "usage": 4.2
+    },
+    {
+     "id": "brickbreak",
+     "name_fr": "Casse-Brique",
+     "name_en": "Brick Break",
+     "type": "fighting",
+     "usage": 4.2
     }
    ]
   },
@@ -54644,6 +61504,34 @@
      "name_en": "Screech",
      "type": "normal",
      "usage": 19.6
+    },
+    {
+     "id": "torment",
+     "name_fr": "Tourmente",
+     "name_en": "Torment",
+     "type": "dark",
+     "usage": 10.0
+    },
+    {
+     "id": "beatup",
+     "name_fr": "Baston",
+     "name_en": "Beat Up",
+     "type": "dark",
+     "usage": 10.0
+    },
+    {
+     "id": "howl",
+     "name_fr": "Grondement",
+     "name_en": "Howl",
+     "type": "normal",
+     "usage": 10.0
+    },
+    {
+     "id": "nastyplot",
+     "name_fr": "Machination",
+     "name_en": "Nasty Plot",
+     "type": "dark",
+     "usage": 10.0
     }
    ]
   },
@@ -54814,6 +61702,27 @@
      "name_en": "Fissure",
      "type": "ground",
      "usage": 12.65
+    },
+    {
+     "id": "muddywater",
+     "name_fr": "Ocroupi",
+     "name_en": "Muddy Water",
+     "type": "water",
+     "usage": 11.05
+    },
+    {
+     "id": "foulplay",
+     "name_fr": "Tricherie",
+     "name_en": "Foul Play",
+     "type": "dark",
+     "usage": 8.3
+    },
+    {
+     "id": "endure",
+     "name_fr": "Ténacité",
+     "name_en": "Endure",
+     "type": "normal",
+     "usage": 8.3
     }
    ]
   },
@@ -54984,6 +61893,13 @@
      "name_en": "Trick-or-Treat",
      "type": "ghost",
      "usage": 14.3
+    },
+    {
+     "id": "destinybond",
+     "name_fr": "Lien du Destin",
+     "name_en": "Destiny Bond",
+     "type": "ghost",
+     "usage": 13.5
     }
    ]
   },
@@ -55142,6 +62058,34 @@
      "name_en": "Sludge Wave",
      "type": "poison",
      "usage": 24.4
+    },
+    {
+     "id": "clearsmog",
+     "name_fr": "Bain de Smog",
+     "name_en": "Clear Smog",
+     "type": "poison",
+     "usage": 22.3
+    },
+    {
+     "id": "gunkshot",
+     "name_fr": "Détricanon",
+     "name_en": "Gunk Shot",
+     "type": "poison",
+     "usage": 19.8
+    },
+    {
+     "id": "stuffcheeks",
+     "name_fr": "Garde-à-Joues",
+     "name_en": "Stuff Cheeks",
+     "type": "normal",
+     "usage": 15.8
+    },
+    {
+     "id": "knockoff",
+     "name_fr": "Sabotage",
+     "name_en": "Knock Off",
+     "type": "dark",
+     "usage": 15.3
     }
    ]
   },
@@ -55296,6 +62240,27 @@
      "name_en": "Stealth Rock",
      "type": "rock",
      "usage": 18.3
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 15.6
+    },
+    {
+     "id": "steelroller",
+     "name_fr": "Métalliroue",
+     "name_en": "Steel Roller",
+     "type": "steel",
+     "usage": 11.7
+    },
+    {
+     "id": "icespinner",
+     "name_fr": "Cryo-Pirouette",
+     "name_en": "Ice Spinner",
+     "type": "ice",
+     "usage": 10.9
     }
    ]
   },
@@ -55458,6 +62423,34 @@
      "name_en": "Leech Seed",
      "type": "grass",
      "usage": 15.3
+    },
+    {
+     "id": "irondefense",
+     "name_fr": "Mur de Fer",
+     "name_en": "Iron Defense",
+     "type": "steel",
+     "usage": 13.85
+    },
+    {
+     "id": "grassknot",
+     "name_fr": "Nœud Herbe",
+     "name_en": "Grass Knot",
+     "type": "grass",
+     "usage": 9.8
+    },
+    {
+     "id": "amnesia",
+     "name_fr": "Amnésie",
+     "name_en": "Amnesia",
+     "type": "psychic",
+     "usage": 9.7
+    },
+    {
+     "id": "endure",
+     "name_fr": "Ténacité",
+     "name_en": "Endure",
+     "type": "normal",
+     "usage": 5.0
     }
    ]
   },
@@ -55616,6 +62609,20 @@
      "name_en": "Detect",
      "type": "fighting",
      "usage": 19.3
+    },
+    {
+     "id": "hypnosis",
+     "name_fr": "Hypnose",
+     "name_en": "Hypnosis",
+     "type": "psychic",
+     "usage": 16.2
+    },
+    {
+     "id": "icepunch",
+     "name_fr": "Poing Glace",
+     "name_en": "Ice Punch",
+     "type": "ice",
+     "usage": 16.0
     }
    ]
   },
@@ -55786,6 +62793,20 @@
      "name_en": "Close Combat",
      "type": "fighting",
      "usage": 20.55
+    },
+    {
+     "id": "firstimpression",
+     "name_fr": "Escarmouche",
+     "name_en": "First Impression",
+     "type": "bug",
+     "usage": 19.4
+    },
+    {
+     "id": "finalgambit",
+     "name_fr": "Tout ou Rien",
+     "name_en": "Final Gambit",
+     "type": "fighting",
+     "usage": 12.5
     }
    ]
   },
@@ -55968,6 +62989,34 @@
      "name_en": "Facade",
      "type": "normal",
      "usage": 8.7
+    },
+    {
+     "id": "covet",
+     "name_fr": "Implore",
+     "name_en": "Covet",
+     "type": "normal",
+     "usage": 8.4
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 7.550000000000001
+    },
+    {
+     "id": "waterpulse",
+     "name_fr": "Vibraqua",
+     "name_en": "Water Pulse",
+     "type": "water",
+     "usage": 4.3
+    },
+    {
+     "id": "chillingwater",
+     "name_fr": "Douche Froide",
+     "name_en": "Chilling Water",
+     "type": "water",
+     "usage": 4.3
     }
    ]
   },
@@ -56137,6 +63186,27 @@
      "name_en": "Dark Pulse",
      "type": "dark",
      "usage": 13.0
+    },
+    {
+     "id": "thunder",
+     "name_fr": "Fatal-Foudre",
+     "name_en": "Thunder",
+     "type": "electric",
+     "usage": 12.5
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 12.5
+    },
+    {
+     "id": "foulplay",
+     "name_fr": "Tricherie",
+     "name_en": "Foul Play",
+     "type": "dark",
+     "usage": 11.15
     }
    ]
   },
@@ -56295,6 +63365,20 @@
      "name_en": "Protect",
      "type": "normal",
      "usage": 16.4
+    },
+    {
+     "id": "psychicfangs",
+     "name_fr": "Psycho-Croc",
+     "name_en": "Psychic Fangs",
+     "type": "psychic",
+     "usage": 10.1
+    },
+    {
+     "id": "stompingtantrum",
+     "name_fr": "Trépignement",
+     "name_en": "Stomping Tantrum",
+     "type": "ground",
+     "usage": 8.9
     }
    ]
   },
@@ -56465,6 +63549,34 @@
      "name_en": "Swords Dance",
      "type": "normal",
      "usage": 25.0
+    },
+    {
+     "id": "substitute",
+     "name_fr": "Clonage",
+     "name_en": "Substitute",
+     "type": "normal",
+     "usage": 25.0
+    },
+    {
+     "id": "aquajet",
+     "name_fr": "Aqua-Jet",
+     "name_en": "Aqua Jet",
+     "type": "water",
+     "usage": 24.65
+    },
+    {
+     "id": "gunkshot",
+     "name_fr": "Détricanon",
+     "name_en": "Gunk Shot",
+     "type": "poison",
+     "usage": 21.1
+    },
+    {
+     "id": "destinybond",
+     "name_fr": "Lien du Destin",
+     "name_en": "Destiny Bond",
+     "type": "ghost",
+     "usage": 20.55
     }
    ]
   },
@@ -56615,6 +63727,13 @@
      "name_en": "U-turn",
      "type": "bug",
      "usage": 13.0
+    },
+    {
+     "id": "zenheadbutt",
+     "name_fr": "Psykoud’Boul",
+     "name_en": "Zen Headbutt",
+     "type": "psychic",
+     "usage": 12.9
     }
    ]
   },
@@ -56773,6 +63892,27 @@
      "name_en": "Body Slam",
      "type": "normal",
      "usage": 21.5
+    },
+    {
+     "id": "wildcharge",
+     "name_fr": "Éclair Fou",
+     "name_en": "Wild Charge",
+     "type": "electric",
+     "usage": 19.3
+    },
+    {
+     "id": "stoneedge",
+     "name_fr": "Lame de Roc",
+     "name_en": "Stone Edge",
+     "type": "rock",
+     "usage": 16.7
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 15.1
     }
    ]
   },
@@ -56953,6 +64093,20 @@
      "name_en": "Waterfall",
      "type": "water",
      "usage": 5.6
+    },
+    {
+     "id": "throatchop",
+     "name_fr": "Exécu-Son",
+     "name_en": "Throat Chop",
+     "type": "dark",
+     "usage": 5.6
+    },
+    {
+     "id": "liquidation",
+     "name_fr": "Aqua-Brèche",
+     "name_en": "Liquidation",
+     "type": "water",
+     "usage": 5.6
     }
    ]
   },
@@ -57114,6 +64268,27 @@
      "name_en": "Stored Power",
      "type": "psychic",
      "usage": 14.3
+    },
+    {
+     "id": "lightscreen",
+     "name_fr": "Mur Lumière",
+     "name_en": "Light Screen",
+     "type": "psychic",
+     "usage": 14.3
+    },
+    {
+     "id": "hex",
+     "name_fr": "Châtiment",
+     "name_en": "Hex",
+     "type": "ghost",
+     "usage": 14.3
+    },
+    {
+     "id": "substitute",
+     "name_fr": "Clonage",
+     "name_en": "Substitute",
+     "type": "normal",
+     "usage": 12.1
     }
    ]
   },
@@ -57272,6 +64447,34 @@
      "name_en": "Poison Jab",
      "type": "poison",
      "usage": 31.849999999999998
+    },
+    {
+     "id": "rockblast",
+     "name_fr": "Boule Roc",
+     "name_en": "Rock Blast",
+     "type": "rock",
+     "usage": 31.299999999999997
+    },
+    {
+     "id": "explosion",
+     "name_fr": "Explosion",
+     "name_en": "Explosion",
+     "type": "normal",
+     "usage": 20.1
+    },
+    {
+     "id": "psychic",
+     "name_fr": "Psyko",
+     "name_en": "Psychic",
+     "type": "psychic",
+     "usage": 18.3
+    },
+    {
+     "id": "attract",
+     "name_fr": "Attraction",
+     "name_en": "Attract",
+     "type": "normal",
+     "usage": 16.7
     }
    ]
   },
@@ -57430,6 +64633,27 @@
      "name_en": "Destiny Bond",
      "type": "ghost",
      "usage": 18.1
+    },
+    {
+     "id": "firefang",
+     "name_fr": "Crocs Feu",
+     "name_en": "Fire Fang",
+     "type": "fire",
+     "usage": 17.1
+    },
+    {
+     "id": "wildcharge",
+     "name_fr": "Éclair Fou",
+     "name_en": "Wild Charge",
+     "type": "electric",
+     "usage": 16.7
+    },
+    {
+     "id": "snarl",
+     "name_fr": "Aboiement",
+     "name_en": "Snarl",
+     "type": "dark",
+     "usage": 12.1
     }
    ]
   },
@@ -57595,6 +64819,13 @@
      "name_en": "Scorching Sands",
      "type": "ground",
      "usage": 22.4
+    },
+    {
+     "id": "rockslide",
+     "name_fr": "Éboulement",
+     "name_en": "Rock Slide",
+     "type": "rock",
+     "usage": 11.3
     }
    ]
   },
@@ -57745,6 +64976,27 @@
      "name_en": "Round",
      "type": "normal",
      "usage": 15.2
+    },
+    {
+     "id": "icebeam",
+     "name_fr": "Laser Glace",
+     "name_en": "Ice Beam",
+     "type": "ice",
+     "usage": 13.3
+    },
+    {
+     "id": "shadowball",
+     "name_fr": "Ball’Ombre",
+     "name_en": "Shadow Ball",
+     "type": "ghost",
+     "usage": 10.1
+    },
+    {
+     "id": "hurricane",
+     "name_fr": "Vent Violent",
+     "name_en": "Hurricane",
+     "type": "flying",
+     "usage": 6.7
     }
    ]
   },
@@ -57895,6 +65147,27 @@
      "name_en": "Aqua Jet",
      "type": "water",
      "usage": 28.7
+    },
+    {
+     "id": "protect",
+     "name_fr": "Abri",
+     "name_en": "Protect",
+     "type": "normal",
+     "usage": 26.9
+    },
+    {
+     "id": "sacredsword",
+     "name_fr": "Lame Sainte",
+     "name_en": "Sacred Sword",
+     "type": "fighting",
+     "usage": 13.3
+    },
+    {
+     "id": "flipturn",
+     "name_fr": "Eau Revoir",
+     "name_en": "Flip Turn",
+     "type": "water",
+     "usage": 13.3
     }
    ]
   },
@@ -58214,6 +65487,34 @@
      "name_en": "Terrain Pulse",
      "type": "normal",
      "usage": 19.0
+    },
+    {
+     "id": "painsplit",
+     "name_fr": "Balance",
+     "name_en": "Pain Split",
+     "type": "normal",
+     "usage": 16.6
+    },
+    {
+     "id": "counter",
+     "name_fr": "Riposte",
+     "name_en": "Counter",
+     "type": "fighting",
+     "usage": 13.6
+    },
+    {
+     "id": "stoneedge",
+     "name_fr": "Lame de Roc",
+     "name_en": "Stone Edge",
+     "type": "rock",
+     "usage": 11.8
+    },
+    {
+     "id": "earthpower",
+     "name_fr": "Telluriforce",
+     "name_en": "Earth Power",
+     "type": "ground",
+     "usage": 7.6
     }
    ]
   },
@@ -58386,6 +65687,27 @@
      "name_en": "Superpower",
      "type": "fighting",
      "usage": 16.7
+    },
+    {
+     "id": "leafstorm",
+     "name_fr": "Tempête Verte",
+     "name_en": "Leaf Storm",
+     "type": "grass",
+     "usage": 16.5
+    },
+    {
+     "id": "lowkick",
+     "name_fr": "Balayage",
+     "name_en": "Low Kick",
+     "type": "fighting",
+     "usage": 16.5
+    },
+    {
+     "id": "hyperbeam",
+     "name_fr": "Ultralaser",
+     "name_en": "Hyper Beam",
+     "type": "normal",
+     "usage": 14.8
     }
    ]
   },
