@@ -100,7 +100,7 @@ body { margin: 0; font-family: 'Inter', system-ui, sans-serif; color: #1d1530; b
 @media print { body { background: none; } .page { margin: 0; } }
 .card { width: 63mm; height: 88mm; padding: 1.6mm; border-radius: 3.2mm; overflow: hidden;
         background: linear-gradient(160deg, var(--t1), var(--t2));
-        -webkit-print-color-adjust: exact; print-color-adjust: exact; outline: 0.1mm dashed #bbb; }
+        -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .inner { height: 100%; background: #f7f5fa; border-radius: 2.2mm; padding: 1.6mm 1.8mm;
          display: flex; flex-direction: column; gap: 0.9mm; overflow: hidden; }
 header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1mm; }

@@ -5,6 +5,8 @@ Printable VGC cards for Regulation MD.
 Quick-reference cards to help newcomers to VGC (Pokémon Champions doubles).
 Each card is the size of a Pokémon trading card (63 × 88 mm), laid out 9 per A4 page.
 Card text is in French.
+Cards are sorted by usage (species rank on the Champions ranked ladder, then the share of each form),
+so printing can stop after the first pages.
 
 ## Card contents
 
@@ -14,7 +16,8 @@ Card text is in French.
 - Abilities, sorted by usage
 - Held items with at least 1 % usage (not on Mega cards, which always hold their stone)
 - Moves, in three groups:
-  - **Soutien** and **Contrôle de vitesse**: always shown when the Pokémon learns them
+  - **Soutien** and **Contrôle de vitesse**: shown when the Pokémon learns them and Pikalytics lists them
+    for it (its lists stop around 1 %; all learned ones when there is no usage data)
     (lists in [`data/move_categories.json`](data/move_categories.json))
   - **Attaques populaires**: the most used moves on the Champions ranked ladder (Protect and similar moves show up here)
 

@@ -99,6 +99,8 @@ def pikalytics(page_name: str) -> dict:
         return {}
     page = path.read_text(encoding="utf-8")
 
+    listed = set()  # every move in the list, ladder or tournament column
+
     def section(title: str) -> dict:
         m = re.search(rf"<h2[^>]*>{title} for .*?(?=<h2)", page, re.S)
         if not m:
@@ -113,6 +115,8 @@ def pikalytics(page_name: str) -> dict:
             shares = re.findall(r'class="pokedex-source-share( pokedex-source-share-ingame)?"[^>]*>([\d.]+)%', entry)
             if not name or not shares:
                 continue
+            if title == "Best Moves":
+                listed.add(sd.to_id(htmllib.unescape(name.group(1))))
             tournament = [float(v) for ingame, v in shares if not ingame]
             ingame = [float(v) for ingame, v in shares if ingame]
             if ladder and not ingame:
@@ -123,7 +127,17 @@ def pikalytics(page_name: str) -> dict:
     moves = section("Best Moves")
     if not moves:
         return {}
-    return {"moves": moves, "abilities": section("Best Abilities"), "items": section("Best Items")}
+    return {"moves": moves, "listed_moves": listed, "abilities": section("Best Abilities"),
+            "items": section("Best Items")}
+
+
+def ladder_rank(page_name: str) -> int | None:
+    """Rank of the species on the Champions ranked ladder ("#12 in-game" on its Pikalytics page)."""
+    path = CACHE / "pikalytics" / "pokemon" / f"{page_name}.html"
+    if not path.exists():
+        return None
+    m = re.search(r"#(\d+)\s*(?:<[^>]+>\s*)*in-game", path.read_text(encoding="utf-8"))
+    return int(m.group(1)) if m else None
 
 
 def mega_builds(base: str) -> dict:
@@ -186,12 +200,17 @@ def build_card(key: str) -> dict:
         # Base usage mixes this Mega with the other ones: take the tournament sets holding this Mega's stone.
         sets = mega_builds(s["baseSpecies"]).get(sd.to_id(s["requiredItem"]), {})
         move_usage = sets.get("moves", {})
+        usage = {**usage, "listed_moves": set(move_usage)}
     learnset = sd.learnset_of(key)
 
     shown = set()
     groups = {}
+    # Pinned moves: only those Pikalytics lists for this Pokémon (its lists stop around 1 %);
+    # all learned ones when there is no usage data at all.
+    listed = usage.get("listed_moves")
     for group in ("support", "speed"):
-        groups[group] = [move_entry(m, move_usage.get(m)) for m in CATEGORIES[group]["moves"] if m in learnset]
+        groups[group] = [move_entry(m, move_usage.get(m)) for m in CATEGORIES[group]["moves"]
+                         if m in learnset and (not listed or m in listed)]
         shown |= {m["id"] for m in groups[group]}
     pop = CATEGORIES["popular"]
     popular = sorted(((m, u) for m, u in move_usage.items()
@@ -222,8 +241,21 @@ def build_card(key: str) -> dict:
         pstats = dex[parent]["baseStats"]
         deltas = {k: stats[k] - pstats[k] for k in STATS if stats[k] != pstats[k]}
 
+    # Print order: species ladder rank, then within a species the share of its form
+    # (Mega: share of its stone in held items; base form: what is left).
+    base_page = dex[parent]["name"] if parent else s["name"]
+    rank = ladder_rank(s["name"]) or ladder_rank(base_page) or ladder_rank(
+        OVERRIDES["usage_page"].get(parent or key, "")) or ladder_rank(s.get("baseSpecies", ""))
+    base_items = (pikalytics(base_page) or {}).get("items", {})
+    if parent:
+        form_share = base_items.get(sd.to_id(s["requiredItem"]), 0.0)
+    else:
+        form_share = 100.0 - sum(v for i, v in base_items.items() if i in MEGA_STONES)
+
     return {
         "id": key,
+        "ladder_rank": rank,
+        "form_share": round(form_share, 1),
         "num": s["num"],
         "name_fr": name_fr(key, s),
         "name_en": s["name"],
@@ -260,7 +292,8 @@ def main() -> None:
         cards.append(build_card(key))
     for card in cards:
         card["merged_forms"] = merged.get(card["id"], [])
-    cards.sort(key=lambda c: (c["num"], c["mega"], c["id"]))
+    # Most used first, so printing can stop anywhere: species ladder rank, then form share.
+    cards.sort(key=lambda c: (c["ladder_rank"] or 10_000, -c["form_share"], c["num"], c["id"]))
 
     out = DATA / "cards.json"
     out.write_text(json.dumps(cards, ensure_ascii=False, indent=1), encoding="utf-8")
