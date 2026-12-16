@@ -184,7 +184,7 @@
     "id": "poisontouch",
     "name_fr": "Toxitouche",
     "name_en": "Poison Touch",
-    "desc_fr": "Ses contacts peuvent empoisonner.",
+    "desc_fr": "Ses contacts : 30 % d'empoisonner.",
     "hidden": true,
     "usage": 7.8
    },
@@ -192,7 +192,7 @@
     "id": "pressure",
     "name_fr": "Pression",
     "name_en": "Pressure",
-    "desc_fr": "L'adversaire perd 2 PP par attaque.",
+    "desc_fr": "L'adversaire perd 1 PP de plus par attaque.",
     "hidden": false,
     "usage": 0.1
    }
@@ -369,7 +369,7 @@
     "id": "flamebody",
     "name_fr": "Corps Ardent",
     "name_en": "Flame Body",
-    "desc_fr": "Contact : peut brûler l'attaquant.",
+    "desc_fr": "Contact : 30 % de brûler l'attaquant.",
     "hidden": true,
     "usage": 1.3
    }
@@ -629,7 +629,7 @@
     "id": "prankster",
     "name_fr": "Farceur",
     "name_en": "Prankster",
-    "desc_fr": "Capacités de statut prioritaires.",
+    "desc_fr": "Capacités de statut : priorité +1.",
     "hidden": false,
     "usage": 99.0
    },
@@ -1245,7 +1245,7 @@
     "id": "sandveil",
     "name_fr": "Voile Sable",
     "name_en": "Sand Veil",
-    "desc_fr": "Esquive accrue dans la tempête de sable.",
+    "desc_fr": "Tempête de sable : précision adverse ×0,8.",
     "hidden": false,
     "usage": 2.2
    }
@@ -1834,7 +1834,7 @@
     "id": "static",
     "name_fr": "Statik",
     "name_en": "Static",
-    "desc_fr": "Contact : peut paralyser l'attaquant.",
+    "desc_fr": "Contact : 30 % de paralyser l'attaquant.",
     "hidden": false,
     "usage": 2.1
    }
@@ -2402,7 +2402,7 @@
     "id": "cursedbody",
     "name_fr": "Corps Maudit",
     "name_en": "Cursed Body",
-    "desc_fr": "Peut bloquer l'attaque qui l'a touché.",
+    "desc_fr": "Touché : 30 % de bloquer l'attaque 4 tours.",
     "hidden": true,
     "usage": 82.1
    },
@@ -2410,7 +2410,7 @@
     "id": "snowcloak",
     "name_fr": "Rideau Neige",
     "name_en": "Snow Cloak",
-    "desc_fr": "Esquive accrue sous la neige.",
+    "desc_fr": "Neige : précision adverse ×0,8.",
     "hidden": false,
     "usage": 17.9
    }
@@ -3252,7 +3252,7 @@
     "id": "pressure",
     "name_fr": "Pression",
     "name_en": "Pressure",
-    "desc_fr": "L'adversaire perd 2 PP par attaque.",
+    "desc_fr": "L'adversaire perd 1 PP de plus par attaque.",
     "hidden": true,
     "usage": 0.1
    }
@@ -4026,7 +4026,7 @@
     "id": "snowcloak",
     "name_fr": "Rideau Neige",
     "name_en": "Snow Cloak",
-    "desc_fr": "Esquive accrue sous la neige.",
+    "desc_fr": "Neige : précision adverse ×0,8.",
     "hidden": false,
     "usage": 0.4
    }
@@ -4195,7 +4195,7 @@
     "id": "stamina",
     "name_fr": "Endurance",
     "name_en": "Stamina",
-    "desc_fr": "Touché : Défense +1.",
+    "desc_fr": "Touché par une attaque : Défense +1.",
     "hidden": false,
     "usage": 95.9
    },
@@ -4888,7 +4888,7 @@
     "id": "lightmetal",
     "name_fr": "Light Metal",
     "name_en": "Light Metal",
-    "desc_fr": "Poids ÷2.",
+    "desc_fr": "Poids ÷2 (Tacle Lourd, Nœud Herbe…).",
     "hidden": true,
     "usage": 0.5
    }
@@ -5470,7 +5470,7 @@
     "id": "cutecharm",
     "name_fr": "Joli Sourire",
     "name_en": "Cute Charm",
-    "desc_fr": "Contact : peut rendre l'attaquant amoureux.",
+    "desc_fr": "Contact : 30 % de rendre l'attaquant amoureux.",
     "hidden": false,
     "usage": 0.2
    }
@@ -7090,7 +7090,7 @@
     "id": "cutecharm",
     "name_fr": "Joli Sourire",
     "name_en": "Cute Charm",
-    "desc_fr": "Contact : peut rendre l'attaquant amoureux.",
+    "desc_fr": "Contact : 30 % de rendre l'attaquant amoureux.",
     "hidden": true,
     "usage": 0.4
    }
@@ -7945,7 +7945,7 @@
     "id": "cursedbody",
     "name_fr": "Corps Maudit",
     "name_en": "Cursed Body",
-    "desc_fr": "Peut bloquer l'attaque qui l'a touché.",
+    "desc_fr": "Touché : 30 % de bloquer l'attaque 4 tours.",
     "hidden": false,
     "usage": 100.0
    }
@@ -8090,7 +8090,7 @@
     "id": "prankster",
     "name_fr": "Farceur",
     "name_en": "Prankster",
-    "desc_fr": "Capacités de statut prioritaires.",
+    "desc_fr": "Capacités de statut : priorité +1.",
     "hidden": false,
     "usage": 98.7
    },
@@ -8706,7 +8706,7 @@
     "id": "flamebody",
     "name_fr": "Corps Ardent",
     "name_en": "Flame Body",
-    "desc_fr": "Contact : peut brûler l'attaquant.",
+    "desc_fr": "Contact : 30 % de brûler l'attaquant.",
     "hidden": false,
     "usage": 1.0
    }
@@ -9378,7 +9378,7 @@
     "id": "prankster",
     "name_fr": "Farceur",
     "name_en": "Prankster",
-    "desc_fr": "Capacités de statut prioritaires.",
+    "desc_fr": "Capacités de statut : priorité +1.",
     "hidden": true,
     "usage": 99.9
    },
@@ -9787,7 +9787,7 @@
     "id": "cursedbody",
     "name_fr": "Corps Maudit",
     "name_en": "Cursed Body",
-    "desc_fr": "Peut bloquer l'attaque qui l'a touché.",
+    "desc_fr": "Touché : 30 % de bloquer l'attaque 4 tours.",
     "hidden": true,
     "usage": 7.2
    }
@@ -11046,7 +11046,7 @@
     "id": "flamebody",
     "name_fr": "Corps Ardent",
     "name_en": "Flame Body",
-    "desc_fr": "Contact : peut brûler l'attaquant.",
+    "desc_fr": "Contact : 30 % de brûler l'attaquant.",
     "hidden": false,
     "usage": 97.7
    },
@@ -11850,7 +11850,7 @@
     "id": "tangledfeet",
     "name_fr": "Pieds Confus",
     "name_en": "Tangled Feet",
-    "desc_fr": "Esquive accrue s'il est confus.",
+    "desc_fr": "Confus : précision adverse ×0,5.",
     "hidden": false,
     "usage": 0.3
    }
@@ -12360,7 +12360,7 @@
     "id": "lightmetal",
     "name_fr": "Light Metal",
     "name_en": "Light Metal",
-    "desc_fr": "Poids ÷2.",
+    "desc_fr": "Poids ÷2 (Tacle Lourd, Nœud Herbe…).",
     "hidden": true,
     "usage": 0.6
    }
@@ -13022,7 +13022,7 @@
     "id": "pressure",
     "name_fr": "Pression",
     "name_en": "Pressure",
-    "desc_fr": "L'adversaire perd 2 PP par attaque.",
+    "desc_fr": "L'adversaire perd 1 PP de plus par attaque.",
     "hidden": false,
     "usage": 4.1
    },
@@ -14462,7 +14462,7 @@
     "id": "lightmetal",
     "name_fr": "Light Metal",
     "name_en": "Light Metal",
-    "desc_fr": "Poids ÷2.",
+    "desc_fr": "Poids ÷2 (Tacle Lourd, Nœud Herbe…).",
     "hidden": true,
     "usage": 0.9
    }
@@ -15452,7 +15452,7 @@
     "id": "sandveil",
     "name_fr": "Voile Sable",
     "name_en": "Sand Veil",
-    "desc_fr": "Esquive accrue dans la tempête de sable.",
+    "desc_fr": "Tempête de sable : précision adverse ×0,8.",
     "hidden": false,
     "usage": 2.0
    }
@@ -16060,7 +16060,7 @@
     "id": "snowcloak",
     "name_fr": "Rideau Neige",
     "name_en": "Snow Cloak",
-    "desc_fr": "Esquive accrue sous la neige.",
+    "desc_fr": "Neige : précision adverse ×0,8.",
     "hidden": false,
     "usage": 3.2
    }
@@ -16537,7 +16537,7 @@
     "id": "shedskin",
     "name_fr": "Mue",
     "name_en": "Shed Skin",
-    "desc_fr": "1 chance sur 3 de guérir son statut.",
+    "desc_fr": "Fin de tour : 30 % de guérir son statut.",
     "hidden": false,
     "usage": 0.2
    }
@@ -17349,7 +17349,7 @@
     "id": "healer",
     "name_fr": "Cœur Soin",
     "name_en": "Healer",
-    "desc_fr": "Peut soigner le statut d'un allié.",
+    "desc_fr": "Fin de tour : 30 % de soigner le statut d'un allié.",
     "hidden": false,
     "usage": 3.7
    },
@@ -17357,7 +17357,7 @@
     "id": "anticipation",
     "name_fr": "Anticipation",
     "name_en": "Anticipation",
-    "desc_fr": "Prévient d'une attaque adverse dangereuse.",
+    "desc_fr": "Entrée : alerte si coup super efficace.",
     "hidden": false,
     "usage": 1.1
    }
@@ -17846,7 +17846,7 @@
     "id": "cutecharm",
     "name_fr": "Joli Sourire",
     "name_en": "Cute Charm",
-    "desc_fr": "Contact : peut rendre l'attaquant amoureux.",
+    "desc_fr": "Contact : 30 % de rendre l'attaquant amoureux.",
     "hidden": false,
     "usage": 4.6
    }
@@ -18724,7 +18724,7 @@
     "id": "superluck",
     "name_fr": "Chanceux",
     "name_en": "Super Luck",
-    "desc_fr": "Taux de critique +1.",
+    "desc_fr": "Taux de critique +1 niveau.",
     "hidden": false,
     "usage": 37.1
    },
@@ -18732,7 +18732,7 @@
     "id": "pressure",
     "name_fr": "Pression",
     "name_en": "Pressure",
-    "desc_fr": "L'adversaire perd 2 PP par attaque.",
+    "desc_fr": "L'adversaire perd 1 PP de plus par attaque.",
     "hidden": false,
     "usage": 7.9
    }
@@ -19506,7 +19506,7 @@
     "id": "pressure",
     "name_fr": "Pression",
     "name_en": "Pressure",
-    "desc_fr": "L'adversaire perd 2 PP par attaque.",
+    "desc_fr": "L'adversaire perd 1 PP de plus par attaque.",
     "hidden": false,
     "usage": 51.3
    },
@@ -20475,7 +20475,7 @@
     "id": "pressure",
     "name_fr": "Pression",
     "name_en": "Pressure",
-    "desc_fr": "L'adversaire perd 2 PP par attaque.",
+    "desc_fr": "L'adversaire perd 1 PP de plus par attaque.",
     "hidden": false,
     "usage": 2.4
    }
@@ -21629,7 +21629,7 @@
     "id": "flamebody",
     "name_fr": "Corps Ardent",
     "name_en": "Flame Body",
-    "desc_fr": "Contact : peut brûler l'attaquant.",
+    "desc_fr": "Contact : 30 % de brûler l'attaquant.",
     "hidden": false,
     "usage": 4.6
    }
@@ -22108,7 +22108,7 @@
     "id": "cutecharm",
     "name_fr": "Joli Sourire",
     "name_en": "Cute Charm",
-    "desc_fr": "Contact : peut rendre l'attaquant amoureux.",
+    "desc_fr": "Contact : 30 % de rendre l'attaquant amoureux.",
     "hidden": false,
     "usage": 34.8
    },
@@ -22762,7 +22762,7 @@
     "id": "prankster",
     "name_fr": "Farceur",
     "name_en": "Prankster",
-    "desc_fr": "Capacités de statut prioritaires.",
+    "desc_fr": "Capacités de statut : priorité +1.",
     "hidden": true,
     "usage": 92.5
    },
@@ -22778,7 +22778,7 @@
     "id": "poisontouch",
     "name_fr": "Toxitouche",
     "name_en": "Poison Touch",
-    "desc_fr": "Ses contacts peuvent empoisonner.",
+    "desc_fr": "Ses contacts : 30 % d'empoisonner.",
     "hidden": false,
     "usage": 2.0
    }
@@ -22969,7 +22969,7 @@
     "id": "poisonpoint",
     "name_fr": "Point Poison",
     "name_en": "Poison Point",
-    "desc_fr": "Contact : peut empoisonner l'attaquant.",
+    "desc_fr": "Contact : 30 % d'empoisonner l'attaquant.",
     "hidden": false,
     "usage": 13.4
    }
@@ -24802,7 +24802,7 @@
     "id": "pressure",
     "name_fr": "Pression",
     "name_en": "Pressure",
-    "desc_fr": "L'adversaire perd 2 PP par attaque.",
+    "desc_fr": "L'adversaire perd 1 PP de plus par attaque.",
     "hidden": false,
     "usage": 20.0
    }
@@ -26143,7 +26143,7 @@
     "id": "healer",
     "name_fr": "Cœur Soin",
     "name_en": "Healer",
-    "desc_fr": "Peut soigner le statut d'un allié.",
+    "desc_fr": "Fin de tour : 30 % de soigner le statut d'un allié.",
     "hidden": false,
     "usage": 57.4
    }
@@ -26292,7 +26292,7 @@
     "id": "healer",
     "name_fr": "Cœur Soin",
     "name_en": "Healer",
-    "desc_fr": "Peut soigner le statut d'un allié.",
+    "desc_fr": "Fin de tour : 30 % de soigner le statut d'un allié.",
     "hidden": false,
     "usage": 57.4
    },
@@ -27898,7 +27898,7 @@
     "id": "prankster",
     "name_fr": "Farceur",
     "name_en": "Prankster",
-    "desc_fr": "Capacités de statut prioritaires.",
+    "desc_fr": "Capacités de statut : priorité +1.",
     "hidden": false,
     "usage": 99.0
    },
@@ -29069,7 +29069,7 @@
     "id": "stamina",
     "name_fr": "Endurance",
     "name_en": "Stamina",
-    "desc_fr": "Touché : Défense +1.",
+    "desc_fr": "Touché par une attaque : Défense +1.",
     "hidden": false,
     "usage": 41.4
    },
@@ -29718,7 +29718,7 @@
     "id": "prankster",
     "name_fr": "Farceur",
     "name_en": "Prankster",
-    "desc_fr": "Capacités de statut prioritaires.",
+    "desc_fr": "Capacités de statut : priorité +1.",
     "hidden": true,
     "usage": 94.7
    },
@@ -30111,7 +30111,7 @@
     "id": "static",
     "name_fr": "Statik",
     "name_en": "Static",
-    "desc_fr": "Contact : peut paralyser l'attaquant.",
+    "desc_fr": "Contact : 30 % de paralyser l'attaquant.",
     "hidden": false,
     "usage": 1.8
    },
@@ -31592,7 +31592,7 @@
     "id": "snowcloak",
     "name_fr": "Rideau Neige",
     "name_en": "Snow Cloak",
-    "desc_fr": "Esquive accrue sous la neige.",
+    "desc_fr": "Neige : précision adverse ×0,8.",
     "hidden": false,
     "usage": 89.5
    },
@@ -33139,7 +33139,7 @@
     "id": "rivalry",
     "name_fr": "Rivalité",
     "name_en": "Rivalry",
-    "desc_fr": "Plus fort contre le même sexe.",
+    "desc_fr": "Même sexe ×1,25, sexe opposé ×0,75.",
     "hidden": false,
     "usage": 7.3
    }
@@ -34501,7 +34501,7 @@
     "id": "static",
     "name_fr": "Statik",
     "name_en": "Static",
-    "desc_fr": "Contact : peut paralyser l'attaquant.",
+    "desc_fr": "Contact : 30 % de paralyser l'attaquant.",
     "hidden": false,
     "usage": 4.2
    },
@@ -35445,7 +35445,7 @@
     "id": "heavymetal",
     "name_fr": "Heavy Metal",
     "name_en": "Heavy Metal",
-    "desc_fr": "Poids ×2.",
+    "desc_fr": "Poids ×2 (Tacle Lourd, Nœud Herbe…).",
     "hidden": true,
     "usage": 27.4
    },
@@ -36534,7 +36534,7 @@
     "id": "prankster",
     "name_fr": "Farceur",
     "name_en": "Prankster",
-    "desc_fr": "Capacités de statut prioritaires.",
+    "desc_fr": "Capacités de statut : priorité +1.",
     "hidden": true,
     "usage": 97.2
    },
@@ -36756,7 +36756,7 @@
     "id": "prankster",
     "name_fr": "Farceur",
     "name_en": "Prankster",
-    "desc_fr": "Capacités de statut prioritaires.",
+    "desc_fr": "Capacités de statut : priorité +1.",
     "hidden": false,
     "usage": null
    }
@@ -36934,7 +36934,7 @@
     "id": "cursedbody",
     "name_fr": "Corps Maudit",
     "name_en": "Cursed Body",
-    "desc_fr": "Peut bloquer l'attaque qui l'a touché.",
+    "desc_fr": "Touché : 30 % de bloquer l'attaque 4 tours.",
     "hidden": true,
     "usage": 10.2
    },
@@ -37257,7 +37257,7 @@
     "id": "static",
     "name_fr": "Statik",
     "name_en": "Static",
-    "desc_fr": "Contact : peut paralyser l'attaquant.",
+    "desc_fr": "Contact : 30 % de paralyser l'attaquant.",
     "hidden": false,
     "usage": 91.3
    },
@@ -37572,7 +37572,7 @@
     "id": "poisonpoint",
     "name_fr": "Point Poison",
     "name_en": "Poison Point",
-    "desc_fr": "Contact : peut empoisonner l'attaquant.",
+    "desc_fr": "Contact : 30 % d'empoisonner l'attaquant.",
     "hidden": false,
     "usage": 11.2
    },
@@ -37580,7 +37580,7 @@
     "id": "poisontouch",
     "name_fr": "Toxitouche",
     "name_en": "Poison Touch",
-    "desc_fr": "Ses contacts peuvent empoisonner.",
+    "desc_fr": "Ses contacts : 30 % d'empoisonner.",
     "hidden": false,
     "usage": 1.3
    }
@@ -40027,7 +40027,7 @@
     "id": "healer",
     "name_fr": "Cœur Soin",
     "name_en": "Healer",
-    "desc_fr": "Peut soigner le statut d'un allié.",
+    "desc_fr": "Fin de tour : 30 % de soigner le statut d'un allié.",
     "hidden": false,
     "usage": 6.4
    }
@@ -41284,7 +41284,7 @@
     "id": "tangledfeet",
     "name_fr": "Pieds Confus",
     "name_en": "Tangled Feet",
-    "desc_fr": "Esquive accrue s'il est confus.",
+    "desc_fr": "Confus : précision adverse ×0,5.",
     "hidden": false,
     "usage": 4.3
    }
@@ -42102,7 +42102,7 @@
     "id": "dryskin",
     "name_fr": "Peau Sèche",
     "name_en": "Dry Skin",
-    "desc_fr": "Soigné par l'Eau et la pluie, craint le Feu.",
+    "desc_fr": "Eau : soigne 1/4 PV. Feu subi ×1,25.",
     "hidden": false,
     "usage": 62.1
    },
@@ -42118,7 +42118,7 @@
     "id": "sandveil",
     "name_fr": "Voile Sable",
     "name_en": "Sand Veil",
-    "desc_fr": "Esquive accrue dans la tempête de sable.",
+    "desc_fr": "Tempête de sable : précision adverse ×0,8.",
     "hidden": false,
     "usage": 10.3
    }
@@ -42627,7 +42627,7 @@
     "id": "static",
     "name_fr": "Statik",
     "name_en": "Static",
-    "desc_fr": "Contact : peut paralyser l'attaquant.",
+    "desc_fr": "Contact : 30 % de paralyser l'attaquant.",
     "hidden": false,
     "usage": 9.0
    }
@@ -43167,7 +43167,7 @@
     "id": "dryskin",
     "name_fr": "Peau Sèche",
     "name_en": "Dry Skin",
-    "desc_fr": "Soigné par l'Eau et la pluie, craint le Feu.",
+    "desc_fr": "Eau : soigne 1/4 PV. Feu subi ×1,25.",
     "hidden": false,
     "usage": 81.4
    },
@@ -43175,7 +43175,7 @@
     "id": "poisontouch",
     "name_fr": "Toxitouche",
     "name_en": "Poison Touch",
-    "desc_fr": "Ses contacts peuvent empoisonner.",
+    "desc_fr": "Ses contacts : 30 % d'empoisonner.",
     "hidden": true,
     "usage": 17.6
    },
@@ -43183,7 +43183,7 @@
     "id": "anticipation",
     "name_fr": "Anticipation",
     "name_en": "Anticipation",
-    "desc_fr": "Prévient d'une attaque adverse dangereuse.",
+    "desc_fr": "Entrée : alerte si coup super efficace.",
     "hidden": false,
     "usage": 1.0
    }
@@ -43474,7 +43474,7 @@
     "id": "poisonpoint",
     "name_fr": "Point Poison",
     "name_en": "Poison Point",
-    "desc_fr": "Contact : peut empoisonner l'attaquant.",
+    "desc_fr": "Contact : 30 % d'empoisonner l'attaquant.",
     "hidden": false,
     "usage": 1.6
    },
@@ -43835,7 +43835,7 @@
     "id": "harvest",
     "name_fr": "Récolte",
     "name_en": "Harvest",
-    "desc_fr": "Peut récupérer sa baie (sûr au soleil).",
+    "desc_fr": "50 %/tour de récupérer sa baie (soleil 100 %).",
     "hidden": true,
     "usage": 13.0
    }
@@ -44995,7 +44995,7 @@
     "id": "sandveil",
     "name_fr": "Voile Sable",
     "name_en": "Sand Veil",
-    "desc_fr": "Esquive accrue dans la tempête de sable.",
+    "desc_fr": "Tempête de sable : précision adverse ×0,8.",
     "hidden": true,
     "usage": 0.6
    }
@@ -45603,7 +45603,7 @@
     "id": "static",
     "name_fr": "Statik",
     "name_en": "Static",
-    "desc_fr": "Contact : peut paralyser l'attaquant.",
+    "desc_fr": "Contact : 30 % de paralyser l'attaquant.",
     "hidden": false,
     "usage": 5.6
    }
@@ -45780,7 +45780,7 @@
     "id": "snowcloak",
     "name_fr": "Rideau Neige",
     "name_en": "Snow Cloak",
-    "desc_fr": "Esquive accrue sous la neige.",
+    "desc_fr": "Neige : précision adverse ×0,8.",
     "hidden": false,
     "usage": 7.1
    }
@@ -46471,7 +46471,7 @@
     "id": "harvest",
     "name_fr": "Récolte",
     "name_en": "Harvest",
-    "desc_fr": "Peut récupérer sa baie (sûr au soleil).",
+    "desc_fr": "50 %/tour de récupérer sa baie (soleil 100 %).",
     "hidden": true,
     "usage": 73.9
    },
@@ -46668,7 +46668,7 @@
     "id": "rivalry",
     "name_fr": "Rivalité",
     "name_en": "Rivalry",
-    "desc_fr": "Plus fort contre le même sexe.",
+    "desc_fr": "Même sexe ×1,25, sexe opposé ×0,75.",
     "hidden": false,
     "usage": 0.9
    }
@@ -47499,7 +47499,7 @@
     "id": "effectspore",
     "name_fr": "Pose Spore",
     "name_en": "Effect Spore",
-    "desc_fr": "Contact : sommeil, paralysie ou poison.",
+    "desc_fr": "Contact : 30 % sommeil, paralysie ou poison.",
     "hidden": true,
     "usage": 29.7
    }
@@ -47669,7 +47669,7 @@
     "id": "pickup",
     "name_fr": "Ramassage",
     "name_en": "Pickup",
-    "desc_fr": "Peut ramasser un objet utilisé.",
+    "desc_fr": "Fin de tour : ramasse un objet utilisé.",
     "hidden": false,
     "usage": 7.5
    }
@@ -48313,7 +48313,7 @@
     "id": "cutecharm",
     "name_fr": "Joli Sourire",
     "name_en": "Cute Charm",
-    "desc_fr": "Contact : peut rendre l'attaquant amoureux.",
+    "desc_fr": "Contact : 30 % de rendre l'attaquant amoureux.",
     "hidden": false,
     "usage": 5.1
    }
@@ -49125,7 +49125,7 @@
     "id": "poisonpoint",
     "name_fr": "Point Poison",
     "name_en": "Poison Point",
-    "desc_fr": "Contact : peut empoisonner l'attaquant.",
+    "desc_fr": "Contact : 30 % d'empoisonner l'attaquant.",
     "hidden": false,
     "usage": 67.5
    },
@@ -50076,7 +50076,7 @@
     "id": "pickup",
     "name_fr": "Ramassage",
     "name_en": "Pickup",
-    "desc_fr": "Peut ramasser un objet utilisé.",
+    "desc_fr": "Fin de tour : ramasse un objet utilisé.",
     "hidden": false,
     "usage": 0.3
    },
@@ -50384,7 +50384,7 @@
     "id": "tangledfeet",
     "name_fr": "Pieds Confus",
     "name_en": "Tangled Feet",
-    "desc_fr": "Esquive accrue s'il est confus.",
+    "desc_fr": "Confus : précision adverse ×0,5.",
     "hidden": false,
     "usage": 16.9
    }
@@ -50544,7 +50544,7 @@
     "id": "cursedbody",
     "name_fr": "Corps Maudit",
     "name_en": "Cursed Body",
-    "desc_fr": "Peut bloquer l'attaque qui l'a touché.",
+    "desc_fr": "Touché : 30 % de bloquer l'attaque 4 tours.",
     "hidden": true,
     "usage": 47.3
    }
@@ -50999,7 +50999,7 @@
     "id": "pickup",
     "name_fr": "Ramassage",
     "name_en": "Pickup",
-    "desc_fr": "Peut ramasser un objet utilisé.",
+    "desc_fr": "Fin de tour : ramasse un objet utilisé.",
     "hidden": false,
     "usage": 1.1
    }
@@ -51591,7 +51591,7 @@
     "id": "shedskin",
     "name_fr": "Mue",
     "name_en": "Shed Skin",
-    "desc_fr": "1 chance sur 3 de guérir son statut.",
+    "desc_fr": "Fin de tour : 30 % de guérir son statut.",
     "hidden": false,
     "usage": 27.2
    }
@@ -51741,7 +51741,7 @@
     "id": "sandveil",
     "name_fr": "Voile Sable",
     "name_en": "Sand Veil",
-    "desc_fr": "Esquive accrue dans la tempête de sable.",
+    "desc_fr": "Tempête de sable : précision adverse ×0,8.",
     "hidden": true,
     "usage": 20.4
    },
@@ -51749,7 +51749,7 @@
     "id": "shedskin",
     "name_fr": "Mue",
     "name_en": "Shed Skin",
-    "desc_fr": "1 chance sur 3 de guérir son statut.",
+    "desc_fr": "Fin de tour : 30 % de guérir son statut.",
     "hidden": false,
     "usage": 4.7
    }
@@ -52231,7 +52231,7 @@
     "id": "shedskin",
     "name_fr": "Mue",
     "name_en": "Shed Skin",
-    "desc_fr": "1 chance sur 3 de guérir son statut.",
+    "desc_fr": "Fin de tour : 30 % de guérir son statut.",
     "hidden": false,
     "usage": 0.3
    }
@@ -52748,7 +52748,7 @@
     "id": "pickup",
     "name_fr": "Ramassage",
     "name_en": "Pickup",
-    "desc_fr": "Peut ramasser un objet utilisé.",
+    "desc_fr": "Fin de tour : ramasse un objet utilisé.",
     "hidden": false,
     "usage": 21.5
    }
@@ -54249,7 +54249,7 @@
     "id": "pickup",
     "name_fr": "Ramassage",
     "name_en": "Pickup",
-    "desc_fr": "Peut ramasser un objet utilisé.",
+    "desc_fr": "Fin de tour : ramasse un objet utilisé.",
     "hidden": false,
     "usage": 3.5
    }
@@ -54726,7 +54726,7 @@
     "id": "static",
     "name_fr": "Statik",
     "name_en": "Static",
-    "desc_fr": "Contact : peut paralyser l'attaquant.",
+    "desc_fr": "Contact : 30 % de paralyser l'attaquant.",
     "hidden": false,
     "usage": 56.8
    },
@@ -54734,7 +54734,7 @@
     "id": "sandveil",
     "name_fr": "Voile Sable",
     "name_en": "Sand Veil",
-    "desc_fr": "Esquive accrue dans la tempête de sable.",
+    "desc_fr": "Tempête de sable : précision adverse ×0,8.",
     "hidden": true,
     "usage": 37.0
    },
@@ -54912,7 +54912,7 @@
     "id": "pickup",
     "name_fr": "Ramassage",
     "name_en": "Pickup",
-    "desc_fr": "Peut ramasser un objet utilisé.",
+    "desc_fr": "Fin de tour : ramasse un objet utilisé.",
     "hidden": false,
     "usage": 10.4
    }
@@ -55062,7 +55062,7 @@
     "id": "liquidooze",
     "name_fr": "Suintement",
     "name_en": "Liquid Ooze",
-    "desc_fr": "Les attaques drainantes blessent.",
+    "desc_fr": "Drainage subi : l'attaquant perd ces PV.",
     "hidden": false,
     "usage": 56.9
    },
@@ -56393,7 +56393,7 @@
     "id": "poisonpoint",
     "name_fr": "Point Poison",
     "name_en": "Poison Point",
-    "desc_fr": "Contact : peut empoisonner l'attaquant.",
+    "desc_fr": "Contact : 30 % d'empoisonner l'attaquant.",
     "hidden": false,
     "usage": 9.8
    }

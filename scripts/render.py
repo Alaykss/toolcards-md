@@ -83,7 +83,7 @@ def card(c: dict) -> str:
 <div class="inner">
 <header><div><h1>{esc(c["name_fr"])}</h1><div class="en">{esc(c["name_en"])}</div></div><div class="types">{types}</div></header>
 <section><h2>Stats de base</h2><div class="stats">{"".join(stats)}</div></section>
-<section><h2>Vitesse finale</h2><div class="speedline">{speed}</div></section>
+<section><h2>Vitesse</h2><div class="speedline">{speed}</div></section>
 <section><h2>{"Talents" if len(c["abilities"]) > 1 else "Talent"}</h2><div class="abilities">{abilities}</div></section>
 <section class="moves">{"".join(move_rows)}</section>
 </div>
@@ -118,10 +118,10 @@ h2 { margin: 0 0 0.6mm; font-size: 5pt; font-weight: 800; letter-spacing: .08em;
 .delta { font-size: 5pt; font-weight: 700; color: #14693f; margin-right: 0.8mm; }
 .delta.neg { color: #b02a2a; }
 .speedline { display: flex; gap: 1mm; }
-.spd { flex: 1; display: flex; align-items: baseline; justify-content: space-between; gap: 0.6mm; background: #fff;
+.spd { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 0.6mm; background: #fff;
        border: 0.2mm solid #d3ccdc; border-radius: 1.2mm; padding: 0.2mm 1.1mm; white-space: nowrap; }
-.spd b { font-size: 8pt; line-height: 1.1; }
-.spd small { font-size: 4.6pt; color: #4a3f63; }
+.spd b { font-size: 8pt; line-height: 1; }
+.spd small { font-size: 4.6pt; line-height: 1; color: #4a3f63; }
 .spd.best { border: 0.4mm solid #b8860b; background: #fff4cf; }
 .abilities { display: flex; flex-direction: column; gap: 0.6mm; }
 .ability { background: #fff; border: 0.2mm solid #d3ccdc; border-radius: 1.4mm; padding: 0.5mm 1.4mm;
