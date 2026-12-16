@@ -27,16 +27,20 @@ def read_csv(name: str) -> list:
         return list(csv.DictReader(f))
 
 
-def pokeapi_names(table: str, id_col: str, ident_table: str) -> dict:
-    """Showdown-style id -> French name, for moves / abilities / types."""
+def pokeapi_names(table: str, id_col: str, ident_table: str, lang: str = FR) -> dict:
+    """Showdown-style id -> name in lang (French by default), for moves / abilities / types / items."""
     idents = {r["id"]: sd.to_id(r["identifier"]) for r in read_csv(ident_table)}
     return {idents[r[id_col]]: r["name"] for r in read_csv(table)
-            if r["local_language_id"] == FR and r[id_col] in idents}
+            if r["local_language_id"] == lang and r[id_col] in idents}
 
 
 MOVE_FR = pokeapi_names("move_names.csv", "move_id", "moves.csv")
 ABILITY_FR = pokeapi_names("ability_names.csv", "ability_id", "abilities.csv")
 TYPE_FR = pokeapi_names("type_names.csv", "type_id", "types.csv")
+ITEM_FR = pokeapi_names("item_names.csv", "item_id", "items.csv") | OVERRIDES["item_name_fr"]
+ITEM_EN = pokeapi_names("item_names.csv", "item_id", "items.csv", lang="9")
+MEGA_STONES = {sd.to_id(s["requiredItem"]) for s in sd.pokedex().values()
+               if s.get("requiredItem") and "Mega" in (s.get("forme") or "")}
 
 
 def ability_desc_fr() -> dict:
@@ -87,7 +91,8 @@ def name_fr(key: str, s: dict) -> str:
 # ---------------------------------------------------------------- Pikalytics (Reg M-D usage)
 
 def pikalytics(page_name: str) -> dict:
-    """{'moves': {id: share}, 'abilities': {id: share}, 'teams': text} from a cached page."""
+    """{'moves': {id: share}, 'abilities': {id: share}, 'items': {id: share}} from a cached page,
+    or {} when the page is missing or has no data."""
     path = CACHE / "pikalytics" / "pokemon" / f"{page_name}.html"
     if not path.exists():
         return {}
@@ -98,6 +103,9 @@ def pikalytics(page_name: str) -> dict:
         if not m:
             return {}
         out = {}
+        # In-game ranked ladder (Champions Ranked Battle Data, top 10 per list) only, when the list has it;
+        # tournament shares otherwise.
+        ladder = "pokedex-source-share-ingame" in m.group(0)
         for entry in re.split(r'<div class="pokedex-move-entry-new', m.group(0))[1:]:
             name = re.search(r'class="pokedex-ref-link">([^<]+)<', entry) or \
                 re.search(r'pokedex-inline-text-offset">\s*(?:<[^>]+>)*\s*([^<]+?)\s*<', entry)
@@ -106,10 +114,41 @@ def pikalytics(page_name: str) -> dict:
                 continue
             tournament = [float(v) for ingame, v in shares if not ingame]
             ingame = [float(v) for ingame, v in shares if ingame]
-            out[sd.to_id(htmllib.unescape(name.group(1)))] = (tournament or ingame)[0]
+            if ladder and not ingame:
+                continue
+            out[sd.to_id(htmllib.unescape(name.group(1)))] = (ingame or tournament)[0]
         return out
 
-    return {"moves": section("Best Moves"), "abilities": section("Best Abilities")}
+    moves = section("Best Moves")
+    if not moves:
+        return {}
+    return {"moves": moves, "abilities": section("Best Abilities"), "items": section("Best Items")}
+
+
+def mega_builds(base: str) -> dict:
+    """Held stone id -> {'teams': n, 'moves': {id: share}} from the cached Pikalytics builds page (tournament sets)."""
+    path = CACHE / "pikalytics" / "builds" / f"{sd.to_id(base)}.html"
+    if not path.exists():
+        return {}
+    teams, moves = {}, {}
+    for block in path.read_text(encoding="utf-8").split("builds-set-card")[1:]:
+        paste = re.search(r'data-paste="([^"]*)"', block)
+        count = re.search(r'builds-proof-val">([\d,]+) teams', block)
+        if not paste or not count:
+            continue
+        lines = htmllib.unescape(paste.group(1)).splitlines()
+        item = sd.to_id(lines[0].split("@", 1)[1]) if "@" in lines[0] else ""
+        n = int(count.group(1).replace(",", ""))
+        teams[item] = teams.get(item, 0) + n
+        for line in lines:
+            if line.startswith("- "):
+                mv = moves.setdefault(item, {})
+                mv[sd.to_id(line[2:])] = mv.get(sd.to_id(line[2:]), 0) + n
+    return {i: {"teams": n, "moves": {m: 100 * c / n for m, c in moves.get(i, {}).items()}} for i, n in teams.items()}
+
+
+MULTI_MEGA = set(sd.multi_mega_species())
+MIN_MEGA_TEAMS = 10
 
 
 # ---------------------------------------------------------------- cards
@@ -140,8 +179,13 @@ def build_card(key: str) -> dict:
     s = dex[key]
     parent = parent_key(s)
     usage_page = dex[parent]["name"] if parent else s["name"]
-    usage = pikalytics(usage_page) or pikalytics(s.get("baseSpecies", usage_page))
+    usage = (pikalytics(usage_page) or pikalytics(OVERRIDES["usage_page"].get(parent or key, ""))
+             or pikalytics(s.get("baseSpecies", usage_page)))
     move_usage = usage.get("moves", {})
+    if parent and s["baseSpecies"] in MULTI_MEGA:
+        # Base usage mixes this Mega with the other ones: take the tournament sets holding this Mega's stone.
+        sets = mega_builds(s["baseSpecies"]).get(sd.to_id(s["requiredItem"]), {})
+        move_usage = sets.get("moves", {}) if sets.get("teams", 0) >= MIN_MEGA_TEAMS else {}
     learnset = sd.learnset_of(key)
 
     shown = set()
@@ -153,6 +197,15 @@ def build_card(key: str) -> dict:
     popular = sorted(((m, u) for m, u in move_usage.items()
                       if m in learnset and m not in shown and u >= pop["min_usage"]), key=lambda x: -x[1])
     groups["popular"] = [move_entry(m, u) for m, u in popular[: pop["max"]]]
+
+    # Held items; a Mega always holds its stone, and Mega stones are left off base forms too.
+    items = []
+    if not parent:
+        it = CATEGORIES["items"]
+        ranked = sorted(((i, u) for i, u in usage.get("items", {}).items()
+                         if u >= it["min_usage"] and i not in MEGA_STONES), key=lambda x: -x[1])
+        items = [{"id": i, "name_fr": ITEM_FR.get(i) or ITEM_EN.get(i, i), "name_en": ITEM_EN.get(i, i), "usage": u}
+                 for i, u in ranked[: it["max"]]]
 
     ability_usage = usage.get("abilities", {})
     abilities = []
@@ -182,6 +235,7 @@ def build_card(key: str) -> dict:
         "speed": speed_line(stats["spe"]),
         "abilities": abilities,
         "moves": groups,
+        "items": items,
         "has_usage": bool(move_usage),
     }
 
@@ -212,6 +266,9 @@ def main() -> None:
     out.write_text(json.dumps(cards, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(cards)} cards -> {out.relative_to(ROOT)} "
           f"({sum(c['mega'] for c in cards)} Mega, {len(keys) - len(cards)} cosmetic forms merged)")
+    no_fr = sorted({i["name_en"] for c in cards for i in c["items"] if i["id"] not in ITEM_FR})
+    if no_fr:
+        print(f"  no French name for items: {', '.join(no_fr)}")
     missing = [c["name_en"] for c in cards if not c["has_usage"] and not c["mega"]]
     if missing:
         print(f"  no Reg M-D usage data for {len(missing)}: {', '.join(missing)}")

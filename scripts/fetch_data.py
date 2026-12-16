@@ -42,6 +42,8 @@ POKEAPI_FILES = [
     "ability_flavor_text.csv",
     "type_names.csv",
     "types.csv",
+    "items.csv",
+    "item_names.csv",
 ]
 
 
@@ -85,6 +87,13 @@ def main() -> None:
     print(f"  {len(names)} pages")
     for name in names:
         fetch(f"pikalytics/pokemon/{name}.html", f"{PIKALYTICS}/{urllib.parse.quote(name)}", delay=1.5)
+
+    # Species with several Mega stones (Charizard X/Y, Garchomp / Garchomp Z...): the usage pages mix them,
+    # the builds page splits sets by held stone.
+    print("Pikalytics builds (species with several Megas)")
+    for base in showdown.multi_mega_species():
+        fetch(f"pikalytics/builds/{showdown.to_id(base)}.html",
+              f"https://www.pikalytics.com/builds/{showdown.to_id(base)}", delay=1.5)
 
 
 if __name__ == "__main__":

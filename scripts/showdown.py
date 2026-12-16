@@ -69,3 +69,13 @@ def learnset_of(key: str) -> set:
             parent = parent[0]
         key = to_id(parent) if parent else None
     return set()
+
+
+def multi_mega_species() -> list:
+    """Base species names whose Megas use different stones (Charizard X/Y, Garchomp / Garchomp Z...)."""
+    stones = {}
+    legal = set(legal_species())
+    for key, s in pokedex().items():
+        if key in legal and s.get("requiredItem") and "Mega" in (s.get("forme") or ""):
+            stones.setdefault(s["baseSpecies"], set()).add(s["requiredItem"])
+    return sorted(b for b, st in stones.items() if len(st) > 1)

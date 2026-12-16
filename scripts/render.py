@@ -57,9 +57,9 @@ def card(c: dict) -> str:
                      f'<span class="sv">{d}{c["stats"][key]}</span></div>')
 
     sp = c["speed"]
-    speed = (f'<div class="spd"><b>{sp["zero"]}</b><small>0 pt</small></div>'
-             f'<div class="spd"><b>{sp["max"]}</b><small>32 pt</small></div>'
-             f'<div class="spd best"><b>{sp["max_plus"]}</b><small>32 pt · nature +</small></div>')
+    speed = (f'<span class="spd"><small>0</small><b>{sp["zero"]}</b></span>'
+             f'<span class="spd"><small>32</small><b>{sp["max"]}</b></span>'
+             f'<span class="spd best"><small>32+</small><b>{sp["max_plus"]}</b></span>')
 
     abilities = "".join(
         f'<div class="ability"><b>{esc(a["name_fr"])}</b> · {esc(a["desc_fr"])}</div>' for a in c["abilities"])
@@ -70,6 +70,10 @@ def card(c: dict) -> str:
         if moves:
             move_rows.append(f'<div class="mrow {group}"><div class="mlabel">{esc(CATEGORIES[group]["label"])}</div>'
                              f'<div class="chips">{"".join(chip(m) for m in moves)}</div></div>')
+    if c["items"]:
+        items = "".join(f'<span class="chip item">{esc(i["name_fr"])}</span>' for i in c["items"])
+        move_rows.insert(0, f'<div class="mrow items"><div class="mlabel">{esc(CATEGORIES["items"]["label"])}</div>'
+                            f'<div class="chips">{items}</div></div>')
     if not c["moves"]["popular"] and not c["has_usage"]:
         move_rows.append('<div class="mrow"><div class="mlabel">Attaques populaires</div>'
                          '<div class="none">Pas assez de données Reg M-D</div></div>')
@@ -78,7 +82,7 @@ def card(c: dict) -> str:
 <div class="inner">
 <header><div><h1>{esc(c["name_fr"])}</h1><div class="en">{esc(c["name_en"])}</div></div><div class="types">{types}</div></header>
 <section><h2>Stats de base</h2><div class="stats">{"".join(stats)}</div></section>
-<section><h2>Vitesse finale</h2><div class="speed">{speed}</div></section>
+<section><h2>Vitesse finale</h2><div class="speedline">{speed}</div></section>
 <section><h2>{"Talents" if len(c["abilities"]) > 1 else "Talent"}</h2><div class="abilities">{abilities}</div></section>
 <section class="moves">{"".join(move_rows)}</section>
 </div>
@@ -112,10 +116,11 @@ h2 { margin: 0 0 0.6mm; font-size: 5pt; font-weight: 800; letter-spacing: .08em;
 .sv { font-size: 8.6pt; font-weight: 800; }
 .delta { font-size: 5pt; font-weight: 700; color: #14693f; margin-right: 0.8mm; }
 .delta.neg { color: #b02a2a; }
-.speed { display: flex; gap: 1mm; }
-.spd { flex: 1; text-align: center; background: #fff; border: 0.2mm solid #d3ccdc; border-radius: 1.2mm; padding: 0.3mm; }
-.spd b { display: block; font-size: 9pt; line-height: 1.05; }
-.spd small { display: block; font-size: 4.8pt; line-height: 1.1; color: #4a3f63; }
+.speedline { display: flex; gap: 1mm; }
+.spd { flex: 1; display: flex; align-items: baseline; justify-content: space-between; gap: 0.6mm; background: #fff;
+       border: 0.2mm solid #d3ccdc; border-radius: 1.2mm; padding: 0.2mm 1.1mm; white-space: nowrap; }
+.spd b { font-size: 8pt; line-height: 1.1; }
+.spd small { font-size: 4.6pt; color: #4a3f63; }
 .spd.best { border: 0.4mm solid #b8860b; background: #fff4cf; }
 .abilities { display: flex; flex-direction: column; gap: 0.6mm; }
 .ability { background: #fff; border: 0.2mm solid #d3ccdc; border-radius: 1.4mm; padding: 0.5mm 1.4mm;
@@ -125,6 +130,7 @@ h2 { margin: 0 0 0.6mm; font-size: 5pt; font-weight: 800; letter-spacing: .08em;
 .moves { display: flex; flex-direction: column; gap: 0.9mm; }
 .mlabel { font-size: 5pt; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #5a4f6e; margin-bottom: 0.4mm; }
 .chips { display: flex; flex-wrap: wrap; gap: 0.6mm; }
+.chip.item { background: #fff; color: #1d1530; border: 0.2mm solid #b8a9cc; padding: 0.15mm 1.1mm; }
 .chip { font-size: 5.4pt; font-weight: 600; padding: 0.35mm 1.1mm; border-radius: 0.9mm; white-space: nowrap; }
 
 .compact .ability { -webkit-line-clamp: 1; }
@@ -148,17 +154,19 @@ def main() -> None:
 <pre id="overflow" style="display:none"></pre>
 <script>
 // Fit each card: drop the least used popular moves (keep 6), then shorten ability texts
-// to one line, then drop popular moves down to 3. Cards that still overflow are outlined in red.
+// to one line, then drop the least used items (keep 4), then drop popular moves down to 3, then items down to 3. Cards that still overflow are outlined in red.
 document.fonts.ready.then(() => {{
   const over = e => e.scrollHeight > e.clientHeight + 1;
-  const trim = (inner, keep) => {{
-    const chips = inner.querySelectorAll('.mrow.popular .chip');
+  const trim = (inner, keep, row = 'popular') => {{
+    const chips = inner.querySelectorAll(`.mrow.${{row}} .chip`);
     for (let i = chips.length - 1; i >= keep && over(inner); i--) chips[i].remove();
   }};
   for (const inner of document.querySelectorAll('.inner')) {{
     trim(inner, 6);
     if (over(inner)) inner.classList.add('compact');
+    trim(inner, 4, 'items');
     trim(inner, 3);
+    trim(inner, 3, 'items');
   }}
   const bad = [...document.querySelectorAll('.inner')].filter(over);
   bad.forEach(e => e.parentElement.classList.add('overflow'));

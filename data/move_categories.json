@@ -2,7 +2,7 @@
   "_comment": "Moves always shown on a card when the Pokémon learns them, in this order. Ids are Showdown move ids.",
   "support": {
     "label": "Soutien",
-    "moves": ["fakeout", "protect", "taunt", "helpinghand", "wideguard", "followme", "ragepowder"]
+    "moves": ["fakeout", "taunt", "helpinghand", "wideguard", "followme", "ragepowder"]
   },
   "speed": {
     "label": "Contrôle de vitesse",
@@ -12,5 +12,10 @@
     "label": "Attaques populaires",
     "max": 8,
     "min_usage": 3.0
+  },
+  "items": {
+    "label": "Objets tenus",
+    "max": 6,
+    "min_usage": 1.0
   }
 }

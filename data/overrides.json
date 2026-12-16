@@ -1,5 +1,5 @@
 {
-  "_comment": "Manual fixes. pokeapi_form: Showdown id -> PokeAPI form identifier when names differ. name_fr: forced French card name. ability_desc_fr: short French ability text (by Showdown ability id), replaces the PokeAPI flavor text.",
+  "_comment": "Manual fixes. pokeapi_form: Showdown id -> PokeAPI form identifier when names differ. name_fr: forced French card name. ability_desc_fr: short French ability text (by Showdown ability id), replaces the PokeAPI flavor text. usage_page: Showdown id -> Pikalytics page to take usage from when its own page has no data.",
   "pokeapi_form": {
     "taurospaldeacombat": "tauros-paldea-combat-breed",
     "taurospaldeablaze": "tauros-paldea-blaze-breed",
@@ -11,6 +11,10 @@
     "squawkabillyyellow": "squawkabilly-yellow-plumage",
     "squawkabillywhite": "squawkabilly-white-plumage"
   },
+  "usage_page": {
+    "greninjabond": "Greninja",
+    "lycanrocdusk": "Lycanroc"
+  },
   "name_fr": {
     "basculegion": "Paragruel ♂",
     "basculegionf": "Paragruel ♀",
@@ -19,6 +23,9 @@
     "meowsticfmega": "Méga-Mistigrix ♀",
     "indeedee": "Wimessir ♂",
     "indeedeef": "Wimessir ♀"
+  },
+  "item_name_fr": {
+    "leek": "Poireau"
   },
   "ability_name_fr": {
     "_todo": "Abilities new in Champions: official French names unknown, the English name is shown until filled in here."
