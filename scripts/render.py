@@ -21,8 +21,9 @@ TYPE_COLORS = {
     "rock": "#b6a136", "ghost": "#735797", "dragon": "#6f35fc", "dark": "#705746",
     "steel": "#b7b7ce", "fairy": "#d685ad",
 }
-STAT_LABELS = [("hp", "PV", "#e05a5a"), ("atk", "Atq", "#e0821f"), ("def", "Déf", "#d4b000"),
-               ("spa", "Atq Spé", "#4a90d9"), ("spd", "Déf Spé", "#3cb27a"), ("spe", "Vit", "#d655ab")]
+# Three columns of two, filled column by column: PV / Vit, Atq / Atq Spé, Déf / Déf Spé.
+STAT_LABELS = [("hp", "PV", "#e05a5a"), ("spe", "Vit", "#d655ab"), ("atk", "Atq", "#e0821f"),
+               ("spa", "Atq Spé", "#4a90d9"), ("def", "Déf", "#d4b000"), ("spd", "Déf Spé", "#3cb27a")]
 
 
 def text_on(bg: str) -> str:
@@ -111,12 +112,12 @@ h1 { margin: 0; font-size: 10.5pt; line-height: 1.1; font-weight: 800; }
 .type { font-size: 5.2pt; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
         padding: 0.4mm 1.6mm; border-radius: 9mm; white-space: nowrap; }
 h2 { margin: 0 0 0.6mm; font-size: 5pt; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #5a4f6e; }
-.stats { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(3, auto); gap: 0.7mm 1mm; }
-.stat { display: flex; justify-content: space-between; align-items: center; background: #fff;
-        border: 0.2mm solid #d3ccdc; border-left: 0.9mm solid; border-radius: 1.2mm; padding: 0.3mm 1.4mm; }
+.stats { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(2, auto); gap: 0.7mm 1mm; }
+.stat { display: flex; justify-content: space-between; align-items: center; background: #fff; white-space: nowrap;
+        border: 0.2mm solid #d3ccdc; border-left: 0.9mm solid; border-radius: 1.2mm; padding: 0.3mm 1mm 0.3mm 1.1mm; }
 .sl { font-size: 5.6pt; font-weight: 700; color: #3d3158; }
 .sv { font-size: 8.6pt; font-weight: 800; }
-.delta { font-size: 5pt; font-weight: 700; color: #14693f; margin-right: 0.8mm; }
+.delta { font-size: 4.4pt; font-weight: 700; color: #14693f; margin: 0 0.4mm 0 0.5mm; }
 .delta.neg { color: #b02a2a; }
 .speedline { display: flex; gap: 1mm; }
 .spd { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 0.6mm; background: #fff;
